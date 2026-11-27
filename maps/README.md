@@ -7,6 +7,9 @@
 - [bosscat1-saw5](./bosscat1-saw5.xml)
 - [cahir-traps4](./cahir-traps4.xml)
 - [cahir-traps9](./cahir-traps9.xml)
+- [kabo-saw](./kabo-saw.xml)
+- [kabo-saw2](./kabo-saw2.xml)
+- [kabo-saw3](./kabo-saw3.xml)
 - [kaser-traps7](./kaser-traps7.xml)
 - [wanted2001-saw](./wanted2001-saw.xml)
 

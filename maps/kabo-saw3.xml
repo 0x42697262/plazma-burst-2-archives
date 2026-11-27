@@ -1,0 +1,1159 @@
+<player uid="#player*1" x="-1530" y="680" tox="0" toy="0" hea="250" hmax="250" team="0" side="1" char="-1" incar="-1" botaction="0" ondeath="-1" />
+<player uid="#player*2" x="-1560" y="680" tox="0" toy="0" hea="250" hmax="250" team="0" side="1" char="-1" incar="-1" botaction="0" ondeath="-1" />
+<player uid="#player*3" x="-1590" y="680" tox="0" toy="0" hea="250" hmax="250" team="0" side="1" char="-1" incar="-1" botaction="0" ondeath="-1" />
+<player uid="#player*4" x="-1620" y="680" tox="0" toy="0" hea="250" hmax="250" team="0" side="1" char="-1" incar="-1" botaction="0" ondeath="-1" />
+<player uid="#player*5" x="-1650" y="680" tox="0" toy="0" hea="250" hmax="250" team="0" side="1" char="-1" incar="-1" botaction="0" ondeath="-1" />
+<player uid="#player*6" x="-1680" y="680" tox="0" toy="0" hea="250" hmax="250" team="0" side="1" char="-1" incar="-1" botaction="0" ondeath="-1" />
+<player uid="#player*7" x="-1710" y="680" tox="0" toy="0" hea="250" hmax="250" team="0" side="1" char="-1" incar="-1" botaction="0" ondeath="-1" />
+<player uid="#player*8" x="-1740" y="680" tox="0" toy="0" hea="250" hmax="250" team="0" side="1" char="-1" incar="-1" botaction="0" ondeath="-1" />
+<barrel uid="#barrel*1" model="bar_orange" x="2580" y="-920" tox="0" toy="0" />
+<pushf uid="#pushf*1" x="-1800" y="590" w="330" h="120" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*2" x="-830" y="150" w="730" h="100" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*3" x="-830" y="250" w="730" h="170" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*4" x="100" y="130" w="540" h="120" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*5" x="100" y="250" w="570" h="170" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*6" x="0" y="0" w="100" h="890" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*7" x="-100" y="0" w="100" h="890" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*10" x="-100" y="890" w="1460" h="50" tox="1" toy="1" stab="0" damage="0" />
+<pushf uid="#pushf*11" x="-100" y="940" w="1460" h="50" tox="1" toy="-1" stab="0" damage="0" />
+<pushf uid="#pushf*9" x="1360" y="450" w="70" h="540" tox="1" toy="-1" stab="0" damage="0" />
+<pushf uid="#pushf*12" x="1430" y="450" w="70" h="540" tox="-1" toy="-1" stab="0" damage="0" />
+<pushf uid="#pushf*13" x="240" y="460" w="430" h="140" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*14" x="240" y="600" w="430" h="70" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*15" x="820" y="370" w="290" h="230" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*16" x="820" y="600" w="290" h="70" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*20" x="1100" y="250" w="140" h="420" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*18" x="620" y="130" w="620" h="60" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*19" x="620" y="190" w="620" h="60" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*17" x="-1230" y="70" w="150" h="350" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*23" x="-1230" y="0" w="400" h="70" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*32" x="-1010" y="60" w="140" h="120" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*24" x="-1080" y="290" w="260" h="40" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*25" x="-1080" y="330" w="260" h="90" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*31" x="-830" y="0" w="240" h="150" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*27" x="670" y="250" w="150" h="420" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*28" x="-1230" y="-60" w="640" h="60" tox="0" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*21" x="1780" y="620" w="3460" h="40" tox="0" toy="-0.6" stab="0" damage="0" />
+<pushf uid="#pushf*22" x="1780" y="560" w="3460" h="30" tox="0" toy="0.6" stab="0" damage="0" />
+<pushf uid="#pushf*8" x="4510" y="-190" w="20" h="750" tox="0.7" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*37" x="4150" y="-530" w="20" h="450" tox="-0.7" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*34" x="4310" y="-300" w="20" h="50" tox="0" toy="0.7" stab="0" damage="0" />
+<pushf uid="#pushf*30" x="4330" y="-270" w="70" h="20" tox="0" toy="0.7" stab="0" damage="0" />
+<pushf uid="#pushf*35" x="4410" y="-240" w="20" h="50" tox="0" toy="0.7" stab="0" damage="0" />
+<pushf uid="#pushf*39" x="4430" y="-210" w="70" h="20" tox="0" toy="0.7" stab="0" damage="0" />
+<pushf uid="#pushf*46" x="5240" y="410" w="80" h="250" tox="0" toy="-0.6" stab="0" damage="0" />
+<pushf uid="#pushf*26" x="1780" y="580" w="3460" h="50" tox="1" toy="0" stab="0" damage="0" />
+<pushf uid="#pushf*38" x="5930" y="-240" w="2570" h="50" tox="1" toy="1" stab="0" damage="0" />
+<pushf uid="#pushf*40" x="5930" y="-190" w="2570" h="70" tox="1" toy="-1" stab="0" damage="0" />
+<pushf uid="#pushf*36" x="9200" y="10" w="160" h="20" tox="0" toy="0" stab="0" damage="1000" />
+<pushf uid="#pushf*47" x="9060" y="-200" w="160" h="60" tox="0.7" toy="-0.7" stab="0" damage="0" />
+<pushf uid="#pushf*29" x="8960" y="-480" w="360" h="80" tox="0" toy="0.7" stab="0" damage="0" />
+<pushf uid="#pushf*43" x="8500" y="-240" w="100" h="140" tox="0" toy="1" stab="0" damage="0" />
+<pushf uid="#pushf*42" x="9640" y="450" w="860" h="60" tox="0.7" toy="0.7" stab="0" damage="0" />
+<pushf uid="#pushf*44" x="10080" y="510" w="40" h="110" tox="0" toy="0.7" stab="0" damage="0" />
+<pushf uid="#pushf*45" x="9800" y="680" w="40" h="120" tox="0" toy="0.7" stab="0" damage="0" />
+<pushf uid="#pushf*49" x="9560" y="800" w="1080" h="30" tox="1" toy="1" stab="0" damage="0" />
+<pushf uid="#pushf*50" x="9560" y="830" w="1080" h="30" tox="1" toy="-1" stab="0" damage="0" />
+<pushf uid="#pushf*51" x="10640" y="410" w="80" h="450" tox="0" toy="-1" stab="0" damage="0" />
+<pushf uid="#pushf*55" x="2440" y="150" w="150" h="10" tox="0" toy="0" stab="0" damage="10000" />
+<pushf uid="#pushf*56" x="2770" y="290" w="140" h="10" tox="0" toy="0" stab="0" damage="10000" />
+<pushf uid="#pushf*57" x="2440" y="450" w="150" h="10" tox="0" toy="0" stab="0" damage="10000" />
+<pushf uid="#pushf*59" x="-2700" y="-800" w="17800" h="2100" tox="0" toy="0" stab="0" damage="0" />
+<bg x="-300" y="-200" w="600" h="170" m="0" />
+<bg x="-1220" y="-30" w="2440" h="840" m="2" />
+<bg x="-130" y="-200" w="20" h="160" m="4" />
+<bg x="110" y="-200" w="20" h="160" m="4" />
+<bg x="-100" y="-30" w="200" h="20" m="4" />
+<bg x="-80" y="810" w="1440" h="190" m="2" />
+<bg x="1360" y="430" w="280" h="570" m="2" />
+<bg x="1770" y="-500" w="3680" h="1250" m="0" />
+<bg x="1360" y="410" w="140" h="20" m="4" />
+<bg x="1360" y="220" w="420" h="190" m="0" />
+<bg x="5450" y="200" w="80" h="200" m="4" />
+<bg x="5530" y="100" w="2690" h="390" m="2" />
+<bg x="4590" y="-220" w="20" h="650" m="4" />
+<bg x="4610" y="410" w="490" h="20" m="4" />
+<bg x="5450" y="140" w="80" h="330" m="4" />
+<bg x="5580" y="-600" w="3070" h="500" m="2" />
+<bg x="8480" y="-120" w="160" h="20" m="4" />
+<bg x="8240" y="-100" w="2500" h="750" m="0" />
+<bg x="8160" y="160" w="80" h="240" m="4" />
+<bg x="9000" y="390" w="40" h="20" m="3" />
+<bg x="9080" y="220" w="20" h="200" m="3" />
+<bg x="8970" y="210" w="340" h="20" m="4" />
+<bg x="8970" y="-460" w="390" h="670" m="10" />
+<bg x="9580" y="410" w="40" h="20" m="4" />
+<bg x="9540" y="430" w="1050" h="510" m="10" />
+<bg x="9810" y="200" w="20" h="700" m="3" />
+<bg x="10090" y="200" w="20" h="700" m="3" />
+<bg x="10340" y="200" w="20" h="360" m="3" />
+<bg x="10340" y="540" w="200" h="20" m="3" />
+<bg x="10520" y="540" w="20" h="360" m="3" />
+<bg x="10590" y="650" w="170" h="20" m="4" />
+<bg x="10590" y="670" w="170" h="270" m="10" />
+<bg x="10540" y="410" w="40" h="20" m="4" />
+<bg x="10740" y="10" w="4060" h="640" m="0" />
+<bg x="11200" y="260" w="10" h="60" m="4" />
+<bg x="11230" y="260" w="10" h="60" m="4" />
+<bg x="11210" y="280" w="20" h="10" m="4" />
+<bg x="11280" y="250" w="10" h="70" m="4" />
+<bg x="11370" y="250" w="20" h="10" m="4" />
+<bg x="11290" y="280" w="20" h="10" m="4" />
+<bg x="11310" y="260" w="10" h="20" m="4" />
+<bg x="11290" y="250" w="20" h="10" m="4" />
+<bg x="11290" y="310" w="20" h="10" m="4" />
+<bg x="11310" y="290" w="10" h="20" m="4" />
+<bg x="11390" y="260" w="10" h="10" m="4" />
+<bg x="11360" y="260" w="10" h="50" m="4" />
+<bg x="11370" y="310" w="20" h="10" m="4" />
+<bg x="11390" y="300" w="10" h="10" m="4" />
+<bg x="11210" y="250" w="20" h="10" m="4" />
+<bg x="11440" y="250" w="10" h="70" m="4" />
+<bg x="11450" y="250" w="20" h="10" m="4" />
+<bg x="11470" y="260" w="10" h="50" m="4" />
+<bg x="11450" y="310" w="20" h="10" m="4" />
+<bg x="11120" y="280" w="10" h="10" m="3" />
+<bg x="11120" y="250" w="10" h="20" m="3" />
+<bg x="11130" y="240" w="10" h="10" m="3" />
+<bg x="11140" y="220" w="10" h="20" m="3" />
+<bg x="11110" y="210" w="30" h="10" m="3" />
+<bg x="11100" y="220" w="10" h="10" m="3" />
+<bg x="11720" y="260" w="10" h="60" m="4" />
+<bg x="11750" y="260" w="10" h="60" m="4" />
+<bg x="11730" y="280" w="20" h="10" m="4" />
+<bg x="11800" y="250" w="10" h="70" m="4" />
+<bg x="11890" y="250" w="20" h="10" m="4" />
+<bg x="11810" y="280" w="20" h="10" m="4" />
+<bg x="11830" y="260" w="10" h="20" m="4" />
+<bg x="11810" y="250" w="20" h="10" m="4" />
+<bg x="11810" y="310" w="20" h="10" m="4" />
+<bg x="11830" y="290" w="10" h="20" m="4" />
+<bg x="11910" y="260" w="10" h="10" m="4" />
+<bg x="11880" y="260" w="10" h="50" m="4" />
+<bg x="11890" y="310" w="20" h="10" m="4" />
+<bg x="11910" y="300" w="10" h="10" m="4" />
+<bg x="11730" y="250" w="20" h="10" m="4" />
+<bg x="11960" y="250" w="10" h="70" m="4" />
+<bg x="11970" y="250" w="20" h="10" m="4" />
+<bg x="11990" y="260" w="10" h="50" m="4" />
+<bg x="11970" y="310" w="20" h="10" m="4" />
+<bg x="11640" y="280" w="10" h="10" m="3" />
+<bg x="11640" y="250" w="10" h="20" m="3" />
+<bg x="11650" y="240" w="10" h="10" m="3" />
+<bg x="11660" y="220" w="10" h="20" m="3" />
+<bg x="11630" y="210" w="30" h="10" m="3" />
+<bg x="11620" y="220" w="10" h="10" m="3" />
+<bg x="12240" y="260" w="10" h="60" m="4" />
+<bg x="12270" y="260" w="10" h="60" m="4" />
+<bg x="12250" y="280" w="20" h="10" m="4" />
+<bg x="12320" y="250" w="10" h="70" m="4" />
+<bg x="12410" y="250" w="20" h="10" m="4" />
+<bg x="12330" y="280" w="20" h="10" m="4" />
+<bg x="12350" y="260" w="10" h="20" m="4" />
+<bg x="12330" y="250" w="20" h="10" m="4" />
+<bg x="12330" y="310" w="20" h="10" m="4" />
+<bg x="12350" y="290" w="10" h="20" m="4" />
+<bg x="12430" y="260" w="10" h="10" m="4" />
+<bg x="12400" y="260" w="10" h="50" m="4" />
+<bg x="12410" y="310" w="20" h="10" m="4" />
+<bg x="12430" y="300" w="10" h="10" m="4" />
+<bg x="12250" y="250" w="20" h="10" m="4" />
+<bg x="12480" y="250" w="10" h="70" m="4" />
+<bg x="12490" y="250" w="20" h="10" m="4" />
+<bg x="12510" y="260" w="10" h="50" m="4" />
+<bg x="12490" y="310" w="20" h="10" m="4" />
+<bg x="12160" y="280" w="10" h="10" m="3" />
+<bg x="12160" y="250" w="10" h="20" m="3" />
+<bg x="12170" y="240" w="10" h="10" m="3" />
+<bg x="12180" y="220" w="10" h="20" m="3" />
+<bg x="12150" y="210" w="30" h="10" m="3" />
+<bg x="12140" y="220" w="10" h="10" m="3" />
+<bg x="12760" y="260" w="10" h="60" m="4" />
+<bg x="12790" y="260" w="10" h="60" m="4" />
+<bg x="12770" y="280" w="20" h="10" m="4" />
+<bg x="12840" y="250" w="10" h="70" m="4" />
+<bg x="12930" y="250" w="20" h="10" m="4" />
+<bg x="12850" y="280" w="20" h="10" m="4" />
+<bg x="12870" y="260" w="10" h="20" m="4" />
+<bg x="12850" y="250" w="20" h="10" m="4" />
+<bg x="12850" y="310" w="20" h="10" m="4" />
+<bg x="12870" y="290" w="10" h="20" m="4" />
+<bg x="12950" y="260" w="10" h="10" m="4" />
+<bg x="12920" y="260" w="10" h="50" m="4" />
+<bg x="12930" y="310" w="20" h="10" m="4" />
+<bg x="12950" y="300" w="10" h="10" m="4" />
+<bg x="12770" y="250" w="20" h="10" m="4" />
+<bg x="13000" y="250" w="10" h="70" m="4" />
+<bg x="13010" y="250" w="20" h="10" m="4" />
+<bg x="13030" y="260" w="10" h="50" m="4" />
+<bg x="13010" y="310" w="20" h="10" m="4" />
+<bg x="12680" y="280" w="10" h="10" m="3" />
+<bg x="12680" y="250" w="10" h="20" m="3" />
+<bg x="12690" y="240" w="10" h="10" m="3" />
+<bg x="12700" y="220" w="10" h="20" m="3" />
+<bg x="12670" y="210" w="30" h="10" m="3" />
+<bg x="12660" y="220" w="10" h="10" m="3" />
+<bg x="13280" y="260" w="10" h="60" m="4" />
+<bg x="13310" y="260" w="10" h="60" m="4" />
+<bg x="13290" y="280" w="20" h="10" m="4" />
+<bg x="13360" y="250" w="10" h="70" m="4" />
+<bg x="13450" y="250" w="20" h="10" m="4" />
+<bg x="13370" y="280" w="20" h="10" m="4" />
+<bg x="13390" y="260" w="10" h="20" m="4" />
+<bg x="13370" y="250" w="20" h="10" m="4" />
+<bg x="13370" y="310" w="20" h="10" m="4" />
+<bg x="13390" y="290" w="10" h="20" m="4" />
+<bg x="13470" y="260" w="10" h="10" m="4" />
+<bg x="13440" y="260" w="10" h="50" m="4" />
+<bg x="13450" y="310" w="20" h="10" m="4" />
+<bg x="13470" y="300" w="10" h="10" m="4" />
+<bg x="13290" y="250" w="20" h="10" m="4" />
+<bg x="13520" y="250" w="10" h="70" m="4" />
+<bg x="13530" y="250" w="20" h="10" m="4" />
+<bg x="13550" y="260" w="10" h="50" m="4" />
+<bg x="13530" y="310" w="20" h="10" m="4" />
+<bg x="13200" y="280" w="10" h="10" m="3" />
+<bg x="13200" y="250" w="10" h="20" m="3" />
+<bg x="13210" y="240" w="10" h="10" m="3" />
+<bg x="13220" y="220" w="10" h="20" m="3" />
+<bg x="13190" y="210" w="30" h="10" m="3" />
+<bg x="13180" y="220" w="10" h="10" m="3" />
+<bg x="1850" y="-1240" w="820" h="430" m="5" />
+<bg x="1970" y="-1120" w="50" h="10" m="3" />
+<bg x="1970" y="-1120" w="10" h="70" m="3" />
+<bg x="1970" y="-1060" w="50" h="10" m="3" />
+<bg x="1970" y="-1090" w="50" h="10" m="3" />
+<bg x="2030" y="-1110" w="10" h="60" m="3" />
+<bg x="2040" y="-1120" w="30" h="10" m="3" />
+<bg x="2070" y="-1110" w="10" h="60" m="3" />
+<bg x="2030" y="-1090" w="50" h="10" m="3" />
+<bg x="2130" y="-1110" w="10" h="10" m="3" />
+<bg x="2100" y="-1120" w="30" h="10" m="3" />
+<bg x="2090" y="-1110" w="10" h="10" m="3" />
+<bg x="2100" y="-1100" w="10" h="10" m="3" />
+<bg x="2110" y="-1090" w="10" h="10" m="3" />
+<bg x="2120" y="-1080" w="10" h="10" m="3" />
+<bg x="2130" y="-1070" w="10" h="10" m="3" />
+<bg x="2100" y="-1060" w="30" h="10" m="3" />
+<bg x="2090" y="-1070" w="10" h="10" m="3" />
+<bg x="2150" y="-1120" w="50" h="10" m="3" />
+<bg x="2170" y="-1120" w="10" h="70" m="3" />
+<bg x="2210" y="-1120" w="50" h="10" m="3" />
+<bg x="2210" y="-1120" w="10" h="70" m="3" />
+<bg x="2210" y="-1060" w="50" h="10" m="3" />
+<bg x="2210" y="-1090" w="50" h="10" m="3" />
+<bg x="2270" y="-1120" w="50" h="10" m="3" />
+<bg x="2270" y="-1120" w="10" h="70" m="3" />
+<bg x="2270" y="-1090" w="50" h="10" m="3" />
+<bg x="2310" y="-1120" w="10" h="40" m="3" />
+<bg x="2290" y="-1090" w="10" h="20" m="3" />
+<bg x="2310" y="-1060" w="10" h="10" m="3" />
+<bg x="2300" y="-1070" w="10" h="10" m="3" />
+<bg x="2360" y="-1120" w="50" h="10" m="3" />
+<bg x="2360" y="-1120" w="10" h="70" m="3" />
+<bg x="2360" y="-1060" w="50" h="10" m="3" />
+<bg x="2360" y="-1090" w="50" h="10" m="3" />
+<bg x="2460" y="-1110" w="10" h="10" m="3" />
+<bg x="2430" y="-1120" w="30" h="10" m="3" />
+<bg x="2420" y="-1110" w="10" h="50" m="3" />
+<bg x="2430" y="-1060" w="30" h="10" m="3" />
+<bg x="2460" y="-1090" w="10" h="30" m="3" />
+<bg x="2440" y="-1090" w="30" h="10" m="3" />
+<bg x="2520" y="-1110" w="10" h="10" m="3" />
+<bg x="2490" y="-1120" w="30" h="10" m="3" />
+<bg x="2480" y="-1110" w="10" h="50" m="3" />
+<bg x="2490" y="-1060" w="30" h="10" m="3" />
+<bg x="2520" y="-1090" w="10" h="30" m="3" />
+<bg x="2500" y="-1090" w="30" h="10" m="3" />
+<bg x="14540" y="260" w="10" h="50" m="6" />
+<bg x="14570" y="260" w="10" h="10" m="6" />
+<bg x="14560" y="270" w="10" h="10" m="6" />
+<bg x="14550" y="280" w="10" h="10" m="6" />
+<bg x="14560" y="290" w="10" h="10" m="6" />
+<bg x="14570" y="300" w="10" h="10" m="6" />
+<bg x="14590" y="260" w="10" h="50" m="6" />
+<bg x="14590" y="260" w="30" h="10" m="6" />
+<bg x="14590" y="300" w="30" h="10" m="6" />
+<bg x="14590" y="280" w="30" h="10" m="6" />
+<bg x="14630" y="260" w="10" h="20" m="6" />
+<bg x="14650" y="260" w="10" h="20" m="6" />
+<bg x="14640" y="280" w="10" h="30" m="6" />
+<bg x="14210" y="410" w="80" h="30" m="4" />
+<bg x="14220" y="400" w="60" h="30" m="4" />
+<bg x="14230" y="100" w="40" h="320" m="4" />
+<bg x="14210" y="80" w="80" h="30" m="4" />
+<bg x="14220" y="90" w="60" h="30" m="4" />
+<bg x="14240" y="130" w="20" h="260" m="7" />
+<bg x="-150" y="40" w="300" h="10" m="4" />
+<bg x="-150" y="60" w="300" h="10" m="4" />
+<bg x="-90" y="50" w="10" h="10" m="4" />
+<bg x="-70" y="50" w="10" h="10" m="4" />
+<bg x="-50" y="50" w="10" h="10" m="4" />
+<bg x="-30" y="50" w="10" h="10" m="4" />
+<bg x="20" y="50" w="10" h="10" m="4" />
+<bg x="40" y="50" w="10" h="10" m="4" />
+<bg x="60" y="50" w="10" h="10" m="4" />
+<bg x="80" y="50" w="10" h="10" m="4" />
+<bg x="8840" y="320" w="10" h="10" m="3" />
+<bg x="8840" y="290" w="10" h="20" m="3" />
+<bg x="8850" y="280" w="10" h="10" m="3" />
+<bg x="8860" y="260" w="10" h="20" m="3" />
+<bg x="8830" y="250" w="30" h="10" m="3" />
+<bg x="8820" y="260" w="10" h="10" m="3" />
+<bg x="9160" y="220" w="20" h="200" m="7" />
+<water x="-180" y="130" w="80" h="190" damage="1" />
+<water x="620" y="130" w="220" h="540" damage="1" />
+<water x="370" y="520" w="250" h="150" damage="1" />
+<water x="220" y="450" w="150" h="220" damage="0" />
+<water x="-100" y="-10" w="200" h="1010" damage="0" />
+<water x="-580" y="130" w="400" h="300" damage="1" />
+<water x="180" y="130" w="440" h="290" damage="1" />
+<water x="-1240" y="-50" w="170" h="480" damage="1" />
+<water x="-820" y="-50" w="240" h="480" damage="1" />
+<water x="-1070" y="-50" w="250" h="120" damage="1" />
+<water x="-1020" y="70" w="160" h="110" damage="0" />
+<water x="-1070" y="280" w="250" h="150" damage="1" />
+<water x="890" y="370" w="160" h="110" damage="0" />
+<water x="840" y="480" w="250" h="190" damage="1" />
+<water x="1090" y="130" w="150" h="540" damage="1" />
+<water x="840" y="130" w="250" h="140" damage="1" />
+<water x="100" y="850" w="1240" h="150" damage="0" />
+<water x="1340" y="410" w="180" h="590" damage="0" />
+<water x="1760" y="560" w="3340" h="100" damage="1000" />
+<water x="4150" y="-530" w="20" h="430" damage="1000" />
+<water x="4510" y="-180" w="20" h="740" damage="1000" />
+<water x="4310" y="-300" w="20" h="50" damage="1000" />
+<water x="4330" y="-270" w="70" h="20" damage="1000" />
+<water x="4410" y="-240" w="20" h="50" damage="1000" />
+<water x="4430" y="-210" w="70" h="20" damage="1000" />
+<water x="5100" y="560" w="140" h="100" damage="0" />
+<water x="5240" y="480" w="80" h="180" damage="0" />
+<water x="8440" y="420" w="220" h="140" damage="0" />
+<water x="5930" y="-240" w="2690" h="120" damage="1000" />
+<water x="9060" y="-200" w="160" h="60" damage="1000" />
+<water x="8960" y="-480" w="360" h="80" damage="1000" />
+<water x="9640" y="450" w="860" h="60" damage="1000" />
+<water x="10080" y="510" w="40" h="110" damage="1000" />
+<water x="9560" y="800" w="1080" h="80" damage="1000" />
+<water x="100" y="130" w="80" h="190" damage="1" />
+<water x="9800" y="680" w="40" h="120" damage="1000" />
+<water x="10640" y="660" w="80" h="220" damage="1000" />
+<water x="10640" y="470" w="80" h="190" damage="0" />
+<box x="-300" y="-40" w="200" h="190" m="0" />
+<box x="100" y="-40" w="200" h="190" m="0" />
+<box x="280" y="-500" w="320" h="510" m="0" />
+<box x="80" y="300" w="120" h="540" m="2" />
+<box x="350" y="400" w="290" h="140" m="2" />
+<box x="-200" y="300" w="120" h="900" m="2" />
+<box x="-600" y="400" w="300" h="800" m="2" />
+<box x="-1500" y="-700" w="2370" h="500" m="0" />
+<box x="-600" y="-500" w="320" h="510" m="0" />
+<box x="-600" y="-500" w="100" h="650" m="0" />
+<box x="-560" y="110" w="130" h="40" m="0" />
+<box x="500" y="-500" w="750" h="650" m="0" />
+<box x="430" y="110" w="130" h="40" m="0" />
+<box x="80" y="650" w="1170" h="250" m="2" />
+<box x="150" y="400" w="230" h="90" m="2" />
+<box x="150" y="430" w="90" h="410" m="-1" />
+<box x="-2500" y="-700" w="600" h="1900" m="0" />
+<box x="-880" y="50" w="80" h="250" m="2" />
+<box x="-1040" y="160" w="190" h="140" m="2" />
+<box x="-1090" y="50" w="90" h="250" m="2" />
+<box x="-1310" y="400" w="770" h="800" m="2" />
+<box x="-1500" y="-700" w="280" h="1900" m="0" />
+<box x="-1400" y="-300" w="900" h="270" m="0" />
+<box x="-2500" y="-730" w="3860" h="270" m="-1" />
+<box x="-1860" y="-700" w="460" h="1110" m="0" />
+<box x="-1930" y="-700" w="160" h="1900" m="0" />
+<box x="-2500" y="1180" w="730" h="50" m="-1" />
+<box x="-1500" y="1180" w="16500" h="50" m="-1" />
+<box x="-1810" y="390" w="350" h="40" m="-1" />
+<box x="1030" y="250" w="80" h="250" m="2" />
+<box x="870" y="250" w="190" h="140" m="2" />
+<box x="820" y="250" w="90" h="250" m="2" />
+<box x="1220" y="-500" w="140" h="1400" m="-1" />
+<box x="-500" y="400" w="330" h="800" m="2" />
+<box x="-200" y="980" w="1840" h="220" m="2" />
+<box x="1500" y="400" w="280" h="800" m="0" />
+<box x="1310" y="-730" w="440" h="950" m="0" />
+<box x="1620" y="-730" w="4080" h="230" m="0" />
+<box x="1700" y="640" w="3840" h="560" m="2" />
+<box x="1720" y="-590" w="1300" h="520" m="-1" />
+<box x="2880" y="-100" w="140" h="280" m="-1" />
+<box x="2580" y="400" w="40" h="40" m="-1" />
+<box x="2420" y="40" w="40" h="420" m="-1" />
+<box x="2880" y="-100" w="40" h="460" m="-1" />
+<box x="2860" y="480" w="240" h="40" m="-1" />
+<box x="3000" y="-600" w="40" h="780" m="-1" />
+<box x="3380" y="-40" w="40" h="180" m="-1" />
+<box x="3600" y="300" w="120" h="40" m="-1" />
+<box x="3350" y="460" w="100" h="60" m="-1" />
+<box x="3600" y="460" w="40" h="60" m="-1" />
+<box x="3800" y="-600" w="40" h="800" m="-1" />
+<box x="3820" y="300" w="40" h="220" m="-1" />
+<box x="3790" y="460" w="50" h="60" m="-1" />
+<box x="3700" y="160" w="40" h="180" m="-1" />
+<box x="3800" y="120" w="100" h="80" m="-1" />
+<box x="4000" y="-150" w="40" h="550" m="-1" />
+<box x="3960" y="-40" w="60" h="40" m="-1" />
+<box x="3820" y="-340" w="80" h="130" m="-1" />
+<box x="4140" y="-100" w="100" h="40" m="-1" />
+<box x="4020" y="60" w="60" h="340" m="-1" />
+<box x="3020" y="-600" w="820" h="340" m="0" />
+<box x="3660" y="160" w="180" h="40" m="-1" />
+<box x="4200" y="240" w="40" h="40" m="-1" />
+<box x="4320" y="240" w="40" h="40" m="-1" />
+<box x="4440" y="180" w="40" h="40" m="-1" />
+<box x="4500" y="180" w="40" h="40" m="-1" />
+<box x="4200" y="-280" w="40" h="40" m="-1" />
+<box x="4300" y="-340" w="40" h="40" m="-1" />
+<box x="4400" y="-280" w="40" h="40" m="-1" />
+<box x="4500" y="-220" w="40" h="40" m="-1" />
+<box x="5100" y="400" w="140" h="160" m="0" />
+<box x="5320" y="400" w="1180" h="800" m="0" />
+<box x="4670" y="-560" w="430" h="880" m="0" />
+<box x="4970" y="-560" w="660" h="760" m="0" />
+<box x="4200" y="-100" w="40" h="220" m="-1" />
+<box x="5580" y="-140" w="2920" h="300" m="0" />
+<box x="6400" y="440" w="1730" h="760" m="0" />
+<box x="7020" y="400" w="230" h="680" m="0" />
+<box x="7980" y="400" w="480" h="800" m="0" />
+<box x="8100" y="-730" w="850" h="490" m="0" />
+<box x="7750" y="-280" w="920" h="40" m="0" />
+<box x="5370" y="-730" w="2840" h="230" m="0" />
+<box x="8600" y="-730" w="300" h="890" m="0" />
+<box x="8400" y="540" w="300" h="660" m="0" />
+<box x="8640" y="400" w="940" h="800" m="0" />
+<box x="5950" y="-680" w="1900" h="220" m="0" />
+<box x="6560" y="-300" w="150" h="40" m="-1" />
+<box x="8800" y="-730" w="200" h="970" m="0" />
+<box x="5900" y="-280" w="90" h="40" m="0" />
+<box x="7750" y="-300" w="100" h="40" m="-1" />
+<box x="5580" y="-260" w="370" h="190" m="0" />
+<box x="9040" y="-160" w="200" h="340" m="2" />
+<box x="9280" y="-600" w="210" h="610" m="0" />
+<box x="8860" y="-730" w="650" h="290" m="-1" />
+<box x="9340" y="-730" w="1620" h="970" m="0" />
+<box x="9280" y="30" w="210" h="210" m="0" />
+<box x="9040" y="90" w="200" h="150" m="0" />
+<box x="1880" y="120" w="560" h="340" m="-1" />
+<box x="9620" y="430" w="40" h="20" m="-1" />
+<box x="9630" y="430" w="60" h="30" m="-1" />
+<box x="9640" y="430" w="860" h="40" m="-1" />
+<box x="9480" y="860" w="1320" h="340" m="2" />
+<box x="10580" y="400" w="60" h="400" m="0" />
+<box x="10500" y="430" w="20" h="20" m="-1" />
+<box x="10470" y="430" w="40" h="30" m="-1" />
+<box x="10720" y="400" w="3280" h="800" m="0" />
+<box x="9620" y="400" w="900" h="40" m="0" />
+<box x="10500" y="400" w="40" h="30" m="0" />
+<box x="10500" y="420" w="40" h="20" m="-1" />
+<box x="2580" y="100" w="40" h="40" m="-1" />
+<box x="2740" y="240" w="40" h="40" m="-1" />
+<box x="3340" y="100" w="70" h="400" m="-1" />
+<box x="4050" y="240" w="70" h="40" m="-1" />
+<box x="10900" y="-730" w="3100" h="910" m="0" />
+<box x="1800" y="-900" w="900" h="230" m="-1" />
+<box x="-2500" y="-1300" w="4400" h="630" m="-1" />
+<box x="1800" y="-1300" w="900" h="100" m="-1" />
+<box x="2600" y="-1300" w="12400" h="620" m="-1" />
+<box x="13900" y="-730" w="1100" h="830" m="0" />
+<box x="13960" y="440" w="1040" h="760" m="0" />
+<box x="14500" y="400" w="400" h="200" m="0" />
+<box x="14500" y="0" w="400" h="180" m="0" />
+<box x="14700" y="-730" w="300" h="1930" m="0" />
+<box x="14190" y="420" w="120" h="40" m="-1" />
+<box x="14180" y="430" w="140" h="30" m="-1" />
+<box x="2740" y="440" w="40" h="40" m="-1" />
+<box x="2900" y="-300" w="200" h="660" m="-1" />
+<box x="3200" y="260" w="210" h="260" m="-1" />
+<box x="3820" y="300" w="80" h="40" m="-1" />
+<box x="3820" y="-250" w="100" h="40" m="-1" />
+<box x="4200" y="80" w="150" h="40" m="-1" />
+<box x="1740" y="-130" w="40" h="390" m="0" />
+<box x="1890" y="-910" w="70" h="30" m="1" />
+<door uid="#door*1" x="-80" y="430" w="160" h="40" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*2" x="-80" y="490" w="160" h="40" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*4" x="-80" y="550" w="160" h="40" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*5" x="-80" y="610" w="160" h="40" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*7" x="-140" y="-200" w="40" h="160" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#door*8" x="100" y="-200" w="40" h="160" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#door*9" x="0" y="-40" w="100" h="40" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#door*10" x="-100" y="-40" w="100" h="40" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#door*11" x="-840" y="300" w="40" h="100" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*6" x="820" y="150" w="40" h="100" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*12" x="0" y="800" w="80" h="40" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*13" x="-80" y="800" w="80" h="40" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*16" x="1360" y="400" w="70" h="40" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*17" x="1430" y="400" w="70" h="40" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*3" x="4010" y="-500" w="20" h="350" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*14" x="4580" y="-220" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="5" vis="true" />
+<door uid="#door*18" x="5440" y="200" w="100" h="200" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*19" x="5900" y="160" w="40" h="240" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*20" x="5980" y="160" w="40" h="240" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*21" x="6060" y="160" w="40" h="240" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*22" x="6140" y="160" w="40" h="240" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*1" x="6700" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*2" x="6540" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*3" x="6620" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*4" x="6780" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door5*1" x="6890" y="160" w="90" h="280" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#door1*9" x="7530" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*8" x="7690" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*10" x="7770" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*11" x="7450" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door5*2" x="7850" y="160" w="90" h="280" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#door1*5" x="7290" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*7" x="7610" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door1*6" x="7370" y="420" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*25" x="7820" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*28" x="7800" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*33" x="7780" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*24" x="7760" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*23" x="7740" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*26" x="7720" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*29" x="7700" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*34" x="7680" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*27" x="7660" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*31" x="7640" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*36" x="7620" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*30" x="7600" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*35" x="7580" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*37" x="7560" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*44" x="7540" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*32" x="7520" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*38" x="7500" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*39" x="7480" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*51" x="7460" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*40" x="7440" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*47" x="7420" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*57" x="7400" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*42" x="7380" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*43" x="7360" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*46" x="7340" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*49" x="7320" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*45" x="7300" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*52" x="7280" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*61" x="7260" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*54" x="7240" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*60" x="7220" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*56" x="7200" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*48" x="7180" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*41" x="7160" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*62" x="7140" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*50" x="7120" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*66" x="7100" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*55" x="7080" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*63" x="7060" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*65" x="7040" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*53" x="7020" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*64" x="7000" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*69" x="6980" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*58" x="6960" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*67" x="6940" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*75" x="6920" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*74" x="6900" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*71" x="6880" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*59" x="6860" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*80" x="6840" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*76" x="6820" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*73" x="6800" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*81" x="6780" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*87" x="6760" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*78" x="6740" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*72" x="6720" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*70" x="6700" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*82" x="6680" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*84" x="6580" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*86" x="6560" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*68" x="6540" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*85" x="6520" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*89" x="6500" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*95" x="6480" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*90" x="6460" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*91" x="6440" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*92" x="6420" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*88" x="6400" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*79" x="6380" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*93" x="6360" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*96" x="6340" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*97" x="6320" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*94" x="6300" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*98" x="6280" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*101" x="6260" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*100" x="6240" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*102" x="6220" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*99" x="6200" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*106" x="6180" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*103" x="6160" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*109" x="6140" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*104" x="6120" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*108" x="6100" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*111" x="6080" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*113" x="6060" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*116" x="6040" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*119" x="6020" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*105" x="6000" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*115" x="5980" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*122" x="5960" y="-530" w="10" h="80" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*77" x="8150" y="160" w="100" h="240" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#Block" x="9000" y="400" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="2" vis="true" />
+<door uid="#door*136" x="9320" y="240" w="120" h="160" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#door*121" x="9210" y="150" w="100" h="90" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#Block2" x="9580" y="400" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="2" vis="true" />
+<door uid="#door*137" x="10410" y="240" w="120" h="160" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door uid="#door*118" x="10540" y="400" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10000" vis="true" />
+<door uid="#door*117" x="9620" y="400" w="40" h="40" moving="false" tarx="0" tary="0" maxspeed="10000" vis="true" />
+<door uid="#door*15" x="10830" y="240" w="110" h="160" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door134*1" x="11490" y="180" w="80" h="320" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door134*2" x="12010" y="180" w="80" h="320" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door134*3" x="12530" y="180" w="80" h="320" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door134*5" x="13050" y="180" w="80" h="320" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door134*4" x="13570" y="180" w="80" h="320" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*123" x="10980" y="400" w="80" h="60" moving="false" tarx="0" tary="0" maxspeed="4" vis="true" />
+<door uid="#door*114" x="11060" y="420" w="20" h="20" moving="false" tarx="0" tary="0" maxspeed="4" vis="true" />
+<door uid="#door*107" x="11000" y="460" w="40" h="30" moving="false" tarx="0" tary="0" maxspeed="4" vis="true" />
+<door uid="#door*120" x="11060" y="420" w="20" h="20" moving="false" tarx="0" tary="0" maxspeed="4" vis="true" />
+<door uid="#door*134" x="13720" y="470" w="30" h="30" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*128" x="13700" y="400" w="70" h="70" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*110" x="13680" y="410" w="20" h="20" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*133" x="13680" y="440" w="20" h="20" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*131" x="13680" y="440" w="20" h="20" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*153" x="13680" y="410" w="20" h="20" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*160" x="13670" y="400" w="60" h="160" moving="false" tarx="0" tary="0" maxspeed="20" vis="true" />
+<door uid="#door*154" x="13700" y="420" w="260" h="40" moving="false" tarx="0" tary="0" maxspeed="20" vis="true" />
+<door uid="#door*130" x="13700" y="500" w="260" h="40" moving="false" tarx="0" tary="0" maxspeed="20" vis="true" />
+<door uid="#door*175" x="13860" y="180" w="100" h="220" moving="false" tarx="0" tary="0" maxspeed="0.5" vis="true" />
+<door uid="#door*139" x="14810" y="-730" w="190" h="1930" moving="false" tarx="0" tary="0" maxspeed="30" vis="true" />
+<door uid="#door*147" x="2020" y="-910" w="320" h="20" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*124" x="2560" y="-920" w="-70" h="-70" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*125" x="2490" y="-930" w="-20" h="-20" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*140" x="2490" y="-960" w="-20" h="-20" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*129" x="2540" y="-880" w="-30" h="-40" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<door uid="#door*145" x="1940" y="-940" w="20" h="20" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*146" x="1900" y="-950" w="50" h="50" moving="false" tarx="0" tary="0" maxspeed="10" vis="false" />
+<door uid="#door*135" x="-280" y="-420" w="560" h="70" moving="false" tarx="0" tary="0" maxspeed="0.3" vis="true" />
+<door uid="#door*126" x="8920" y="550" w="20" h="20" moving="false" tarx="0" tary="0" maxspeed="0" vis="false" />
+<decor uid="#decor*1" model="teleport" at="-1" x="8080" y="400" addx="0" addy="0" />
+<decor uid="#decor*2" model="teleport2" at="-1" x="8030" y="-500" addx="0" addy="0" />
+<decor uid="#decor*3" model="teleport" at="-1" x="5710" y="-260" addx="0" addy="0" />
+<decor uid="#decor*6" model="teleport2_x" at="-1" x="8080" y="160" addx="0" addy="0" />
+<decor uid="#decor*4" model="ray_right" at="-1" x="9340" y="20" addx="0" addy="0" />
+<decor uid="#decor*8" model="ray_left" at="-1" x="2460" y="150" addx="0" addy="0" />
+<decor uid="#decor*9" model="ray_right" at="-1" x="2880" y="290" addx="0" addy="0" />
+<decor uid="#decor*10" model="ray_left" at="-1" x="2460" y="450" addx="0" addy="0" />
+<decor uid="#decor*5" model="final_place" at="-1" x="2180" y="-910" addx="0" addy="0" />
+<decor uid="#decor*11" model="stone2" at="-1" x="1930" y="-930" addx="0" addy="0" />
+<gun uid="#gun*10" x="1530" y="390" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*11" x="1530" y="390" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*12" x="5210" y="390" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*13" x="5210" y="390" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*14" x="5350" y="390" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*15" x="5350" y="390" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*16" x="8430" y="390" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*17" x="8670" y="390" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#BNG" x="14250" y="410" model="gun_bfg" command="-1" upg="0" />
+<gun uid="#BNG*1" x="14250" y="410" model="gun_bfg" command="-1" upg="0" />
+<gun uid="#BNG*2" x="14250" y="410" model="gun_bfg" command="-1" upg="0" />
+<gun uid="#BNG*3" x="14250" y="410" model="gun_bfg" command="-1" upg="0" />
+<gun uid="#BNG*4" x="14250" y="410" model="gun_bfg" command="-1" upg="0" />
+<gun uid="#BNG*5" x="14250" y="410" model="gun_bfg" command="-1" upg="0" />
+<gun uid="#BNG*6" x="14250" y="410" model="gun_bfg" command="-1" upg="0" />
+<gun uid="#BNG*9" x="14250" y="410" model="gun_bfg" command="-1" upg="0" />
+<gun uid="#gun*19" x="-260" y="-50" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*20" x="-230" y="-50" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*21" x="-200" y="-50" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*22" x="-170" y="-50" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*23" x="170" y="-50" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*25" x="200" y="-50" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*26" x="230" y="-50" model="gun_defibrillator" command="-1" upg="0" />
+<gun uid="#gun*29" x="260" y="-50" model="gun_defibrillator" command="-1" upg="0" />
+<lamp uid="#light*1" x="0" y="-130" power="1" flare="false" />
+<lamp uid="#light*3" x="0" y="680" power="1" flare="false" />
+<lamp uid="#light*4" x="-370" y="70" power="1" flare="false" />
+<lamp uid="#light*6" x="-370" y="220" power="1" flare="false" />
+<lamp uid="#light*5" x="-780" y="20" power="1" flare="false" />
+<lamp uid="#light*8" x="-940" y="110" power="1" flare="false" />
+<lamp uid="#light*9" x="-1140" y="330" power="1" flare="false" />
+<lamp uid="#light*11" x="380" y="80" power="1" flare="false" />
+<lamp uid="#light*12" x="640" y="240" power="1" flare="false" />
+<lamp uid="#light*18" x="450" y="580" power="1" flare="false" />
+<lamp uid="#light*16" x="280" y="510" power="1" flare="false" />
+<lamp uid="#light*21" x="1010" y="560" power="1" flare="false" />
+<lamp uid="#light*22" x="1170" y="340" power="1" flare="false" />
+<lamp uid="#light*23" x="-1140" y="70" power="1" flare="false" />
+<lamp uid="#light*13" x="10" y="940" power="1" flare="false" />
+<lamp uid="#light*7" x="410" y="940" power="1" flare="false" />
+<lamp uid="#light*10" x="880" y="940" power="1" flare="false" />
+<lamp uid="#light*35" x="1350" y="940" power="1" flare="false" />
+<lamp uid="#light*14" x="1440" y="680" power="1" flare="false" />
+<lamp uid="#light*34" x="1510" y="310" power="1" flare="false" />
+<lamp uid="#light*38" x="2160" y="30" power="1" flare="false" />
+<lamp uid="#light*39" x="2670" y="60" power="1" flare="false" />
+<lamp uid="#light*41" x="3110" y="410" power="1" flare="false" />
+<lamp uid="#light*42" x="3580" y="450" power="1" flare="false" />
+<lamp uid="#light*43" x="3930" y="440" power="1" flare="false" />
+<lamp uid="#light*44" x="3620" y="0" power="1" flare="false" />
+<lamp uid="#light*45" x="3950" y="50" power="1" flare="false" />
+<lamp uid="#light*46" x="3230" y="10" power="1" flare="false" />
+<lamp uid="#light*48" x="3960" y="-410" power="1" flare="false" />
+<lamp uid="#light*54" x="4370" y="-140" power="1" flare="false" />
+<lamp uid="#light*55" x="4400" y="-450" power="1" flare="false" />
+<lamp uid="#light*57" x="4270" y="220" power="1" flare="false" />
+<lamp uid="#light*58" x="4720" y="440" power="1" flare="false" />
+<lamp uid="#light*56" x="5270" y="330" power="1" flare="false" />
+<lamp uid="#light*60" x="5190" y="600" power="1" flare="false" />
+<lamp uid="#light*59" x="6110" y="310" power="1" flare="false" />
+<lamp uid="#light*61" x="6770" y="270" power="1" flare="false" />
+<lamp uid="#light*62" x="7480" y="280" power="1" flare="false" />
+<lamp uid="#light*65" x="8550" y="280" power="1" flare="false" />
+<lamp uid="#light*64" x="9110" y="300" power="1" flare="false" />
+<lamp uid="#light*69" x="8540" y="-310" power="1" flare="false" />
+<lamp uid="#light*63" x="8290" y="-520" power="1" flare="false" />
+<lamp uid="#light*67" x="7610" y="-180" power="1" flare="false" />
+<lamp uid="#light*68" x="7810" y="-350" power="1" flare="false" />
+<lamp uid="#light*71" x="7110" y="-350" power="1" flare="false" />
+<lamp uid="#light*73" x="6440" y="-200" power="1" flare="false" />
+<lamp uid="#light*66" x="6040" y="-360" power="1" flare="false" />
+<lamp uid="#light*72" x="9140" y="-360" power="1" flare="false" />
+<lamp uid="#light*74" x="9260" y="80" power="1" flare="false" />
+<lamp uid="#light*75" x="9940" y="320" power="1" flare="false" />
+<lamp uid="#light*76" x="9820" y="640" power="1" flare="false" />
+<lamp uid="#light*79" x="10290" y="650" power="1" flare="false" />
+<lamp uid="#light*80" x="10680" y="630" power="1" flare="false" />
+<lamp uid="#light*81" x="10660" y="320" power="1" flare="false" />
+<lamp uid="#light*47" x="3780" y="320" power="1" flare="false" />
+<lamp uid="#light*82" x="11280" y="200" power="1" flare="false" />
+<lamp uid="#light*83" x="11790" y="200" power="1" flare="false" />
+<lamp uid="#light*84" x="12310" y="200" power="1" flare="false" />
+<lamp uid="#light*86" x="12830" y="200" power="1" flare="false" />
+<lamp uid="#light*85" x="13340" y="200" power="1" flare="false" />
+<lamp uid="#light*2" x="2260" y="-1180" power="1" flare="true" />
+<lamp uid="#light*87" x="13860" y="300" power="1" flare="false" />
+<lamp uid="#light*89" x="14460" y="300" power="1" flare="false" />
+<lamp uid="#light*40" x="1830" y="220" power="1" flare="false" />
+<lamp uid="#light*51" x="2060" y="490" power="1" flare="false" />
+<lamp uid="#light*50" x="2670" y="360" power="1" flare="false" />
+<region uid="#region*1" x="80" y="430" w="160" h="40" use_target="-1" use_on="0" />
+<region uid="#region*2" x="-240" y="490" w="160" h="40" use_target="-1" use_on="0" />
+<region uid="#region*4" x="80" y="550" w="160" h="40" use_target="-1" use_on="0" />
+<region uid="#region*3" x="-100" y="620" w="200" h="250" use_target="#trigger*35" use_on="1" />
+<region uid="#region*5" x="-240" y="610" w="160" h="40" use_target="-1" use_on="0" />
+<region uid="#region*6" x="-510" y="10" w="90" h="120" use_target="#trigger*1" use_on="1" />
+<region uid="#region*8" x="-140" y="-360" w="40" h="160" use_target="-1" use_on="0" />
+<region uid="#region*9" x="100" y="-360" w="40" h="160" use_target="-1" use_on="0" />
+<region uid="#region*10" x="100" y="-40" w="100" h="40" use_target="-1" use_on="0" />
+<region uid="#region*7" x="-220" y="-150" w="90" h="130" use_target="#trigger*2" use_on="1" />
+<region uid="#region*13" x="130" y="-150" w="90" h="130" use_target="#trigger*2" use_on="1" />
+<region uid="#region*19" x="220" y="470" w="150" h="120" use_target="#trigger*9" use_on="1" />
+<region uid="#region*14" x="-200" y="-40" w="100" h="40" use_target="-1" use_on="0" />
+<region uid="#region*15" x="-840" y="400" w="40" h="100" use_target="-1" use_on="0" />
+<region uid="#region*21" x="-930" y="280" w="90" h="160" use_target="#trigger*10" use_on="1" />
+<region uid="#region*20" x="-290" y="-150" w="60" h="80" use_target="-1" use_on="0" />
+<region uid="#region*29" x="230" y="-150" w="60" h="80" use_target="-1" use_on="0" />
+<region uid="#region*27" x="-260" y="-150" w="60" h="80" use_target="-1" use_on="0" />
+<region uid="#region*35" x="200" y="-150" w="60" h="80" use_target="-1" use_on="0" />
+<region uid="#region*44" x="-230" y="-150" w="60" h="80" use_target="-1" use_on="0" />
+<region uid="#region*46" x="170" y="-150" w="60" h="80" use_target="-1" use_on="0" />
+<region uid="#region*50" x="140" y="-150" w="60" h="80" use_target="-1" use_on="0" />
+<region uid="#region*56" x="-200" y="-150" w="60" h="80" use_target="-1" use_on="0" />
+<region uid="#region*64" x="-1810" y="410" w="350" h="90" use_target="#trigger*11" use_on="6" />
+<region uid="#region*69" x="820" y="50" w="40" h="100" use_target="-1" use_on="0" />
+<region uid="#region*57" x="870" y="130" w="90" h="160" use_target="#trigger*32" use_on="1" />
+<region uid="#region*65" x="80" y="800" w="80" h="40" use_target="-1" use_on="0" />
+<region uid="#region*66" x="-160" y="800" w="80" h="40" use_target="-1" use_on="0" />
+<region uid="#region*77" x="1290" y="400" w="70" h="40" use_target="-1" use_on="0" />
+<region uid="#region*62" x="1340" y="400" w="180" h="170" use_target="#trigger*46" use_on="1" />
+<region uid="#region*78" x="1500" y="400" w="70" h="40" use_target="-1" use_on="0" />
+<region uid="#region*79" x="420" y="870" w="60" h="140" use_target="#trigger*41" use_on="6" />
+<region uid="#region*58" x="1650" y="170" w="80" h="270" use_target="#trigger*36" use_on="6" />
+<region uid="#region*61" x="4010" y="-850" w="20" h="350" use_target="-1" use_on="0" />
+<region uid="#region*84" x="3840" y="-450" w="80" h="130" use_target="#trigger*47" use_on="1" />
+<region uid="#region*74" x="4580" y="400" w="40" h="40" use_target="#trigger*49" use_on="5" />
+<region uid="#region*75" x="5060" y="400" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region*67" x="5440" y="0" w="100" h="200" use_target="-1" use_on="0" />
+<region uid="#region*70" x="4570" y="-340" w="60" h="160" use_target="#trigger*59" use_on="1" />
+<region uid="#region*60" x="5360" y="270" w="80" h="170" use_target="#trigger*45" use_on="1" />
+<region uid="#region*38" x="5900" y="-80" w="40" h="240" use_target="-1" use_on="0" />
+<region uid="#region*51" x="5980" y="-80" w="40" h="240" use_target="-1" use_on="0" />
+<region uid="#region*71" x="6060" y="-80" w="40" h="240" use_target="-1" use_on="0" />
+<region uid="#region*80" x="6140" y="-80" w="40" h="240" use_target="-1" use_on="0" />
+<region uid="#region*18" x="5540" y="100" w="70" h="340" use_target="#trigger*16" use_on="6" />
+<region uid="#region*82" x="5770" y="100" w="70" h="340" use_target="#trigger*6" use_on="6" />
+<region uid="#region*68" x="5900" y="160" w="40" h="240" use_target="-1" use_on="0" />
+<region uid="#region*52" x="5980" y="160" w="40" h="240" use_target="-1" use_on="0" />
+<region uid="#region*72" x="6060" y="160" w="40" h="240" use_target="-1" use_on="0" />
+<region uid="#region*81" x="6140" y="160" w="40" h="240" use_target="-1" use_on="0" />
+<region uid="#region*96" x="5860" y="120" w="360" h="150" use_target="#trigger*19" use_on="8" />
+<region uid="#region2*1" x="6700" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*2" x="6700" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*3" x="6540" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*4" x="6540" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*5" x="6620" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*8" x="6620" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*7" x="6780" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*9" x="6780" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region10*1" x="6690" y="310" w="60" h="140" use_target="#trigger1*1" use_on="8" />
+<region uid="#region10*2" x="6530" y="310" w="60" h="140" use_target="#trigger1*2" use_on="8" />
+<region uid="#region10*3" x="6610" y="310" w="60" h="140" use_target="#trigger1*3" use_on="8" />
+<region uid="#region10*4" x="6770" y="310" w="60" h="140" use_target="#trigger1*4" use_on="8" />
+<region uid="#region14*1" x="6890" y="-120" w="90" h="280" use_target="-1" use_on="0" />
+<region uid="#region105*1" x="6280" y="120" w="140" h="330" use_target="#trigger*29" use_on="6" />
+<region uid="#region106*1" x="7110" y="120" w="120" h="330" use_target="#trigger102*1" use_on="6" />
+<region uid="#region2*21" x="7530" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*14" x="7530" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*19" x="7690" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*20" x="7690" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*25" x="7770" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*16" x="7770" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*18" x="7450" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*17" x="7450" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region10*7" x="7520" y="310" w="60" h="140" use_target="#trigger1*10" use_on="8" />
+<region uid="#region10*10" x="7680" y="310" w="60" h="140" use_target="#trigger1*11" use_on="8" />
+<region uid="#region10*11" x="7760" y="310" w="60" h="140" use_target="#trigger1*8" use_on="8" />
+<region uid="#region10*8" x="7440" y="310" w="60" h="140" use_target="#trigger1*13" use_on="8" />
+<region uid="#region14*2" x="7850" y="-120" w="90" h="280" use_target="-1" use_on="0" />
+<region uid="#region2*6" x="7290" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*10" x="7290" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region10*5" x="7280" y="310" w="60" h="140" use_target="#trigger1*5" use_on="8" />
+<region uid="#region2*13" x="7610" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*12" x="7610" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region10*6" x="7600" y="310" w="60" h="140" use_target="#trigger1*7" use_on="8" />
+<region uid="#region2*15" x="7370" y="440" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region2*11" x="7370" y="420" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region10*9" x="7360" y="310" w="60" h="140" use_target="#trigger1*6" use_on="8" />
+<region uid="#region*31" x="8020" y="220" w="120" h="200" use_target="-1" use_on="0" />
+<region uid="#region*73" x="7970" y="-540" w="120" h="200" use_target="-1" use_on="0" />
+<region uid="#region*36" x="5670" y="-380" w="80" h="140" use_target="#trigger*56" use_on="1" />
+<region uid="#region*63" x="8040" y="280" w="80" h="140" use_target="#trigger*55" use_on="1" />
+<region uid="#region*90" x="5650" y="-430" w="120" h="200" use_target="-1" use_on="0" />
+<region uid="#region*91" x="7840" y="-530" w="90" h="270" use_target="#trigger*71" use_on="6" />
+<region uid="#region*92" x="6570" y="-540" w="130" h="260" use_target="#trigger*72" use_on="6" />
+<region uid="#region*89" x="8020" y="130" w="120" h="200" use_target="-1" use_on="0" />
+<region uid="#region*87" x="8150" y="-80" w="100" h="240" use_target="-1" use_on="0" />
+<region uid="#region*48" x="8260" y="130" w="140" h="300" use_target="#trigger*44" use_on="6" />
+<region uid="#region*101" x="9320" y="80" w="120" h="160" use_target="-1" use_on="0" />
+<region uid="#Block_region" x="9000" y="-480" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region*28" x="9210" y="20" w="100" h="150" use_target="#trigger*54" use_on="1" />
+<region uid="#region*76" x="9110" y="150" w="100" h="90" use_target="-1" use_on="0" />
+<region uid="#Block_region*1" x="9320" y="-240" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#Block_region*2" x="9240" y="30" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#Block_region*3" x="9000" y="400" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region*85" x="9050" y="290" w="80" h="130" use_target="#trigger*67" use_on="1" />
+<region uid="#Block_region1" x="9580" y="620" w="40" h="40" use_target="#trigger*61" use_on="5" />
+<region uid="#Block_region1*1" x="10600" y="620" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region*83" x="9480" y="180" w="80" h="250" use_target="#trigger*34" use_on="6" />
+<region uid="#Block_region1*2" x="10380" y="860" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region*93" x="9570" y="290" w="60" h="130" use_target="#trigger*66" use_on="1" />
+<region uid="#Block_region1*3" x="10540" y="400" w="40" h="40" use_target="#trigger*80" use_on="5" />
+<region uid="#region*102" x="10410" y="80" w="120" h="160" use_target="-1" use_on="0" />
+<region uid="#Block_region1*4" x="9580" y="400" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region*105" x="10570" y="290" w="80" h="130" use_target="#trigger*58" use_on="1" />
+<region uid="#region*111" x="10500" y="400" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region*95" x="9620" y="400" w="40" h="40" use_target="-1" use_on="0" />
+<region uid="#region*88" x="9780" y="290" w="80" h="130" use_target="#trigger*77" use_on="1" />
+<region uid="#region*99" x="10060" y="290" w="80" h="130" use_target="#trigger*78" use_on="1" />
+<region uid="#region*97" x="10310" y="290" w="80" h="130" use_target="#trigger*79" use_on="1" />
+<region uid="#region*103" x="10830" y="80" w="110" h="160" use_target="-1" use_on="0" />
+<region uid="#region*107" x="10760" y="290" w="80" h="130" use_target="#trigger*95" use_on="1" />
+<region uid="#region*114" x="10960" y="180" w="120" h="270" use_target="#trigger*76" use_on="6" />
+<region uid="#region151*1" x="11090" y="280" w="70" h="140" use_target="#trigger118*1" use_on="1" />
+<region uid="#region151*2" x="11190" y="280" w="60" h="140" use_target="#trigger118*2" use_on="1" />
+<region uid="#region151*3" x="11270" y="280" w="60" h="140" use_target="#trigger118*3" use_on="1" />
+<region uid="#region151*4" x="11350" y="280" w="60" h="140" use_target="#trigger118*4" use_on="1" />
+<region uid="#region151*5" x="11430" y="280" w="60" h="140" use_target="#trigger118*5" use_on="1" />
+<region uid="#region156*1" x="11490" y="-140" w="80" h="320" use_target="-1" use_on="0" />
+<region uid="#region151*7" x="11610" y="280" w="70" h="140" use_target="#trigger118*7" use_on="1" />
+<region uid="#region151*6" x="11950" y="280" w="60" h="140" use_target="#trigger118*11" use_on="1" />
+<region uid="#region151*9" x="11790" y="280" w="60" h="140" use_target="#trigger118*10" use_on="1" />
+<region uid="#region151*8" x="11870" y="280" w="60" h="140" use_target="#trigger118*6" use_on="1" />
+<region uid="#region151*11" x="11710" y="280" w="60" h="140" use_target="#trigger118*9" use_on="1" />
+<region uid="#region156*2" x="12010" y="-140" w="80" h="320" use_target="-1" use_on="0" />
+<region uid="#region151*12" x="12130" y="280" w="70" h="140" use_target="#trigger118*8" use_on="1" />
+<region uid="#region151*14" x="12230" y="280" w="60" h="140" use_target="#trigger118*13" use_on="1" />
+<region uid="#region151*10" x="12470" y="280" w="60" h="140" use_target="#trigger118*17" use_on="1" />
+<region uid="#region151*13" x="12390" y="280" w="60" h="140" use_target="#trigger118*12" use_on="1" />
+<region uid="#region151*15" x="12310" y="280" w="60" h="140" use_target="#trigger118*15" use_on="1" />
+<region uid="#region156*3" x="12530" y="-140" w="80" h="320" use_target="-1" use_on="0" />
+<region uid="#region151*16" x="12650" y="280" w="70" h="140" use_target="#trigger118*16" use_on="1" />
+<region uid="#region151*17" x="12990" y="280" w="60" h="140" use_target="#trigger118*21" use_on="1" />
+<region uid="#region151*19" x="12830" y="280" w="60" h="140" use_target="#trigger118*20" use_on="1" />
+<region uid="#region151*22" x="12910" y="280" w="60" h="140" use_target="#trigger118*24" use_on="1" />
+<region uid="#region151*20" x="12750" y="280" w="60" h="140" use_target="#trigger118*14" use_on="1" />
+<region uid="#region156*4" x="13050" y="-140" w="80" h="320" use_target="-1" use_on="0" />
+<region uid="#region151*21" x="13170" y="280" w="70" h="140" use_target="#trigger118*18" use_on="1" />
+<region uid="#region151*18" x="13270" y="280" w="60" h="140" use_target="#trigger118*25" use_on="1" />
+<region uid="#region151*25" x="13350" y="280" w="60" h="140" use_target="#trigger118*26" use_on="1" />
+<region uid="#region151*26" x="13510" y="280" w="60" h="140" use_target="#trigger118*35" use_on="1" />
+<region uid="#region151*23" x="13430" y="280" w="60" h="140" use_target="#trigger118*19" use_on="1" />
+<region uid="#region156*5" x="13570" y="-140" w="80" h="320" use_target="-1" use_on="0" />
+<region uid="#region*100" x="10980" y="400" w="80" h="60" use_target="-1" use_on="0" />
+<region uid="#region*128" x="11060" y="420" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*98" x="11000" y="460" w="40" h="30" use_target="-1" use_on="0" />
+<region uid="#region*104" x="10980" y="310" w="80" h="60" use_target="-1" use_on="0" />
+<region uid="#region*129" x="11060" y="330" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*106" x="11000" y="370" w="40" h="30" use_target="-1" use_on="0" />
+<region uid="#region*109" x="11070" y="330" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*110" x="14740" y="330" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*112" x="13680" y="310" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*86" x="13680" y="340" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*122" x="13700" y="300" w="70" h="70" use_target="-1" use_on="0" />
+<region uid="#region*117" x="13720" y="370" w="30" h="30" use_target="-1" use_on="0" />
+<region uid="#region*121" x="13670" y="310" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*115" x="13670" y="340" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*108" x="10880" y="310" w="20" h="20" use_target="#trigger*90" use_on="5" />
+<region uid="#region*120" x="10880" y="340" w="20" h="20" use_target="#trigger*91" use_on="5" />
+<region uid="#region*113" x="13680" y="410" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*116" x="13680" y="440" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*123" x="13700" y="400" w="70" h="70" use_target="-1" use_on="0" />
+<region uid="#region*118" x="13720" y="470" w="30" h="30" use_target="-1" use_on="0" />
+<region uid="#region*119" x="10880" y="430" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*136" x="10960" y="210" w="60" h="160" use_target="#trigger*63" use_on="5" />
+<region uid="#region*134" x="10990" y="230" w="260" h="40" use_target="-1" use_on="0" />
+<region uid="#region*131" x="10990" y="310" w="260" h="40" use_target="-1" use_on="0" />
+<region uid="#region*137" x="10810" y="560" w="60" h="160" use_target="-1" use_on="0" />
+<region uid="#region*139" x="10840" y="580" w="260" h="40" use_target="-1" use_on="0" />
+<region uid="#region*141" x="10840" y="660" w="260" h="40" use_target="-1" use_on="0" />
+<region uid="#region*150" x="11270" y="190" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*151" x="11780" y="190" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*152" x="12300" y="190" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*153" x="12820" y="190" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*156" x="13330" y="190" w="20" h="20" use_target="-1" use_on="0" />
+<region uid="#region*145" x="13670" y="210" w="60" h="160" use_target="-1" use_on="0" />
+<region uid="#region*126" x="13700" y="310" w="260" h="40" use_target="-1" use_on="0" />
+<region uid="#region*132" x="13700" y="230" w="260" h="40" use_target="-1" use_on="0" />
+<region uid="#region*161" x="13860" y="-40" w="100" h="220" use_target="-1" use_on="0" />
+<region uid="#region*148" x="13780" y="290" w="90" h="130" use_target="#trigger*104" use_on="1" />
+<region uid="#region*147" x="14000" y="80" w="90" h="410" use_target="#trigger*116" use_on="6" />
+<region uid="#region*125" x="14560" y="280" w="80" h="140" use_target="#trigger*81" use_on="1" />
+<region uid="#region*159" x="-1500" y="-730" w="190" h="1930" use_target="-1" use_on="0" />
+<region uid="#region*143" x="-150" y="0" w="300" h="110" use_target="#trigger*94" use_on="1" />
+<region uid="#region*11" x="-280" y="-40" w="560" h="70" use_target="-1" use_on="0" />
+<region uid="#region*12" x="8950" y="560" w="20" h="20" use_target="#trigger*50" use_on="5" />
+<region uid="#region*25" x="9080" y="560" w="20" h="20" use_target="#trigger*53" use_on="5" />
+<region uid="#region*17" x="9210" y="560" w="20" h="20" use_target="#trigger*65" use_on="5" />
+<region uid="#region*16" x="9330" y="560" w="20" h="20" use_target="#trigger*64" use_on="5" />
+<region uid="#region*23" x="9130" y="290" w="80" h="130" use_target="#trigger*17" use_on="1" />
+<region uid="#region*33" x="8800" y="300" w="90" h="120" use_target="#trigger*57" use_on="1" />
+<trigger uid="#trigger*1" x="-540" y="50" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*1" actions_1_targetB="#region*1" actions_2_type="42" actions_2_targetA="Opening the gate 1..." actions_2_targetB="#00ff50" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*2" x="-230" y="-240" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*7" actions_1_targetB="#region*8" actions_2_type="0" actions_2_targetA="#door*8" actions_2_targetB="#region*9" actions_3_type="0" actions_3_targetA="#door*9" actions_3_targetB="#region*10" actions_4_type="42" actions_4_targetA="Level 1: Under The Acid (in Progress)" actions_4_targetB="#ffff00" actions_5_type="42" actions_5_targetA="Open all the 4 gates to pass." actions_5_targetB="#ffff50" actions_6_type="0" actions_6_targetA="#door*135" actions_6_targetB="#region*11" actions_7_type="0" actions_7_targetA="#door*10" actions_7_targetB="#region*14" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*3" x="-110" y="-390" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA=":-:-: Kabo-Saw3 :-:-:" actions_1_targetB="#ffff00" actions_2_type="42" actions_2_targetA="Anti-AFK, Anti-DM, Anti-SP, Winners list is FULL." actions_2_targetB="#f88800" actions_3_type="42" actions_3_targetA="This map need at least 2 players." actions_3_targetB="#a128f0" actions_4_type="25" actions_4_targetA="#timer*11" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="#region*20" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*9" x="410" y="480" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*2" actions_1_targetB="#region*2" actions_2_type="42" actions_2_targetA="Opening the gate 2..." actions_2_targetB="#00ff50" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*10" x="-890" y="250" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*5" actions_1_targetB="#region*5" actions_2_type="42" actions_2_targetA="Opening the gate 4..." actions_2_targetB="#00ff50" actions_3_type="0" actions_3_targetA="#door*11" actions_3_targetB="#region*15" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*11" x="-1840" y="790" enabled="true" maxcalls="1" actions_1_type="14" actions_1_targetA="0" actions_1_targetB="#region*20" actions_2_type="14" actions_2_targetA="#player*2" actions_2_targetB="#region*29" actions_3_type="14" actions_3_targetA="#player*3" actions_3_targetB="#region*27" actions_4_type="14" actions_4_targetA="#player*4" actions_4_targetB="#region*35" actions_5_type="14" actions_5_targetA="#player*5" actions_5_targetB="#region*44" actions_6_type="14" actions_6_targetA="#player*6" actions_6_targetB="#region*46" actions_7_type="14" actions_7_targetA="#player*7" actions_7_targetB="#region*50" actions_8_type="14" actions_8_targetA="#player*8" actions_8_targetB="#region*56" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*42" x="-1840" y="660" enabled="true" maxcalls="1" actions_1_type="36" actions_1_targetA="#pushf*1" actions_1_targetB="-1" actions_2_type="25" actions_2_targetA="#timer*7" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*32" x="930" y="110" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*4" actions_1_targetB="#region*4" actions_2_type="42" actions_2_targetA="Opening the gate 3..." actions_2_targetB="#00ff50" actions_3_type="0" actions_3_targetA="#door*6" actions_3_targetB="#region*69" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*35" x="-180" y="720" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*13" actions_1_targetB="#region*66" actions_2_type="0" actions_2_targetA="#door*12" actions_2_targetB="#region*65" actions_3_type="25" actions_3_targetA="#timer*4" actions_3_targetB="0" actions_4_type="0" actions_4_targetA="#door*6" actions_4_targetB="#region*69" actions_5_type="0" actions_5_targetA="#door*11" actions_5_targetB="#region*15" actions_6_type="0" actions_6_targetA="#door*1" actions_6_targetB="#region*1" actions_7_type="0" actions_7_targetA="#door*2" actions_7_targetB="#region*2" actions_8_type="0" actions_8_targetA="#door*4" actions_8_targetB="#region*4" actions_9_type="0" actions_9_targetA="#door*5" actions_9_targetB="#region*5" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*30" x="-180" y="800" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*5" actions_1_targetB="-1" actions_2_type="36" actions_2_targetA="#pushf*6" actions_2_targetB="1" actions_3_type="35" actions_3_targetA="#pushf*7" actions_3_targetB="1" actions_4_type="36" actions_4_targetA="#pushf*7" actions_4_targetB="1" actions_5_type="35" actions_5_targetA="#pushf*2" actions_5_targetB="1" actions_6_type="36" actions_6_targetA="#pushf*3" actions_6_targetB="-1" actions_7_type="36" actions_7_targetA="#pushf*2" actions_7_targetB="1" actions_8_type="35" actions_8_targetA="#pushf*4" actions_8_targetB="-1" actions_9_type="36" actions_9_targetA="#pushf*4" actions_9_targetB="1" actions_10_type="36" actions_10_targetA="#pushf*5" actions_10_targetB="-1" />
+<trigger uid="#trigger*37" x="-180" y="880" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*6" actions_1_targetB="-1" actions_2_type="35" actions_2_targetA="#pushf*6" actions_2_targetB="-1" actions_3_type="35" actions_3_targetA="#pushf*23" actions_3_targetB="1" actions_4_type="36" actions_4_targetA="#pushf*23" actions_4_targetB="-1" actions_5_type="36" actions_5_targetA="#pushf*17" actions_5_targetB="-1" actions_6_type="35" actions_6_targetA="#pushf*25" actions_6_targetB="-1" actions_7_type="35" actions_7_targetA="#pushf*24" actions_7_targetB="1" actions_8_type="36" actions_8_targetA="#pushf*31" actions_8_targetB="1" actions_9_type="36" actions_9_targetA="#pushf*28" actions_9_targetB="1" actions_10_type="36" actions_10_targetA="#pushf*32" actions_10_targetB="-1" />
+<trigger uid="#trigger*38" x="-180" y="960" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*6" actions_1_targetB="-1" actions_2_type="36" actions_2_targetA="#pushf*27" actions_2_targetB="-1" actions_3_type="35" actions_3_targetA="#pushf*14" actions_3_targetB="1" actions_4_type="36" actions_4_targetA="#pushf*13" actions_4_targetB="1" actions_5_type="36" actions_5_targetA="#pushf*20" actions_5_targetB="-1" actions_6_type="35" actions_6_targetA="#pushf*19" actions_6_targetB="-1" actions_7_type="36" actions_7_targetA="#pushf*18" actions_7_targetB="1" actions_8_type="36" actions_8_targetA="#pushf*15" actions_8_targetB="1" actions_9_type="36" actions_9_targetA="#pushf*20" actions_9_targetB="-1" actions_10_type="35" actions_10_targetA="#pushf*16" actions_10_targetB="1" />
+<trigger uid="#trigger*33" x="-2030" y="710" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*8" actions_1_targetB="-1" actions_2_type="36" actions_2_targetA="#pushf*6" actions_2_targetB="0" actions_3_type="35" actions_3_targetA="#pushf*7" actions_3_targetB="0" actions_4_type="36" actions_4_targetA="#pushf*7" actions_4_targetB="0" actions_5_type="35" actions_5_targetA="#pushf*2" actions_5_targetB="0" actions_6_type="36" actions_6_targetA="#pushf*3" actions_6_targetB="0" actions_7_type="36" actions_7_targetA="#pushf*2" actions_7_targetB="0" actions_8_type="35" actions_8_targetA="#pushf*4" actions_8_targetB="0" actions_9_type="36" actions_9_targetA="#pushf*4" actions_9_targetB="0" actions_10_type="36" actions_10_targetA="#pushf*5" actions_10_targetB="0" />
+<trigger uid="#trigger*39" x="-2030" y="790" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*10" actions_1_targetB="-1" actions_2_type="35" actions_2_targetA="#pushf*6" actions_2_targetB="0" actions_3_type="35" actions_3_targetA="#pushf*23" actions_3_targetB="0" actions_4_type="36" actions_4_targetA="#pushf*23" actions_4_targetB="0" actions_5_type="36" actions_5_targetA="#pushf*17" actions_5_targetB="0" actions_6_type="35" actions_6_targetA="#pushf*25" actions_6_targetB="0" actions_7_type="35" actions_7_targetA="#pushf*24" actions_7_targetB="0" actions_8_type="36" actions_8_targetA="#pushf*31" actions_8_targetB="0" actions_9_type="36" actions_9_targetA="#pushf*28" actions_9_targetB="0" actions_10_type="36" actions_10_targetA="#pushf*32" actions_10_targetB="0" />
+<trigger uid="#trigger*40" x="-2030" y="870" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*10" actions_1_targetB="-1" actions_2_type="36" actions_2_targetA="#pushf*27" actions_2_targetB="0" actions_3_type="35" actions_3_targetA="#pushf*14" actions_3_targetB="0" actions_4_type="36" actions_4_targetA="#pushf*13" actions_4_targetB="0" actions_5_type="36" actions_5_targetA="#pushf*20" actions_5_targetB="0" actions_6_type="35" actions_6_targetA="#pushf*19" actions_6_targetB="0" actions_7_type="36" actions_7_targetA="#pushf*18" actions_7_targetB="0" actions_8_type="36" actions_8_targetA="#pushf*15" actions_8_targetB="0" actions_9_type="36" actions_9_targetA="#pushf*20" actions_9_targetB="0" actions_10_type="35" actions_10_targetA="#pushf*16" actions_10_targetB="0" />
+<trigger uid="#trigger*46" x="1550" y="470" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Level 1: Under The Acid (Completed)" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door*16" actions_2_targetB="#region*77" actions_3_type="0" actions_3_targetA="#door*17" actions_3_targetB="#region*78" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*41" x="390" y="850" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Dont forget your teammates! heal them." actions_1_targetB="#ffff50" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*36" x="1660" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Level 2: PROmoted Way (in Progress)" actions_1_targetB="#ffff00" actions_2_type="42" actions_2_targetA="Only pros can pass this level." actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*47" x="3890" y="-530" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*3" actions_1_targetB="#region*61" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*59" x="4700" y="-200" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*14" actions_1_targetB="#region*74" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*49" x="4710" y="300" enabled="true" maxcalls="1" actions_1_type="1" actions_1_targetA="#door*14" actions_1_targetB="3" actions_2_type="0" actions_2_targetA="#door*14" actions_2_targetB="#region*75" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*45" x="5370" y="170" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*18" actions_1_targetB="#region*67" actions_2_type="42" actions_2_targetA="Level 2: PROmoted Way (Completed)" actions_2_targetB="#00ff00" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*52" x="-110" y="-590" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*9" actions_1_targetB="-1" actions_2_type="36" actions_2_targetA="#pushf*6" actions_2_targetB="0" actions_3_type="35" actions_3_targetA="#pushf*7" actions_3_targetB="0" actions_4_type="36" actions_4_targetA="#pushf*7" actions_4_targetB="0" actions_5_type="35" actions_5_targetA="#pushf*2" actions_5_targetB="0" actions_6_type="36" actions_6_targetA="#pushf*3" actions_6_targetB="0" actions_7_type="36" actions_7_targetA="#pushf*2" actions_7_targetB="0" actions_8_type="35" actions_8_targetA="#pushf*4" actions_8_targetB="0" actions_9_type="36" actions_9_targetA="#pushf*4" actions_9_targetB="0" actions_10_type="36" actions_10_targetA="#pushf*5" actions_10_targetB="0" />
+<trigger uid="#trigger*43" x="-110" y="-510" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*12" actions_1_targetB="-1" actions_2_type="35" actions_2_targetA="#pushf*6" actions_2_targetB="0" actions_3_type="35" actions_3_targetA="#pushf*23" actions_3_targetB="0" actions_4_type="36" actions_4_targetA="#pushf*23" actions_4_targetB="0" actions_5_type="36" actions_5_targetA="#pushf*17" actions_5_targetB="0" actions_6_type="35" actions_6_targetA="#pushf*25" actions_6_targetB="0" actions_7_type="35" actions_7_targetA="#pushf*24" actions_7_targetB="0" actions_8_type="36" actions_8_targetA="#pushf*31" actions_8_targetB="0" actions_9_type="36" actions_9_targetA="#pushf*28" actions_9_targetB="0" actions_10_type="36" actions_10_targetA="#pushf*32" actions_10_targetB="0" />
+<trigger uid="#trigger*51" x="-110" y="-430" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*12" actions_1_targetB="-1" actions_2_type="36" actions_2_targetA="#pushf*27" actions_2_targetB="0" actions_3_type="35" actions_3_targetA="#pushf*14" actions_3_targetB="0" actions_4_type="36" actions_4_targetA="#pushf*13" actions_4_targetB="0" actions_5_type="36" actions_5_targetA="#pushf*20" actions_5_targetB="0" actions_6_type="35" actions_6_targetA="#pushf*19" actions_6_targetB="0" actions_7_type="36" actions_7_targetA="#pushf*18" actions_7_targetB="0" actions_8_type="36" actions_8_targetA="#pushf*15" actions_8_targetB="0" actions_9_type="36" actions_9_targetA="#pushf*20" actions_9_targetB="0" actions_10_type="35" actions_10_targetA="#pushf*16" actions_10_targetB="0" />
+<trigger uid="#trigger*16" x="5570" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Level 3: Puzzles (in Progress)" actions_1_targetB="#ffff00" actions_2_type="42" actions_2_targetA="Solve all the puzzles and remember.. No Hints!" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*6" x="5810" y="80" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="What do you think about this?" actions_1_targetB="#ffff50" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*19" x="6000" y="520" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer*2" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer*16" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer*13" actions_3_targetB="0" actions_4_type="25" actions_4_targetA="#timer*17" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*12" x="5940" y="440" enabled="true" maxcalls="-1" actions_1_type="0" actions_1_targetA="#door*19" actions_1_targetB="#region*38" actions_2_type="0" actions_2_targetA="#door*22" actions_2_targetB="#region*81" actions_3_type="46" actions_3_targetA="#timer*16" actions_3_targetB="1" actions_4_type="26" actions_4_targetA="#timer*2" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer*16" actions_5_targetB="0" actions_6_type="26" actions_6_targetA="#timer*13" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer*17" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*23" x="5980" y="440" enabled="true" maxcalls="-1" actions_1_type="0" actions_1_targetA="#door*20" actions_1_targetB="#region*51" actions_2_type="0" actions_2_targetA="#door*19" actions_2_targetB="#region*68" actions_3_type="46" actions_3_targetA="#timer*13" actions_3_targetB="1" actions_4_type="26" actions_4_targetA="#timer*2" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer*16" actions_5_targetB="0" actions_6_type="26" actions_6_targetA="#timer*13" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer*17" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*48" x="6020" y="440" enabled="true" maxcalls="-1" actions_1_type="0" actions_1_targetA="#door*21" actions_1_targetB="#region*71" actions_2_type="0" actions_2_targetA="#door*20" actions_2_targetB="#region*52" actions_3_type="46" actions_3_targetA="#timer*17" actions_3_targetB="1" actions_4_type="26" actions_4_targetA="#timer*2" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer*16" actions_5_targetB="0" actions_6_type="26" actions_6_targetA="#timer*13" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer*17" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*24" x="6060" y="440" enabled="true" maxcalls="-1" actions_1_type="0" actions_1_targetA="#door*22" actions_1_targetB="#region*80" actions_2_type="0" actions_2_targetA="#door*21" actions_2_targetB="#region*72" actions_3_type="46" actions_3_targetA="#timer*2" actions_3_targetB="1" actions_4_type="26" actions_4_targetA="#timer*2" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer*16" actions_5_targetB="0" actions_6_type="26" actions_6_targetA="#timer*13" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer*17" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*29" x="6270" y="470" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Maybe that was easy, but this one.. i dont think so." actions_1_targetB="#ffff50" actions_2_type="19" actions_2_targetA="#trigger*19" actions_2_targetB="0" actions_3_type="1" actions_3_targetA="#door*19" actions_3_targetB="1" actions_4_type="1" actions_4_targetA="#door*20" actions_4_targetB="1" actions_5_type="1" actions_5_targetA="#door*21" actions_5_targetB="1" actions_6_type="1" actions_6_targetA="#door*22" actions_6_targetB="1" actions_7_type="0" actions_7_targetA="#door*19" actions_7_targetB="#region*38" actions_8_type="0" actions_8_targetA="#door*20" actions_8_targetB="#region*51" actions_9_type="0" actions_9_targetA="#door*21" actions_9_targetB="#region*71" actions_10_type="0" actions_10_targetA="#door*22" actions_10_targetB="#region*80" />
+<trigger uid="#trigger1*1" x="6500" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*6" actions_1_targetB="0" actions_2_type="19" actions_2_targetA="#trigger1*1" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger25*1" x="6440" y="-20" enabled="true" maxcalls="-1" actions_1_type="26" actions_1_targetA="#timer1*2" actions_1_targetB="0" actions_2_type="0" actions_2_targetA="#door1*1" actions_2_targetB="#region2*2" actions_3_type="0" actions_3_targetA="#door1*2" actions_3_targetB="#region2*4" actions_4_type="0" actions_4_targetA="#door1*3" actions_4_targetB="#region2*8" actions_5_type="0" actions_5_targetA="#door1*4" actions_5_targetB="#region2*9" actions_6_type="46" actions_6_targetA="#timer1*6" actions_6_targetB="1" actions_7_type="46" actions_7_targetA="#timer1*7" actions_7_targetB="0" actions_8_type="46" actions_8_targetA="#timer1*4" actions_8_targetB="1" actions_9_type="46" actions_9_targetA="#timer1*8" actions_9_targetB="0" actions_10_type="46" actions_10_targetA="#timer1*10" actions_10_targetB="1" />
+<trigger uid="#trigger25*2" x="6480" y="-20" enabled="true" maxcalls="-1" actions_1_type="26" actions_1_targetA="#timer1*3" actions_1_targetB="0" actions_2_type="46" actions_2_targetA="#timer1*9" actions_2_targetB="0" actions_3_type="46" actions_3_targetA="#timer1*12" actions_3_targetB="1" actions_4_type="20" actions_4_targetA="#Correct1*1" actions_4_targetB="0" actions_5_type="20" actions_5_targetA="#Correct1*2" actions_5_targetB="0" actions_6_type="20" actions_6_targetA="#Correct1*3" actions_6_targetB="0" actions_7_type="20" actions_7_targetA="#Correct1*4" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="#Correct1" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*1" x="6500" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*1" actions_2_targetB="#region2*1" actions_3_type="46" actions_3_targetA="#timer1*7" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*1" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*4" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*2" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*6" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*2" x="6600" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*7" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*4" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*2" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*2" x="6580" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*2" actions_2_targetB="#region2*3" actions_3_type="46" actions_3_targetA="#timer1*8" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*2" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*10" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*2" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*7" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*4" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Wrong1*1" x="6620" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*2" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*3" actions_3_targetB="0" actions_4_type="26" actions_4_targetA="#timer1*7" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer1*4" actions_5_targetB="0" actions_6_type="20" actions_6_targetA="#trigger1*1" actions_6_targetB="0" actions_7_type="20" actions_7_targetA="#trigger1*2" actions_7_targetB="0" actions_8_type="20" actions_8_targetA="#trigger1*3" actions_8_targetB="0" actions_9_type="20" actions_9_targetA="#trigger1*4" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*3" x="6710" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*8" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*10" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*3" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*3" x="6690" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*3" actions_2_targetB="#region2*5" actions_3_type="46" actions_3_targetA="#timer1*9" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*3" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*12" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*2" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*10" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*8" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Wrong1*2" x="6730" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*2" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*3" actions_3_targetB="0" actions_4_type="26" actions_4_targetA="#timer1*8" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer1*10" actions_5_targetB="0" actions_6_type="20" actions_6_targetA="#trigger1*1" actions_6_targetB="0" actions_7_type="20" actions_7_targetA="#trigger1*2" actions_7_targetB="0" actions_8_type="20" actions_8_targetA="#trigger1*3" actions_8_targetB="0" actions_9_type="20" actions_9_targetA="#trigger1*4" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*4" x="6800" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*9" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*12" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*4" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*4" x="6780" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Hmmm.. you are smart..." actions_1_targetB="#ffff50" actions_2_type="0" actions_2_targetA="#door1*4" actions_2_targetB="#region2*7" actions_3_type="0" actions_3_targetA="#door5*1" actions_3_targetB="#region14*1" actions_4_type="19" actions_4_targetA="#trigger1*4" actions_4_targetB="0" actions_5_type="19" actions_5_targetA="#trigger1*3" actions_5_targetB="0" actions_6_type="19" actions_6_targetA="#trigger1*2" actions_6_targetB="0" actions_7_type="19" actions_7_targetA="#trigger1*1" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*12" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Wrong1*3" x="6820" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*2" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*3" actions_3_targetB="0" actions_4_type="26" actions_4_targetA="#timer1*9" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer1*12" actions_5_targetB="0" actions_6_type="20" actions_6_targetA="#trigger1*1" actions_6_targetB="0" actions_7_type="20" actions_7_targetA="#trigger1*2" actions_7_targetB="0" actions_8_type="20" actions_8_targetA="#trigger1*3" actions_8_targetB="0" actions_9_type="20" actions_9_targetA="#trigger1*4" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger102*1" x="7170" y="480" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="You should quit now, this one is impossible!" actions_1_targetB="#ffff50" actions_2_type="0" actions_2_targetA="#door5*1" actions_2_targetB="#region14*1" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*10" x="7310" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*26" actions_1_targetB="0" actions_2_type="19" actions_2_targetA="#trigger1*10" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger25*5" x="7190" y="-20" enabled="true" maxcalls="-1" actions_1_type="26" actions_1_targetA="#timer1*20" actions_1_targetB="0" actions_2_type="0" actions_2_targetA="#door1*9" actions_2_targetB="#region2*14" actions_3_type="0" actions_3_targetA="#door1*8" actions_3_targetB="#region2*20" actions_4_type="0" actions_4_targetA="#door1*10" actions_4_targetB="#region2*16" actions_5_type="0" actions_5_targetA="#door1*11" actions_5_targetB="#region2*17" actions_6_type="46" actions_6_targetA="#timer1*26" actions_6_targetB="1" actions_7_type="46" actions_7_targetA="#timer1*22" actions_7_targetB="0" actions_8_type="46" actions_8_targetA="#timer1*23" actions_8_targetB="1" actions_9_type="46" actions_9_targetA="#timer1*17" actions_9_targetB="0" actions_10_type="46" actions_10_targetA="#timer1*25" actions_10_targetB="1" />
+<trigger uid="#trigger25*4" x="7230" y="-20" enabled="true" maxcalls="-1" actions_1_type="26" actions_1_targetA="#timer1*5" actions_1_targetB="0" actions_2_type="46" actions_2_targetA="#timer1*21" actions_2_targetB="0" actions_3_type="46" actions_3_targetA="#timer1*24" actions_3_targetB="1" actions_4_type="20" actions_4_targetA="#Correct1*8" actions_4_targetB="0" actions_5_type="20" actions_5_targetA="#Correct1*6" actions_5_targetB="0" actions_6_type="20" actions_6_targetA="#Correct1*11" actions_6_targetB="0" actions_7_type="20" actions_7_targetA="#Correct1*5" actions_7_targetB="0" actions_8_type="20" actions_8_targetA="#Correct1*7" actions_8_targetB="0" actions_9_type="20" actions_9_targetA="#Correct1*10" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="#Correct1*10" actions_10_targetB="0" />
+<trigger uid="#Correct1*8" x="7310" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*9" actions_2_targetB="#region2*21" actions_3_type="46" actions_3_targetA="#timer1*22" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*8" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*23" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*26" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*11" x="7390" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*22" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*23" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*11" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*6" x="7370" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*8" actions_2_targetB="#region2*19" actions_3_type="46" actions_3_targetA="#timer1*17" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*6" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*25" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*22" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*23" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Wrong1*9" x="7410" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*20" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*5" actions_3_targetB="0" actions_4_type="25" actions_4_targetA="#timer1*18" actions_4_targetB="0" actions_5_type="25" actions_5_targetA="#timer1*29" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*23" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*22" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*8" x="7470" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*17" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*25" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*8" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*11" x="7450" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*10" actions_2_targetB="#region2*25" actions_3_type="46" actions_3_targetA="#timer1*15" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*11" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*11" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*25" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*17" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Wrong1*8" x="7490" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*20" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*5" actions_3_targetB="0" actions_4_type="25" actions_4_targetA="#timer1*18" actions_4_targetB="0" actions_5_type="25" actions_5_targetA="#timer1*29" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*25" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*17" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*13" x="7790" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*21" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*24" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*13" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*12" x="7770" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="How the.. never mind, the next one will be harder.. i think..." actions_1_targetB="#ffff50" actions_2_type="0" actions_2_targetA="#door1*11" actions_2_targetB="#region2*18" actions_3_type="0" actions_3_targetA="#door5*2" actions_3_targetB="#region14*2" actions_4_type="19" actions_4_targetA="#trigger1*13" actions_4_targetB="0" actions_5_type="19" actions_5_targetA="#trigger1*8" actions_5_targetB="0" actions_6_type="19" actions_6_targetA="#trigger1*11" actions_6_targetB="0" actions_7_type="19" actions_7_targetA="#trigger1*10" actions_7_targetB="0" actions_8_type="19" actions_8_targetA="#trigger1*5" actions_8_targetB="0" actions_9_type="19" actions_9_targetA="#trigger1*7" actions_9_targetB="0" actions_10_type="19" actions_10_targetA="#trigger1*6" actions_10_targetB="0" />
+<trigger uid="#Wrong1*6" x="7810" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*20" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*5" actions_3_targetB="0" actions_4_type="25" actions_4_targetA="#timer1*18" actions_4_targetB="0" actions_5_type="25" actions_5_targetA="#timer1*29" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*21" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*24" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*5" x="7550" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*15" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*11" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*5" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*5" x="7530" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*5" actions_2_targetB="#region2*6" actions_3_type="46" actions_3_targetA="#timer1*13" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*5" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*16" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*11" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*15" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Wrong1*4" x="7570" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*20" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*5" actions_3_targetB="0" actions_4_type="25" actions_4_targetA="#timer1*18" actions_4_targetB="0" actions_5_type="25" actions_5_targetA="#timer1*29" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*11" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*15" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*7" x="7630" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*13" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*16" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*7" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*7" x="7610" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*7" actions_2_targetB="#region2*13" actions_3_type="46" actions_3_targetA="#timer1*19" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*7" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*14" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*16" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*13" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Wrong1*5" x="7650" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*20" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*5" actions_3_targetB="0" actions_4_type="25" actions_4_targetA="#timer1*18" actions_4_targetB="0" actions_5_type="25" actions_5_targetA="#timer1*29" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*16" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*13" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger1*6" x="7710" y="210" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer1*19" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer1*14" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger1*6" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Correct1*10" x="7690" y="130" enabled="true" maxcalls="-1" actions_1_type="-1" actions_1_targetA="Correct!" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door1*6" actions_2_targetB="#region2*15" actions_3_type="46" actions_3_targetA="#timer1*21" actions_3_targetB="1" actions_4_type="19" actions_4_targetA="#Correct1*10" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer1*24" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*14" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*19" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#Wrong1*7" x="7730" y="130" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Wrong! try again." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer1*20" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer1*5" actions_3_targetB="0" actions_4_type="25" actions_4_targetA="#timer1*18" actions_4_targetB="0" actions_5_type="25" actions_5_targetA="#timer1*29" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer1*20" actions_6_targetB="0" actions_7_type="26" actions_7_targetA="#timer1*14" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer1*19" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger25*3" x="7270" y="-20" enabled="true" maxcalls="-1" actions_1_type="46" actions_1_targetA="#timer1*15" actions_1_targetB="0" actions_2_type="46" actions_2_targetA="#timer1*11" actions_2_targetB="1" actions_3_type="46" actions_3_targetA="#timer1*13" actions_3_targetB="0" actions_4_type="46" actions_4_targetA="#timer1*16" actions_4_targetB="1" actions_5_type="46" actions_5_targetA="#timer1*19" actions_5_targetB="0" actions_6_type="46" actions_6_targetA="#timer1*14" actions_6_targetB="1" actions_7_type="0" actions_7_targetA="#door1*5" actions_7_targetB="#region2*10" actions_8_type="0" actions_8_targetA="#door1*7" actions_8_targetB="#region2*12" actions_9_type="0" actions_9_targetA="#door1*6" actions_9_targetB="#region2*11" actions_10_type="26" actions_10_targetA="#timer1*18" actions_10_targetB="1" />
+<trigger uid="#trigger25*6" x="7310" y="-20" enabled="true" maxcalls="-1" actions_1_type="26" actions_1_targetA="#timer1*29" actions_1_targetB="0" actions_2_type="20" actions_2_targetA="#trigger1*10" actions_2_targetB="1" actions_3_type="20" actions_3_targetA="#trigger1*11" actions_3_targetB="0" actions_4_type="20" actions_4_targetA="#trigger1*8" actions_4_targetB="1" actions_5_type="20" actions_5_targetA="#trigger1*5" actions_5_targetB="0" actions_6_type="20" actions_6_targetA="#trigger1*7" actions_6_targetB="1" actions_7_type="20" actions_7_targetA="#trigger1*6" actions_7_targetB="#region2*10" actions_8_type="20" actions_8_targetA="#trigger1*13" actions_8_targetB="#region2*12" actions_9_type="-1" actions_9_targetA="#door1*6" actions_9_targetB="#region2*11" actions_10_type="-1" actions_10_targetA="#timer1*29" actions_10_targetB="1" />
+<trigger uid="#trigger*55" x="8060" y="210" enabled="true" maxcalls="-1" actions_1_type="30" actions_1_targetA="#region*31" actions_1_targetB="#region*73" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*56" x="5710" y="-450" enabled="true" maxcalls="-1" actions_1_type="30" actions_1_targetA="#region*90" actions_1_targetB="#region*89" actions_2_type="25" actions_2_targetA="#timer*20" actions_2_targetB="0" actions_3_type="19" actions_3_targetA="#trigger*55" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*60" x="5710" y="-510" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Level 3: Puzzles (Completed)" actions_1_targetB="#00ff00" actions_2_type="26" actions_2_targetA="#timer*20" actions_2_targetB="0" actions_3_type="0" actions_3_targetA="#door*77" actions_3_targetB="#region*87" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*71" x="7840" y="-560" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wired right? show me how you will pass it." actions_1_targetB="#ffff50" actions_2_type="0" actions_2_targetA="#door5*2" actions_2_targetB="#region14*2" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*72" x="6640" y="-570" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="i thought you will press E everywhere.. nice thinking! or weird anyway.." actions_1_targetB="#ffff50" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*44" x="8290" y="450" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Level 4: The Controller (in Progress)" actions_1_targetB="#ffff00" actions_2_type="42" actions_2_targetA="This level required 2 at least 2 players." actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*57" x="8830" y="450" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Tell one of your teammates to stand on that spot, then press the white, press again only when it says: PRESS!" actions_1_targetB="#ffff50" actions_2_type="-1" actions_2_targetA="Tell one of your teammates to stand on that spot, then press the white, press again only when it says: PRESS!" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="After pressing dont press again except when it says Press." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*54" x="9370" y="40" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*136" actions_1_targetB="#region*101" actions_2_type="0" actions_2_targetA="#door*121" actions_2_targetB="#region*76" actions_3_type="1" actions_3_targetA="#Block" actions_3_targetB="10000" actions_4_type="0" actions_4_targetA="#Block" actions_4_targetB="#Block_region*3" actions_5_type="19" actions_5_targetA="#trigger*67" actions_5_targetB="0" actions_6_type="42" actions_6_targetA="Good job!" actions_6_targetB="#ffff50" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*67" x="9110" y="600" enabled="true" maxcalls="-1" actions_1_type="1" actions_1_targetA="#door*126" actions_1_targetB="10000" actions_2_type="25" actions_2_targetA="#timer*14" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="#timer*21" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="#timer*22" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*50" x="9060" y="540" enabled="true" maxcalls="-1" actions_1_type="0" actions_1_targetA="#Block" actions_1_targetB="#Block_region" actions_2_type="25" actions_2_targetA="#timer*27" actions_2_targetB="0" actions_3_type="0" actions_3_targetA="#door*126" actions_3_targetB="#region*25" actions_4_type="1" actions_4_targetA="#Block" actions_4_targetB="5" actions_5_type="1" actions_5_targetA="#door*126" actions_5_targetB="0" actions_6_type="34" actions_6_targetA="#decor*4" actions_6_targetB="ray_right" actions_7_type="38" actions_7_targetA="#pushf*36" actions_7_targetB="1000" actions_8_type="26" actions_8_targetA="#timer*15" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="#decor*4" actions_9_targetB="ray_right" actions_10_type="-1" actions_10_targetA="#pushf*36" actions_10_targetB="1000" />
+<trigger uid="#trigger*73" x="9060" y="480" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="PRESS!" actions_1_targetB="#a128f0" actions_2_type="26" actions_2_targetA="#timer*27" actions_2_targetB="0" actions_3_type="26" actions_3_targetA="#timer*14" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*53" x="9090" y="540" enabled="true" maxcalls="-1" actions_1_type="0" actions_1_targetA="#Block" actions_1_targetB="#Block_region*1" actions_2_type="25" actions_2_targetA="#timer*28" actions_2_targetB="0" actions_3_type="0" actions_3_targetA="#door*126" actions_3_targetB="#region*17" actions_4_type="1" actions_4_targetA="#door*126" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer*27" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="#timer*21" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="#timer*22" actions_7_targetB="0" actions_8_type="1" actions_8_targetA="#Block" actions_8_targetB="1" actions_9_type="26" actions_9_targetA="#timer*27" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*74" x="9090" y="480" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="PRESS!" actions_1_targetB="#a128f0" actions_2_type="26" actions_2_targetA="#timer*28" actions_2_targetB="0" actions_3_type="26" actions_3_targetA="#timer*14" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*65" x="9120" y="540" enabled="true" maxcalls="-1" actions_1_type="0" actions_1_targetA="#Block" actions_1_targetB="#Block_region*2" actions_2_type="25" actions_2_targetA="#timer*29" actions_2_targetB="0" actions_3_type="0" actions_3_targetA="#door*126" actions_3_targetB="#region*16" actions_4_type="1" actions_4_targetA="#door*126" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer*28" actions_5_targetB="0" actions_6_type="20" actions_6_targetA="#trigger*64" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="#timer*22" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="#timer*28" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*75" x="9120" y="480" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="PRESS!" actions_1_targetB="#a128f0" actions_2_type="26" actions_2_targetA="#timer*29" actions_2_targetB="0" actions_3_type="26" actions_3_targetA="#timer*14" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*64" x="9150" y="540" enabled="false" maxcalls="-1" actions_1_type="0" actions_1_targetA="#Block" actions_1_targetB="#Block_region*3" actions_2_type="1" actions_2_targetA="#Block" actions_2_targetB="10000" actions_3_type="46" actions_3_targetA="#timer*14" actions_3_targetB="1" actions_4_type="1" actions_4_targetA="#door*126" actions_4_targetB="0" actions_5_type="25" actions_5_targetA="#timer*15" actions_5_targetB="0" actions_6_type="34" actions_6_targetA="#decor*4" actions_6_targetB="null" actions_7_type="38" actions_7_targetA="#pushf*36" actions_7_targetB="0" actions_8_type="26" actions_8_targetA="#timer*29" actions_8_targetB="null" actions_9_type="19" actions_9_targetA="#trigger*64" actions_9_targetB="0" actions_10_type="20" actions_10_targetA="#trigger*17" actions_10_targetB="#ffff50" />
+<trigger uid="#trigger*68" x="9150" y="480" enabled="true" maxcalls="-1" actions_1_type="26" actions_1_targetA="#timer*14" actions_1_targetB="#ffff50" actions_2_type="26" actions_2_targetA="#timer*15" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="#timer*15" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*62" x="8920" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Press when it says PRESS!" actions_1_targetB="#ffff50" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*34" x="9500" y="450" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Here, Press when the block cross the White Line." actions_1_targetB="#ffff50" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*66" x="9600" y="270" enabled="true" maxcalls="-1" actions_1_type="1" actions_1_targetA="#Block2" actions_1_targetB="3" actions_2_type="0" actions_2_targetA="#Block2" actions_2_targetB="#Block_region1" actions_3_type="19" actions_3_targetA="#trigger*66" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*70" x="9470" y="640" enabled="true" maxcalls="-1" actions_1_type="0" actions_1_targetA="#Block2" actions_1_targetB="#Block_region1*1" actions_2_type="20" actions_2_targetA="#trigger*77" actions_2_targetB="0" actions_3_type="20" actions_3_targetA="#trigger*80" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="19" actions_5_targetA="#trigger*66" actions_5_targetB="0" actions_6_type="26" actions_6_targetA="#timer*31" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*77" x="9820" y="280" enabled="false" maxcalls="-1" actions_1_type="0" actions_1_targetA="#Block2" actions_1_targetB="#Block_region1*2" actions_2_type="19" actions_2_targetA="#trigger*77" actions_2_targetB="0" actions_3_type="20" actions_3_targetA="#trigger*78" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*78" x="10100" y="280" enabled="false" maxcalls="-1" actions_1_type="0" actions_1_targetA="#Block2" actions_1_targetB="#Block_region1*1" actions_2_type="19" actions_2_targetA="#trigger*78" actions_2_targetB="0" actions_3_type="20" actions_3_targetA="#trigger*79" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*79" x="10350" y="280" enabled="false" maxcalls="-1" actions_1_type="0" actions_1_targetA="#Block2" actions_1_targetB="#Block_region1*3" actions_2_type="0" actions_2_targetA="#door*118" actions_2_targetB="#region*111" actions_3_type="19" actions_3_targetA="#trigger*79" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*80" x="10550" y="380" enabled="true" maxcalls="-1" actions_1_type="1" actions_1_targetA="#Block2" actions_1_targetB="10000" actions_2_type="0" actions_2_targetA="#Block2" actions_2_targetB="#Block_region1*4" actions_3_type="42" actions_3_targetA="The Block is Ready." actions_3_targetB="#ffff50" actions_4_type="20" actions_4_targetA="#trigger*66" actions_4_targetB="0" actions_5_type="0" actions_5_targetA="#door*118" actions_5_targetB="#Block_region1*3" actions_6_type="0" actions_6_targetA="#door*117" actions_6_targetB="#region*95" actions_7_type="19" actions_7_targetA="#trigger*80" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*61" x="9550" y="640" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer*31" actions_1_targetB="0" actions_2_type="1" actions_2_targetA="#Block2" actions_2_targetB="2" actions_3_type="0" actions_3_targetA="#door*117" actions_3_targetB="#Block_region1*4" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*58" x="10610" y="270" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*137" actions_1_targetB="#region*102" actions_2_type="42" actions_2_targetA="Great Work!" actions_2_targetB="#ffff50" actions_3_type="19" actions_3_targetA="#trigger*79" actions_3_targetB="0" actions_4_type="19" actions_4_targetA="#trigger*78" actions_4_targetB="0" actions_5_type="19" actions_5_targetA="#trigger*77" actions_5_targetB="0" actions_6_type="19" actions_6_targetA="#trigger*66" actions_6_targetB="0" actions_7_type="19" actions_7_targetA="#trigger*61" actions_7_targetB="0" actions_8_type="19" actions_8_targetA="#trigger*80" actions_8_targetB="0" actions_9_type="19" actions_9_targetA="#trigger*70" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*95" x="10780" y="200" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Level 4: Block Controller (Completed)" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door*15" actions_2_targetB="#region*103" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*76" x="10990" y="160" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Level 5: Questions (in Progress)" actions_1_targetB="#ffff00" actions_2_type="42" actions_2_targetA="Press the (?) button to read the question." actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*1" x="11120" y="440" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Q1] Who made this map?" actions_1_targetB="#f88800" actions_2_type="42" actions_2_targetA="A) Me" actions_2_targetB="#ffff50" actions_3_type="42" actions_3_targetA="B) Cahir" actions_3_targetB="#ffff50" actions_4_type="42" actions_4_targetA="C) I dont know" actions_4_targetB="#ffff50" actions_5_type="42" actions_5_targetA="D) None of the above" actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*2" x="11220" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Liar!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger120*1" x="11250" y="790" enabled="true" maxcalls="-1" actions_1_type="25" actions_1_targetA="#timer52*1" actions_1_targetB="0" actions_2_type="25" actions_2_targetA="#timer52*2" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer52*3" actions_3_targetB="0" actions_4_type="25" actions_4_targetA="#timer52*5" actions_4_targetB="0" actions_5_type="25" actions_5_targetA="#timer52*6" actions_5_targetB="0" actions_6_type="26" actions_6_targetA="#timer57*1" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger121*1" x="11190" y="710" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer52*8" actions_1_targetB="0" actions_2_type="26" actions_2_targetA="#timer52*2" actions_2_targetB="0" actions_3_type="26" actions_3_targetA="#timer52*3" actions_3_targetB="0" actions_4_type="26" actions_4_targetA="#timer52*5" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer52*6" actions_5_targetB="0" actions_6_type="46" actions_6_targetA="#timer52*2" actions_6_targetB="1" actions_7_type="0" actions_7_targetA="#door*123" actions_7_targetB="#region*104" actions_8_type="0" actions_8_targetA="#door*114" actions_8_targetB="#region*129" actions_9_type="0" actions_9_targetA="#door*107" actions_9_targetB="#region*106" actions_10_type="0" actions_10_targetA="#door*120" actions_10_targetB="#region*129" />
+<trigger uid="#trigger121*2" x="11220" y="710" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer52*10" actions_1_targetB="0" actions_2_type="0" actions_2_targetA="#door*153" actions_2_targetB="#region*112" actions_3_type="26" actions_3_targetA="#timer52*3" actions_3_targetB="0" actions_4_type="26" actions_4_targetA="#timer52*5" actions_4_targetB="0" actions_5_type="0" actions_5_targetA="#door*131" actions_5_targetB="#region*86" actions_6_type="46" actions_6_targetA="#timer52*3" actions_6_targetB="1" actions_7_type="0" actions_7_targetA="#door*128" actions_7_targetB="#region*122" actions_8_type="0" actions_8_targetA="#door*110" actions_8_targetB="#region*112" actions_9_type="0" actions_9_targetA="#door*133" actions_9_targetB="#region*86" actions_10_type="0" actions_10_targetA="#door*134" actions_10_targetB="#region*117" />
+<trigger uid="#trigger121*3" x="11250" y="710" enabled="true" maxcalls="1" actions_1_type="25" actions_1_targetA="#timer*24" actions_1_targetB="0" actions_2_type="26" actions_2_targetA="#timer52*2" actions_2_targetB="0" actions_3_type="26" actions_3_targetA="#timer52*3" actions_3_targetB="0" actions_4_type="26" actions_4_targetA="#timer52*5" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer52*6" actions_5_targetB="0" actions_6_type="46" actions_6_targetA="#timer52*5" actions_6_targetB="1" actions_7_type="0" actions_7_targetA="#door*160" actions_7_targetB="#region*145" actions_8_type="0" actions_8_targetA="#door*154" actions_8_targetB="#region*132" actions_9_type="0" actions_9_targetA="#door*130" actions_9_targetB="#region*126" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger121*5" x="11280" y="710" enabled="true" maxcalls="1" actions_1_type="24" actions_1_targetA="40" actions_1_targetB="#region*156" actions_2_type="26" actions_2_targetA="#timer52*2" actions_2_targetB="0" actions_3_type="26" actions_3_targetA="#timer52*3" actions_3_targetB="0" actions_4_type="26" actions_4_targetA="#timer52*5" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer52*6" actions_5_targetB="0" actions_6_type="46" actions_6_targetA="#timer52*6" actions_6_targetB="1" actions_7_type="24" actions_7_targetA="40" actions_7_targetB="#region*150" actions_8_type="24" actions_8_targetA="40" actions_8_targetB="#region*151" actions_9_type="24" actions_9_targetA="40" actions_9_targetB="#region*152" actions_10_type="24" actions_10_targetA="40" actions_10_targetB="#region*153" />
+<trigger uid="#trigger121*7" x="11310" y="710" enabled="true" maxcalls="1" actions_1_type="26" actions_1_targetA="#timer52*1" actions_1_targetB="0" actions_2_type="26" actions_2_targetA="#timer52*2" actions_2_targetB="0" actions_3_type="26" actions_3_targetA="#timer52*3" actions_3_targetB="0" actions_4_type="26" actions_4_targetA="#timer52*5" actions_4_targetB="0" actions_5_type="26" actions_5_targetA="#timer52*6" actions_5_targetB="0" actions_6_type="0" actions_6_targetA="#door*139" actions_6_targetB="#region*159" actions_7_type="42" actions_7_targetA="Level Failed" actions_7_targetB="#ff0000" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*3" x="11300" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*4" x="11380" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="No you must know!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*5" x="11460" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Correct!" actions_1_targetB="#00ff50" actions_2_type="0" actions_2_targetA="#door134*1" actions_2_targetB="#region156*1" actions_3_type="19" actions_3_targetA="#trigger118*4" actions_3_targetB="#ffff50" actions_4_type="19" actions_4_targetA="#trigger118*3" actions_4_targetB="#ffff50" actions_5_type="19" actions_5_targetA="#trigger118*2" actions_5_targetB="#ffff50" actions_6_type="19" actions_6_targetA="#trigger118*1" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*7" x="11640" y="440" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Q2] 1 big box inside it 2 boxes inside each of them 3 small boxes, how many boxes are there?" actions_1_targetB="#f88800" actions_2_type="42" actions_2_targetA="A) 9" actions_2_targetB="#ffff50" actions_3_type="42" actions_3_targetA="B) 6" actions_3_targetB="#ffff50" actions_4_type="42" actions_4_targetA="C) 12" actions_4_targetB="#ffff50" actions_5_type="42" actions_5_targetA="D) 16" actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*11" x="11980" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="#trigger118*6" actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="#trigger118*10" actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="#trigger118*9" actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="#trigger118*7" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*10" x="11820" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*6" x="11900" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*9" x="11740" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Correct!" actions_1_targetB="#00ff50" actions_2_type="0" actions_2_targetA="#door134*2" actions_2_targetB="#region156*2" actions_3_type="19" actions_3_targetA="#trigger118*11" actions_3_targetB="#ffff50" actions_4_type="19" actions_4_targetA="#trigger118*6" actions_4_targetB="#ffff50" actions_5_type="19" actions_5_targetA="#trigger118*10" actions_5_targetB="#ffff50" actions_6_type="19" actions_6_targetA="#trigger118*7" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*8" x="12170" y="440" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Q3] Who comes first, the egg or the chicken?" actions_1_targetB="#f88800" actions_2_type="42" actions_2_targetA="A) The egg" actions_2_targetB="#ffff50" actions_3_type="42" actions_3_targetA="B) The chicken" actions_3_targetB="#ffff50" actions_4_type="42" actions_4_targetA="C) All of them" actions_4_targetB="#ffff50" actions_5_type="42" actions_5_targetA="D) None of them" actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*13" x="12260" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="if true, who is going to feed the chick?" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*17" x="12500" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*12" x="12420" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*15" x="12340" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Correct!" actions_1_targetB="#00ff50" actions_2_type="0" actions_2_targetA="#door134*3" actions_2_targetB="#region156*3" actions_3_type="19" actions_3_targetA="#trigger118*12" actions_3_targetB="#ffff50" actions_4_type="19" actions_4_targetA="#trigger118*17" actions_4_targetB="#ffff50" actions_5_type="19" actions_5_targetA="#trigger118*13" actions_5_targetB="#ffff50" actions_6_type="19" actions_6_targetA="#trigger118*8" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*16" x="12690" y="440" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Q4] How many vacuum cleaners can hold up a car?" actions_1_targetB="#f88800" actions_2_type="42" actions_2_targetA="A) 1" actions_2_targetB="#ffff50" actions_3_type="42" actions_3_targetA="B) 50" actions_3_targetB="#ffff50" actions_4_type="42" actions_4_targetA="C) 100" actions_4_targetB="#ffff50" actions_5_type="42" actions_5_targetA="D) Vacuum cleaners cant hold up a car" actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*21" x="13020" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="No it can." actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*20" x="12860" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*24" x="12940" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*14" x="12780" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Correct!" actions_1_targetB="#00ff50" actions_2_type="0" actions_2_targetA="#door134*5" actions_2_targetB="#region156*4" actions_3_type="19" actions_3_targetA="#trigger118*24" actions_3_targetB="#ffff50" actions_4_type="19" actions_4_targetA="#trigger118*20" actions_4_targetB="#ffff50" actions_5_type="19" actions_5_targetA="#trigger118*21" actions_5_targetB="#ffff50" actions_6_type="19" actions_6_targetA="#trigger118*16" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*18" x="13210" y="440" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Q5] Biggest planet of the following planets is:" actions_1_targetB="#f88800" actions_2_type="42" actions_2_targetA="A) The sun" actions_2_targetB="#ffff50" actions_3_type="42" actions_3_targetA="B) The earth" actions_3_targetB="#ffff50" actions_4_type="42" actions_4_targetA="C) Jupiter" actions_4_targetB="#ffff50" actions_5_type="42" actions_5_targetA="D) Mars" actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*25" x="13300" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Liar!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*26" x="13380" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wrong!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*35" x="13540" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="No you must know!" actions_1_targetB="#ff0000" actions_2_type="25" actions_2_targetA="#timer57*1" actions_2_targetB="#ffff50" actions_3_type="-1" actions_3_targetA="B) Cahir." actions_3_targetB="#ffff50" actions_4_type="-1" actions_4_targetA="C) I dont know." actions_4_targetB="#ffff50" actions_5_type="-1" actions_5_targetA="D) None of the above." actions_5_targetB="#ffff50" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger118*19" x="13460" y="440" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Correct!" actions_1_targetB="#00ff50" actions_2_type="0" actions_2_targetA="#door134*4" actions_2_targetB="#region156*5" actions_3_type="19" actions_3_targetA="#trigger118*35" actions_3_targetB="#ffff50" actions_4_type="19" actions_4_targetA="#trigger118*26" actions_4_targetB="#ffff50" actions_5_type="19" actions_5_targetA="#trigger118*25" actions_5_targetB="#ffff50" actions_6_type="19" actions_6_targetA="#trigger118*18" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*82" x="11190" y="650" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*120" actions_1_targetB="#region*110" actions_2_type="24" actions_2_targetA="5" actions_2_targetB="#region*109" actions_3_type="25" actions_3_targetA="#timer52*9" actions_3_targetB="0" actions_4_type="1" actions_4_targetA="#door*120" actions_4_targetB="30" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*84" x="11190" y="590" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*123" actions_1_targetB="#region*100" actions_2_type="0" actions_2_targetA="#door*114" actions_2_targetB="#region*128" actions_3_type="0" actions_3_targetA="#door*107" actions_3_targetB="#region*98" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*87" x="11220" y="650" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*153" actions_1_targetB="#region*108" actions_2_type="24" actions_2_targetA="5" actions_2_targetB="#region*121" actions_3_type="1" actions_3_targetA="#door*153" actions_3_targetB="30" actions_4_type="25" actions_4_targetA="#timer52*12" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*88" x="11220" y="590" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*131" actions_1_targetB="#region*120" actions_2_type="24" actions_2_targetA="5" actions_2_targetB="#region*115" actions_3_type="1" actions_3_targetA="#door*131" actions_3_targetB="30" actions_4_type="25" actions_4_targetA="#timer52*11" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*99" x="11220" y="530" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*128" actions_1_targetB="#region*123" actions_2_type="0" actions_2_targetA="#door*110" actions_2_targetB="#region*113" actions_3_type="0" actions_3_targetA="#door*133" actions_3_targetB="#region*116" actions_4_type="0" actions_4_targetA="#door*134" actions_4_targetB="#region*118" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*90" x="10860" y="320" enabled="true" maxcalls="1" actions_1_type="1" actions_1_targetA="#door*153" actions_1_targetB="10000" actions_2_type="0" actions_2_targetA="#door*153" actions_2_targetB="#region*119" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*91" x="10860" y="350" enabled="true" maxcalls="1" actions_1_type="1" actions_1_targetA="#door*131" actions_1_targetB="10000" actions_2_type="0" actions_2_targetA="#door*131" actions_2_targetB="#region*119" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*63" x="10980" y="260" enabled="true" maxcalls="1" actions_1_type="1" actions_1_targetA="#door*160" actions_1_targetB="10000" actions_2_type="0" actions_2_targetA="#door*160" actions_2_targetB="#region*137" actions_3_type="1" actions_3_targetA="#door*154" actions_3_targetB="10000" actions_4_type="0" actions_4_targetA="#door*154" actions_4_targetB="#region*139" actions_5_type="1" actions_5_targetA="#door*130" actions_5_targetB="10000" actions_6_type="0" actions_6_targetA="#door*130" actions_6_targetB="#region*141" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*85" x="11250" y="650" enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="#door*160" actions_1_targetB="#region*136" actions_2_type="0" actions_2_targetA="#door*154" actions_2_targetB="#region*134" actions_3_type="0" actions_3_targetA="#door*130" actions_3_targetB="#region*131" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*104" x="13880" y="420" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Level 5: Questions (Completed)" actions_1_targetB="#00ff00" actions_2_type="0" actions_2_targetA="#door*175" actions_2_targetB="#region*161" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*116" x="13980" y="420" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Congratulations! You Win!" actions_1_targetB="#00ff00" actions_2_type="42" actions_2_targetA="Dont send me the key, the winners list is already FULL." actions_2_targetB="#ffff00" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*98" x="-2140" y="690" enabled="true" maxcalls="1" actions_1_type="64" actions_1_targetA="#BNG" actions_1_targetB="0" actions_2_type="64" actions_2_targetA="#BNG*1" actions_2_targetB="0" actions_3_type="64" actions_3_targetA="#BNG*2" actions_3_targetB="0" actions_4_type="64" actions_4_targetA="#BNG*3" actions_4_targetB="0" actions_5_type="64" actions_5_targetA="#BNG*4" actions_5_targetB="0" actions_6_type="64" actions_6_targetA="#BNG*5" actions_6_targetB="0" actions_7_type="64" actions_7_targetA="#BNG*6" actions_7_targetB="0" actions_8_type="64" actions_8_targetA="#BNG*9" actions_8_targetB="0" actions_9_type="0" actions_9_targetA="#door*126" actions_9_targetB="#region*12" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*81" x="14570" y="430" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Key: Boom" actions_1_targetB="#a128f0" actions_2_type="42" actions_2_targetA="[Winners List is FULL]" actions_2_targetB="#ffff00" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*94" x="320" y="-50" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Winners list: (FULL)" actions_1_targetB="#ffff00" actions_2_type="25" actions_2_targetA="#timer*23" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*106" x="390" y="-50" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="1) AgenT_X" actions_1_targetB="#ffff05" actions_2_type="42" actions_2_targetA="2) Danyella" actions_2_targetB="#ffff10" actions_3_type="42" actions_3_targetA="3) janko2206" actions_3_targetB="#ffff15" actions_4_type="42" actions_4_targetA="4) zerog1999" actions_4_targetB="#ffff20" actions_5_type="42" actions_5_targetA="5) usman123" actions_5_targetB="#ffff25" actions_6_type="25" actions_6_targetA="#timer*25" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*107" x="450" y="-50" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="6) r1k1" actions_1_targetB="#ffff30" actions_2_type="42" actions_2_targetA="7) Eduardf7" actions_2_targetB="#ffff35" actions_3_type="42" actions_3_targetA="8) darkdragon94" actions_3_targetB="#ffff40" actions_4_type="42" actions_4_targetA="9) rafial" actions_4_targetB="#ffff45" actions_5_type="42" actions_5_targetA="10) kelvinarg8" actions_5_targetB="#ffff50" actions_6_type="25" actions_6_targetA="#timer*26" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*108" x="510" y="-50" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="11) Blade-" actions_1_targetB="#ffff55" actions_2_type="42" actions_2_targetA="12) Sl3sher" actions_2_targetB="#ffff60" actions_3_type="42" actions_3_targetA="13) acacio13" actions_3_targetB="#ffff65" actions_4_type="42" actions_4_targetA="14) rijkezwerrie" actions_4_targetB="#ffff70" actions_5_type="42" actions_5_targetA="15) OUT OF THE RULES" actions_5_targetB="#ffff75" actions_6_type="25" actions_6_targetA="#timer*32" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*109" x="570" y="-50" enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="16) TheInvisiblezPB" actions_1_targetB="#ffff80" actions_2_type="42" actions_2_targetA="17) skyttles" actions_2_targetB="#ffff85" actions_3_type="42" actions_3_targetA="18) locowolf" actions_3_targetB="#ffff90" actions_4_type="42" actions_4_targetA="19) zac55" actions_4_targetB="#ffff95" actions_5_type="42" actions_5_targetA="20) Garchomp58" actions_5_targetB="#ffff99" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*7" x="2640" y="-1160" enabled="true" maxcalls="1" actions_1_type="54" actions_1_targetA="#light*2" actions_1_targetB="0" actions_2_type="26" actions_2_targetA="#timer*33" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer*34" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*8" x="2640" y="-1080" enabled="true" maxcalls="1" actions_1_type="55" actions_1_targetA="#light*2" actions_1_targetB="0" actions_2_type="26" actions_2_targetA="#timer*34" actions_2_targetB="0" actions_3_type="25" actions_3_targetA="#timer*33" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*4" x="9180" y="480" enabled="true" maxcalls="-1" actions_1_type="42" actions_1_targetA="Press the green button!" actions_1_targetB="#00ff00" actions_2_type="46" actions_2_targetA="#timer*14" actions_2_targetB="1" actions_3_type="26" actions_3_targetA="#timer*14" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger uid="#trigger*17" x="9160" y="440" enabled="true" maxcalls="-1" actions_1_type="1" actions_1_targetA="#door*126" actions_1_targetB="0" actions_2_type="0" actions_2_targetA="#door*126" actions_2_targetB="#region*12" actions_3_type="42" actions_3_targetA="The Block is Ready." actions_3_targetB="#ffff50" actions_4_type="19" actions_4_targetA="#trigger*17" actions_4_targetB="0" actions_5_type="46" actions_5_targetA="#timer*14" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<timer uid="#timer*1" x="-160" y="-390" enabled="true" maxcalls="1" target="#trigger*3" delay="90" />
+<timer uid="#timer*3" x="-1840" y="630" enabled="true" maxcalls="1" target="#trigger*42" delay="60" />
+<timer uid="#timer*4" x="-180" y="760" enabled="false" maxcalls="1" target="#trigger*30" delay="0" />
+<timer uid="#timer*5" x="-180" y="840" enabled="false" maxcalls="1" target="#trigger*37" delay="0" />
+<timer uid="#timer*6" x="-180" y="920" enabled="false" maxcalls="1" target="#trigger*38" delay="0" />
+<timer uid="#timer*7" x="-2030" y="670" enabled="false" maxcalls="1" target="#trigger*33" delay="0" />
+<timer uid="#timer*8" x="-2030" y="750" enabled="false" maxcalls="1" target="#trigger*39" delay="0" />
+<timer uid="#timer*10" x="-2030" y="830" enabled="false" maxcalls="1" target="#trigger*40" delay="0" />
+<timer uid="#timer*11" x="-110" y="-630" enabled="false" maxcalls="1" target="#trigger*52" delay="0" />
+<timer uid="#timer*9" x="-110" y="-550" enabled="false" maxcalls="1" target="#trigger*43" delay="0" />
+<timer uid="#timer*12" x="-110" y="-470" enabled="false" maxcalls="1" target="#trigger*51" delay="0" />
+<timer uid="#timer*2" x="5940" y="480" enabled="false" maxcalls="1" target="#trigger*12" delay="0" />
+<timer uid="#timer*16" x="5980" y="480" enabled="false" maxcalls="0" target="#trigger*23" delay="0" />
+<timer uid="#timer*13" x="6020" y="480" enabled="false" maxcalls="0" target="#trigger*48" delay="0" />
+<timer uid="#timer*17" x="6060" y="480" enabled="false" maxcalls="0" target="#trigger*24" delay="0" />
+<timer uid="#timer1*2" x="6440" y="20" enabled="false" maxcalls="-1" target="#trigger25*1" delay="0" />
+<timer uid="#timer1*3" x="6480" y="20" enabled="false" maxcalls="-1" target="#trigger25*2" delay="0" />
+<timer uid="#timer1*6" x="6500" y="170" enabled="false" maxcalls="1" target="#Correct1*1" delay="0" />
+<timer uid="#timer1*7" x="6580" y="170" enabled="false" maxcalls="0" target="#Correct1*2" delay="0" />
+<timer uid="#timer1*4" x="6620" y="170" enabled="false" maxcalls="1" target="#Wrong1*1" delay="0" />
+<timer uid="#timer1*8" x="6690" y="170" enabled="false" maxcalls="0" target="#Correct1*3" delay="0" />
+<timer uid="#timer1*10" x="6730" y="170" enabled="false" maxcalls="1" target="#Wrong1*2" delay="0" />
+<timer uid="#timer1*9" x="6780" y="170" enabled="false" maxcalls="0" target="#Correct1*4" delay="0" />
+<timer uid="#timer1*12" x="6820" y="170" enabled="false" maxcalls="1" target="#Wrong1*3" delay="0" />
+<timer uid="#timer1*20" x="7190" y="20" enabled="false" maxcalls="-1" target="#trigger25*5" delay="0" />
+<timer uid="#timer1*5" x="7230" y="20" enabled="false" maxcalls="-1" target="#trigger25*4" delay="0" />
+<timer uid="#timer1*26" x="7310" y="170" enabled="false" maxcalls="1" target="#Correct1*8" delay="0" />
+<timer uid="#timer1*22" x="7370" y="170" enabled="false" maxcalls="0" target="#Correct1*6" delay="0" />
+<timer uid="#timer1*23" x="7410" y="170" enabled="false" maxcalls="1" target="#Wrong1*9" delay="0" />
+<timer uid="#timer1*17" x="7450" y="170" enabled="false" maxcalls="0" target="#Correct1*11" delay="0" />
+<timer uid="#timer1*25" x="7490" y="170" enabled="false" maxcalls="1" target="#Wrong1*8" delay="0" />
+<timer uid="#timer1*21" x="7770" y="170" enabled="false" maxcalls="0" target="#Correct1*12" delay="0" />
+<timer uid="#timer1*24" x="7810" y="170" enabled="false" maxcalls="1" target="#Wrong1*6" delay="0" />
+<timer uid="#timer1*15" x="7530" y="170" enabled="false" maxcalls="0" target="#Correct1*5" delay="0" />
+<timer uid="#timer1*11" x="7570" y="170" enabled="false" maxcalls="1" target="#Wrong1*4" delay="0" />
+<timer uid="#timer1*13" x="7610" y="170" enabled="false" maxcalls="0" target="#Correct1*7" delay="0" />
+<timer uid="#timer1*16" x="7650" y="170" enabled="false" maxcalls="1" target="#Wrong1*5" delay="0" />
+<timer uid="#timer1*19" x="7690" y="170" enabled="false" maxcalls="0" target="#Correct1*10" delay="0" />
+<timer uid="#timer1*14" x="7730" y="170" enabled="false" maxcalls="1" target="#Wrong1*7" delay="0" />
+<timer uid="#timer1*18" x="7270" y="20" enabled="false" maxcalls="-1" target="#trigger25*3" delay="0" />
+<timer uid="#timer1*29" x="7310" y="20" enabled="false" maxcalls="-1" target="#trigger25*6" delay="0" />
+<timer uid="#timer*20" x="5710" y="-480" enabled="false" maxcalls="1" target="#trigger*60" delay="0" />
+<timer uid="#timer*27" x="9060" y="510" enabled="false" maxcalls="-1" target="#trigger*73" delay="115" />
+<timer uid="#timer*28" x="9090" y="510" enabled="false" maxcalls="-1" target="#trigger*74" delay="220" />
+<timer uid="#timer*29" x="9120" y="510" enabled="false" maxcalls="-1" target="#trigger*75" delay="30" />
+<timer uid="#timer*15" x="9150" y="510" enabled="false" maxcalls="-1" target="#trigger*68" delay="0" />
+<timer uid="#timer*31" x="9510" y="640" enabled="false" maxcalls="-1" target="#trigger*70" delay="60" />
+<timer uid="#timer52*1" x="11190" y="750" enabled="false" maxcalls="1" target="#trigger121*1" delay="0" />
+<timer uid="#timer52*2" x="11220" y="750" enabled="false" maxcalls="0" target="#trigger121*2" delay="0" />
+<timer uid="#timer52*3" x="11250" y="750" enabled="false" maxcalls="0" target="#trigger121*3" delay="0" />
+<timer uid="#timer52*5" x="11280" y="750" enabled="false" maxcalls="0" target="#trigger121*5" delay="0" />
+<timer uid="#timer52*6" x="11310" y="750" enabled="false" maxcalls="0" target="#trigger121*7" delay="0" />
+<timer uid="#timer57*1" x="11250" y="820" enabled="false" maxcalls="-1" target="#trigger120*1" delay="0" />
+<timer uid="#timer52*8" x="11190" y="680" enabled="false" maxcalls="1" target="#trigger*82" delay="30" />
+<timer uid="#timer52*9" x="11190" y="620" enabled="false" maxcalls="1" target="#trigger*84" delay="30" />
+<timer uid="#timer52*10" x="11220" y="680" enabled="false" maxcalls="1" target="#trigger*87" delay="30" />
+<timer uid="#timer52*12" x="11220" y="620" enabled="false" maxcalls="1" target="#trigger*88" delay="30" />
+<timer uid="#timer52*11" x="11220" y="560" enabled="false" maxcalls="1" target="#trigger*99" delay="30" />
+<timer uid="#timer*24" x="11250" y="680" enabled="false" maxcalls="1" target="#trigger*85" delay="30" />
+<timer uid="#timer*30" x="-2140" y="650" enabled="true" maxcalls="1" target="#trigger*98" delay="0" />
+<timer uid="#timer*23" x="360" y="-50" enabled="false" maxcalls="1" target="#trigger*106" delay="60" />
+<timer uid="#timer*25" x="420" y="-50" enabled="false" maxcalls="1" target="#trigger*107" delay="90" />
+<timer uid="#timer*26" x="480" y="-50" enabled="false" maxcalls="1" target="#trigger*108" delay="90" />
+<timer uid="#timer*32" x="540" y="-50" enabled="false" maxcalls="1" target="#trigger*109" delay="90" />
+<timer uid="#timer*33" x="2640" y="-1200" enabled="false" maxcalls="-1" target="#trigger*7" delay="30" />
+<timer uid="#timer*34" x="2640" y="-1120" enabled="true" maxcalls="-1" target="#trigger*8" delay="30" />
+<timer uid="#timer*14" x="9180" y="510" enabled="false" maxcalls="0" target="#trigger*4" delay="0" />
+<inf x="-220" y="-360" mark="nopsi" forteam="0" />
+<inf x="-260" y="-360" mark="sky" forteam="4" />

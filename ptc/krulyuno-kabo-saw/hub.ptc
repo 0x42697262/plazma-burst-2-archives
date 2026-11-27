@@ -1,0 +1,15 @@
+// Shared 32-player spawn hub (emitted first so player slots occupy character indices 0..31).
+map {
+  players = [];
+  for (let i = 1; i <= 32; i += 1) {
+    push(players, Player("#player*{i}", x: -5800, y: -20, hea: 200, hmax: 200, char: DeathMatchModel));
+  }
+  Background(-6000, -300, 400, 300);
+  Wall(-6040, -340, 480, 40, m: CleanBrightPlate);
+  Wall(-6040, 0, 480, 40, m: CleanBrightPlate);
+  Wall(-6040, -340, 40, 380, m: CleanBrightPlate);
+  Wall(-5600, -340, 40, 380, m: CleanBrightPlate);
+  Light("#hub_light", x: -5800, y: -240, power: 1, flare: false);
+  EngineMark(nopsi);
+  EngineMark(sky, forteam: AbsolutelyBlack);
+}

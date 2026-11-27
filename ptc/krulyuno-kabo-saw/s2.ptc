@@ -1,0 +1,1529 @@
+// s2.xml, converted to source by npm run convert.
+// Map objects are in the map { } block, in the map's order. Triggers became functions where that keeps their meaning;
+// the others stay raw Trigger blocks. Quoted values are written exactly as the map had them.
+// 122 trigger(s) stay raw: disabled, switched on or off by other triggers, with unusual call counts or actions, or picked by position.
+
+map {
+  Actor("#s2_actor*1", x: 32450, y: -410, team: Beta, char: UsurpationSoldierMinor, ondeath: "#s2_trigger*73");
+  Actor("#s2_actor*2", x: 32560, y: -80, team: Beta, char: UsurpationSoldierMinor, botaction: Investigate, ondeath: "#s2_trigger*113");
+  Actor("#s2_actor*3", x: 32920, y: 190, team: Beta, char: UsurpationSoldierMinor, ondeath: "#s2_trigger*94");
+  Actor("#s2_actor*4", x: 33340, y: 340, team: Beta, char: UsurpationSoldierMinor, ondeath: "#s2_trigger*121");
+  Actor("#s2_actor*5", x: 33640, y: 190, hea: 500, hmax: 500, team: Beta, char: UsurpationDestroyer, ondeath: "#s2_trigger*122");
+  Pusher("#s2_pushf*1", x: 19180, y: -310, w: 420, h: 130);
+  Pusher("#s2_pushf*2", x: 22080, y: -350, w: 160, h: 20, damage: 10000);
+  Pusher("#s2_pushf*3", x: 21600, y: -630, w: 40, h: 290, tox: -1, toy: -1);
+  Pusher("#s2_pushf*4", x: 21560, y: -630, w: 40, h: 290, tox: 1, toy: -1);
+  Pusher("#s2_pushf*7", x: 21560, y: -710, w: 120, h: 40, tox: 1, toy: 1);
+  Pusher("#s2_pushf*8", x: 21560, y: -670, w: 120, h: 40, tox: 1, toy: -1);
+  Pusher("#s2_pushf*5", x: 21680, y: -710, w: 40, h: 200, tox: 1, toy: 1);
+  Pusher("#s2_pushf*6", x: 21720, y: -710, w: 40, h: 200, tox: -1, toy: 1);
+  Pusher("#s2_pushf*13", x: 27260, y: -410, w: 40, h: 190, tox: 0.7);
+  Pusher("#s2_pushf*15", x: 27080, y: -220, w: 340, h: 40, tox: 0.7);
+  Pusher("#s2_pushf*16", x: 27240, y: -180, w: 60, h: 30, tox: 0.7);
+  Pusher("#s2_pushf*14", x: 27480, y: -700, w: 40, h: 220, tox: 0.7);
+  Pusher("#s2_pushf*18", x: 27560, y: -70, w: 40, h: 170, tox: 0.7);
+  Pusher("#s2_pushf*9", x: 26800, y: 100, w: 2960, h: 120, tox: 0.7, toy: -0.7);
+  Pusher("#s2_pushf*17", x: 27880, y: -350, w: 120, h: 130, tox: 0.7);
+  Pusher("#s2_pushf*21", x: 27880, y: -220, w: 820, h: 20, tox: 0.7);
+  Pusher("#s2_pushf*10", x: 29760, y: -190, w: 80, h: 410, toy: -0.7);
+  Pusher("#s2_pushf*24", x: 29460, y: -580, w: 40, h: 680, tox: 0.7);
+  Pusher("#s2_pushf*19", x: 27300, y: -350, w: 580, h: 30, tox: 0.7, toy: 0.7);
+  Pusher("#s2_pushf*12", x: 18970, y: -930, w: 15980, h: 1520);
+  Background(19680, -800, 10250, 1100);
+  Background(20490, -320, 10, 130, m: ElevatorPath);
+  Background(20470, -320, 10, 130, m: ElevatorPath);
+  Background(20480, -210, 10, 10, m: ElevatorPath);
+  Background(20480, -230, 10, 10, m: ElevatorPath);
+  Background(20480, -270, 10, 10, m: ElevatorPath);
+  Background(20480, -290, 10, 10, m: ElevatorPath);
+  Background(20480, -310, 10, 10, m: ElevatorPath);
+  Background(20480, -250, 10, 10, m: ElevatorPath);
+  Background(22530, -280, 10, 10, m: Red);
+  Background(22520, -280, 10, 10, m: Green);
+  Background(23070, -280, 10, 10, m: Red);
+  Background(23060, -280, 10, 10, m: Green);
+  Background(23610, -280, 10, 10, m: Red);
+  Background(23600, -280, 10, 10, m: Green);
+  Background(24220, -280, 10, 10, m: Red);
+  Background(24210, -280, 10, 10, m: Green);
+  Background(24830, -280, 10, 10, m: Red);
+  Background(24820, -280, 10, 10, m: Green);
+  Background(25440, -280, 10, 10, m: Red);
+  Background(25430, -280, 10, 10, m: Green);
+  Background(30000, -330, 1410, 630, m: Usurpation);
+  Background(29930, -330, 70, 130, m: ElevatorPath);
+  Background(26500, -320, 70, 130, m: ElevatorPath);
+  Background(20090, -400, 20, 210, m: ElevatorPath);
+  Background(21890, -320, 60, 130, m: ElevatorPath);
+  Background(31110, -200, 20, 400, m: ElevatorPath);
+  Background(31410, -900, 500, 1200, m: Usurpation);
+  Background(31410, -510, 400, 20, m: ElevatorPath);
+  Background(31910, -900, 60, 160, m: ElevatorPath);
+  Background(31970, -900, 2910, 1300);
+  Background(34280, 380, 30, 20, m: ElevatorPath);
+  Background(34300, 360, 30, 20, m: ElevatorPath);
+  Background(34330, 340, 20, 20, m: ElevatorPath);
+  Background(34350, 320, 30, 20, m: ElevatorPath);
+  Background(34320, 300, 30, 20, m: ElevatorPath);
+  Background(34260, 280, 60, 20, m: ElevatorPath);
+  Background(34250, 180, 20, 20, m: ElevatorPath);
+  Background(34270, 160, 130, 20, m: ElevatorPath);
+  Background(34350, 280, 30, 20, m: ElevatorPath);
+  Background(34380, 260, 30, 20, m: ElevatorPath);
+  Background(34380, 300, 30, 20, m: ElevatorPath);
+  Background(34410, 280, 30, 20, m: ElevatorPath);
+  Background(34350, 360, 30, 20, m: ElevatorPath);
+  Background(34410, 340, 30, 20, m: ElevatorPath);
+  Background(34440, 260, 30, 20, m: ElevatorPath);
+  Background(34630, 380, 30, 20, m: ElevatorPath);
+  Background(34610, 360, 30, 20, m: ElevatorPath);
+  Background(34590, 340, 20, 20, m: ElevatorPath);
+  Background(34560, 320, 30, 20, m: ElevatorPath);
+  Background(34590, 300, 30, 20, m: ElevatorPath);
+  Background(34620, 280, 60, 20, m: ElevatorPath);
+  Background(34670, 180, 20, 20, m: ElevatorPath);
+  Background(34540, 160, 130, 20, m: ElevatorPath);
+  Background(34560, 280, 30, 20, m: ElevatorPath);
+  Background(34530, 260, 30, 20, m: ElevatorPath);
+  Background(34530, 300, 30, 20, m: ElevatorPath);
+  Background(34500, 280, 30, 20, m: ElevatorPath);
+  Background(34560, 360, 30, 20, m: ElevatorPath);
+  Background(34500, 340, 30, 20, m: ElevatorPath);
+  Background(34470, 260, 30, 20, m: ElevatorPath);
+  Background(34440, 300, 60, 40, m: Green);
+  Background(34520, 180, 20, 20, m: ElevatorPath);
+  Background(34400, 180, 20, 20, m: ElevatorPath);
+  Background(34420, 200, 100, 20, m: ElevatorPath);
+  Background(34460, 200, 20, 80, m: ElevatorPath);
+  Background(34450, 230, 40, 20, m: Green);
+  Background(34460, 310, 20, 20, m: White);
+  Background(34530, 380, 30, 20, m: ElevatorPath);
+  Background(34380, 380, 30, 20, m: ElevatorPath);
+  Background(34740, 270, 10, 50, m: Red);
+  Background(34760, 280, 10, 10, m: Red);
+  Background(34750, 290, 10, 10, m: Red);
+  Background(34760, 300, 10, 10, m: Red);
+  Background(34770, 270, 10, 10, m: Red);
+  Background(34770, 310, 10, 10, m: Red);
+  Background(34800, 270, 20, 10, m: Red);
+  Background(34790, 270, 10, 50, m: Red);
+  Background(34800, 310, 20, 10, m: Red);
+  Background(34800, 290, 20, 10, m: Red);
+  Background(34830, 270, 10, 20, m: Red);
+  Background(34840, 290, 10, 30, m: Red);
+  Background(34850, 270, 10, 20, m: Red);
+  Background(34680, 300, 20, 20, m: ElevatorPath);
+  Background(34240, 300, 20, 20, m: ElevatorPath);
+  Background(34240, 260, 20, 20, m: ElevatorPath);
+  Background(34680, 260, 20, 20, m: ElevatorPath);
+  Background(33940, 200, 70, 200, m: ElevatorPath);
+  Background(34440, 360, 60, 20, m: ElevatorPath);
+  Water("#s2_water*1", x: 21560, y: -710, w: 80, h: 370, damage: 100);
+  Water("#s2_water*2", x: 21640, y: -710, w: 40, h: 80, damage: 100);
+  Water("#s2_water*3", x: 21680, y: -710, w: 80, h: 210);
+  Water("#s2_water*4", x: 27080, y: -220, w: 340, h: 40, damage: 100);
+  Water("#s2_water*5", x: 26800, y: 100, w: 2900, h: 120, damage: 100);
+  Water("#s2_water*6", x: 27240, y: -180, w: 60, h: 60, damage: 100);
+  Water("#s2_water*7", x: 27260, y: -420, w: 40, h: 200, damage: 100);
+  Water("#s2_water*8", x: 27480, y: -700, w: 40, h: 240, damage: 100);
+  Water("#s2_water*9", x: 27560, y: -90, w: 40, h: 190, damage: 100);
+  Water("#s2_water*10", x: 27880, y: -360, w: 120, h: 180, damage: 100);
+  Water("#s2_water*11", x: 28000, y: -220, w: 700, h: 40, damage: 100);
+  Water("#s2_water*12", x: 29460, y: -580, w: 40, h: 680, damage: 100);
+  Water("#s2_water*13", x: 27300, y: -360, w: 580, h: 40, damage: 100);
+  Water("#s2_water*14", x: 30180, y: -200, w: 1230, h: 430);
+  Water("#s2_water*15", x: 31410, y: -700, w: 470, h: 930);
+  Wall(20040, -190, 600, 770);
+  Wall(19560, -1200, 140, 1780);
+  Wall(19680, -1200, 440, 810);
+  Wall(20220, -370, 400, 50);
+  Wall(18960, -1200, 1660, 700);
+  Wall(20570, -1200, 990, 880);
+  Wall(18960, -1200, 260, 1780);
+  Wall(18960, 550, 260, 50, m: Black);
+  Wall(19560, 550, 15540, 50, m: Black);
+  Wall(19640, -130, 480, 710);
+  Wall(20580, 70, 850, 510);
+  Wall(20750, -190, 560, 60);
+  Wall(21410, -60, 140, 640);
+  Wall(21440, -190, 5360, 770);
+  Wall(21640, -630, 40, 310);
+  Wall(21660, -350, 110, 30);
+  Wall(21760, -380, 340, 60);
+  Wall(21500, -1200, 330, 490);
+  Wall(21760, -1200, 120, 700);
+  Wall(21960, -1200, 360, 700);
+  Wall(22220, -380, 90, 60);
+  Wall(22290, -1200, 110, 880);
+  Wall(21790, -1200, 280, 510);
+  Wall(22350, -1200, 4120, 720);
+  Wall(26030, -290, 40, 130);
+  Wall(22510, -270, 40, 110, m: Black);
+  Wall(22510, -290, 40, 10);
+  Wall(22510, -290, 10, 130);
+  Wall(22540, -290, 10, 130);
+  Wall(23050, -270, 40, 110, m: Black);
+  Wall(23050, -290, 40, 10);
+  Wall(23050, -290, 10, 130);
+  Wall(23080, -290, 10, 130);
+  Wall(23590, -270, 40, 110, m: Black);
+  Wall(23590, -290, 40, 10);
+  Wall(23590, -290, 10, 130);
+  Wall(23620, -290, 10, 130);
+  Wall(24200, -270, 40, 110, m: Black);
+  Wall(24200, -290, 40, 10);
+  Wall(24200, -290, 10, 130);
+  Wall(24230, -290, 10, 130);
+  Wall(24810, -270, 40, 110, m: Black);
+  Wall(24810, -290, 40, 10);
+  Wall(24810, -290, 10, 130);
+  Wall(24840, -290, 10, 130);
+  Wall(25420, -270, 40, 110, m: Black);
+  Wall(25420, -290, 40, 10);
+  Wall(25420, -290, 10, 130);
+  Wall(25450, -290, 10, 130);
+  Wall(26280, -1200, 380, 880);
+  Wall(26330, 200, 5630, 380, m: Sand);
+  Wall(26570, -1200, 590, 620);
+  Wall(27980, -1200, 1720, 620);
+  Wall(27700, -1200, 580, 570);
+  Wall(29600, -200, 160, 260);
+  Wall(29840, -200, 340, 780);
+  Wall(29600, -1200, 160, 870);
+  Wall(29840, -1200, 580, 870);
+  Wall(29670, -1200, 470, 690);
+  Wall(30360, -1200, 200, 1000);
+  Wall(30700, -1200, 710, 1000);
+  Wall(30510, -1200, 270, 950);
+  Wall(31810, -560, 290, 1140);
+  Wall(31870, -740, 430, 1320);
+  Wall(31810, -740, 370, 100);
+  Wall(31300, -1200, 1530, 300);
+  Wall(32620, -1200, 1480, 1330);
+  Wall(32120, 400, 2810, 180);
+  Wall(33830, -1200, 290, 1400);
+  Wall(34010, -1200, 990, 1160);
+  Wall(34880, -1200, 220, 1780);
+  Wall(34410, 380, 120, 30, m: Sand);
+  Wall(34530, 390, 30, 20, m: Sand);
+  Wall(34380, 390, 30, 20, m: Sand);
+  Wall(18960, -1230, 16140, 50, m: Black);
+  Wall(19200, -520, 380, 40, m: Black);
+  Wall(27130, -1200, 620, 500);
+  Wall(27700, -740, 200, 160);
+  Door("#s2_door*25", x: 20520, y: -460, w: 280, h: 20);
+  Door("#s2_door*26", x: 20520, y: -430, w: 280, h: 20);
+  Door("#s2_door*16", x: 20500, y: -480, w: 50, h: 90);
+  Door("#s2_door*18", x: 20320, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*1", x: 20080, y: -400, w: 40, h: 210, maxspeed: 1);
+  Door("#s2_door*19", x: 20930, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*2", x: 21220, y: -30, w: 80, h: 70, maxspeed: 1);
+  Door("#s2_door*3", x: 21240, y: 40, w: 40, h: 30, maxspeed: 1);
+  Door("#s2_door*5", x: 21200, y: -20, w: 20, h: 20, maxspeed: 1);
+  Door("#s2_door*4", x: 21200, y: 10, w: 20, h: 20, maxspeed: 1);
+  Door("#s2_door*6", x: 21200, y: -20, w: 20, h: 20);
+  Door("#s2_door*8", x: 21200, y: 10, w: 20, h: 20);
+  Door("#s2_door*20", x: 21880, y: -320, w: 80, h: 130, maxspeed: 0.5);
+  Door("#s2_door*27", x: 21930, y: -340, w: 20, h: 270);
+  Door("#s2_door*28", x: 21890, y: -340, w: 20, h: 270);
+  Door("#s2_door*17", x: 21880, y: -380, w: 80, h: 50);
+  Door("#s2_door*7", x: 22970, y: -280, w: 70, h: 60);
+  Door("#s2_door*10", x: 22990, y: -220, w: 30, h: 30);
+  Door("#s2_door*9", x: 22950, y: -260, w: 20, h: 20);
+  Door("#s2_door*11", x: 22950, y: -260, w: 20, h: 20);
+  Door("#s2_door*13", x: 23500, y: -290, w: 80, h: 70, maxspeed: 1);
+  Door("#s2_door*15", x: 23520, y: -220, w: 40, h: 30, maxspeed: 1);
+  Door("#s2_door*12", x: 23480, y: -280, w: 20, h: 20, maxspeed: 1);
+  Door("#s2_door*21", x: 23480, y: -250, w: 20, h: 20, maxspeed: 1);
+  Door("#s2_door*23", x: 23480, y: -280, w: 20, h: 20);
+  Door("#s2_door*22", x: 23480, y: -250, w: 20, h: 20);
+  Door("#s2_door*14", x: 24110, y: -290, w: 80, h: 70, maxspeed: 1);
+  Door("#s2_door*32", x: 24130, y: -220, w: 40, h: 30, maxspeed: 1);
+  Door("#s2_door*30", x: 24090, y: -270, w: 20, h: 30);
+  Door("#s2_door*37", x: 24090, y: -270, w: 20, h: 30, maxspeed: 30);
+  Door("#s2_door*24", x: 24720, y: -290, w: 80, h: 70, maxspeed: 1);
+  Door("#s2_door*33", x: 24740, y: -220, w: 40, h: 30, maxspeed: 1);
+  Door("#s2_door*29", x: 24700, y: -280, w: 20, h: 20);
+  Door("#s2_door*39", x: 24700, y: -280, w: 20, h: 20, maxspeed: 23);
+  Door("#s2_door*31", x: 25340, y: -290, w: 70, h: 70, maxspeed: 20);
+  Door("#s2_door*44", x: 25360, y: -220, w: 30, h: 30, maxspeed: 20);
+  Door("#s2_door*42", x: 25320, y: -270, w: 20, h: 20, maxspeed: 20);
+  Door("#s2_door*35", x: 25320, y: -270, w: 20, h: 20);
+  Door("#s2_door*46", x: 25950, y: -300, w: 70, h: 100);
+  Door("#s2_door*38", x: 25960, y: -200, w: 50, h: 10);
+  Door("#s2_door*52", x: 25930, y: -290, w: 20, h: 20, maxspeed: 3);
+  Door("#s2_door*34", x: 25930, y: -290, w: 20, h: 20, maxspeed: 30);
+  Door("#s2_door*45", x: 22520, y: -280, w: 10, h: 10, maxspeed: 10000);
+  Door("#s2_door*47", x: 23060, y: -280, w: 10, h: 10, maxspeed: 10000);
+  Door("#s2_door*48", x: 23600, y: -280, w: 10, h: 10, maxspeed: 10000);
+  Door("#s2_door*51", x: 24210, y: -280, w: 10, h: 10, maxspeed: 10000);
+  Door("#s2_door*49", x: 24820, y: -280, w: 10, h: 10, maxspeed: 10000);
+  Door("#s2_door*50", x: 25430, y: -280, w: 10, h: 10);
+  Door("#s2_door*41", x: 26300, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*43", x: 26300, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*54", x: 26300, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*55", x: 26300, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*57", x: 26300, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*53", x: 26300, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*63", x: 26490, y: -320, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*56", x: 26920, y: -380, w: 40, h: 40, maxspeed: 1);
+  Door("#s2_door*58", x: 26920, y: -40, w: 40, h: 40, maxspeed: 1);
+  Door("#s2_door*40", x: 27950, y: -890, w: 20, h: 270);
+  Door("#s2_door*61", x: 27910, y: -890, w: 20, h: 270);
+  Door("#s2_door*64", x: 27900, y: -630, w: 80, h: 50);
+  Door("#s2_door*62", x: 27950, y: -340, w: 20, h: 60);
+  Door("#s2_door*65", x: 27910, y: -340, w: 20, h: 60);
+  Door("#s2_door*66", x: 27900, y: -290, w: 80, h: 50);
+  Door("#s2_door*36", x: 28840, y: -490, w: 70, h: 60);
+  Door("#s2_door*78", x: 28860, y: -590, w: 30, h: 100);
+  Door("#s2_door*59", x: 28820, y: -470, w: 20, h: 20);
+  Door("#s2_door*75", x: 28820, y: -470, w: 20, h: 20);
+  Door("#s2_door*67", x: 28840, y: -150, w: 70, h: 60);
+  Door("#s2_door*79", x: 28850, y: -90, w: 50, h: 20);
+  Door("#s2_door*60", x: 28820, y: -130, w: 20, h: 20);
+  Door("#s2_door*76", x: 28820, y: -130, w: 20, h: 20);
+  Door("#s2_door*74", x: 28850, y: -170, w: 50, h: 20);
+  Door("#s2_door*77", x: 29600, y: -460, w: 50, h: 80, maxspeed: 20);
+  Door("#s2_door*81", x: 29620, y: -450, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*82", x: 29620, y: -410, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*83", x: 29600, y: -120, w: 50, h: 80, maxspeed: 20);
+  Door("#s2_door*85", x: 29620, y: -110, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*84", x: 29620, y: -70, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*91", x: 29920, y: -330, w: 90, h: 130, maxspeed: 0.5);
+  Door("#s2_door*89", x: 27740, y: -320, w: 40, h: 380, maxspeed: 10000);
+  Door("#s2_door*90", x: 27740, y: -580, w: 40, h: 260, maxspeed: 10000);
+  Door("#s2_door*71", x: 30640, y: -720, w: 30, h: 480, maxspeed: 15);
+  Door("#s2_door*68", x: 30590, y: -720, w: 30, h: 480, maxspeed: 15);
+  Door("#s2_door*70", x: 30560, y: -250, w: 140, h: 50, maxspeed: 15);
+  Door("#s2_door*86", x: 31870, y: -130, w: 50, h: 80, maxspeed: 20);
+  Door("#s2_door*87", x: 31890, y: -120, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*88", x: 31890, y: -80, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*92", x: 31870, y: 50, w: 50, h: 80, maxspeed: 20);
+  Door("#s2_door*97", x: 31890, y: 60, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*95", x: 31890, y: 100, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*99", x: 31080, y: 210, w: 80, h: 80, maxspeed: 5);
+  Door("#s2_door*72", x: 31060, y: 230, w: 20, h: 40, maxspeed: 5);
+  Door("#s2_door*98", x: 31100, y: 200, w: 40, h: 100, maxspeed: 5);
+  Door("#s2_door*80", x: 31060, y: 240, w: 20, h: 20, maxspeed: 5);
+  Door("#s2_door*112", x: 31060, y: 240, w: 20, h: 20, maxspeed: 5);
+  Door("#s2_door*116", x: 31060, y: 240, w: 20, h: 20, maxspeed: 5);
+  Door("#s2_door*96", x: 31060, y: 240, w: 20, h: 20, maxspeed: 5);
+  Door("#s2_door*100", x: 31820, y: -540, w: 80, h: 80, maxspeed: 5);
+  Door("#s2_door*73", x: 31840, y: -460, w: 40, h: 20, maxspeed: 5);
+  Door("#s2_door*102", x: 31810, y: -520, w: 100, h: 40, maxspeed: 5);
+  Door("#s2_door*103", x: 31850, y: -460, w: 20, h: 20, maxspeed: 5);
+  Door("#s2_door*113", x: 31850, y: -460, w: 20, h: 20, maxspeed: 5);
+  Door("#s2_door*117", x: 31850, y: -460, w: 20, h: 20, maxspeed: 5);
+  Door("#s2_door*105", x: 31850, y: -460, w: 20, h: 20, maxspeed: 5);
+  Door("#s2_door*93", x: 31810, y: -640, w: 50, h: 80, maxspeed: 20);
+  Door("#s2_door*109", x: 31830, y: -630, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*101", x: 31830, y: -590, w: 100, h: 20, maxspeed: 20);
+  Door("#s2_door*108", x: 31900, y: -900, w: 80, h: 160, maxspeed: 0.5);
+  Door("#s2_door*69", x: 32300, y: -740, w: 360, h: 20, maxspeed: 5);
+  Door("#s2_door*123", x: 32300, y: -410, w: 320, h: 60);
+  Door("#s2_door*124", x: 32300, y: 10, w: 320, h: 60);
+  Door("#s2_door*121", x: 32500, y: -80, w: 120, h: 110, maxspeed: 3);
+  Door("#s2_door*122", x: 32660, y: 130, w: 20, h: 270);
+  Door("#s2_door*125", x: 32680, y: 190, w: 290, h: 20, maxspeed: 4);
+  Door("#s2_door*127", x: 32970, y: 130, w: 80, h: 270);
+  Door("#s2_door*119", x: 33100, y: 300, w: 50, h: 100);
+  Door("#s2_door*129", x: 33100, y: 130, w: 50, h: 100);
+  Door("#s2_door*120", x: 33050, y: 130, w: 30, h: 270);
+  Door("#s2_door*107", x: 33380, y: 130, w: 50, h: 270);
+  Door("#s2_door*106", x: 33150, y: 340, w: 230, h: 20);
+  Door("#s2_door*126", x: 33480, y: 190, w: 290, h: 20, maxspeed: 4);
+  Door("#s2_door*114", x: 33770, y: 130, w: 60, h: 270);
+  Door("#s2_door*111", x: 33930, y: 200, w: 90, h: 200, maxspeed: 0.5);
+  Door("#s2_door*134", x: 19700, y: -490, w: 380, h: 100, maxspeed: 0.3);
+  Door("#s2_door*131", x: 26800, y: -40, w: 120, h: 40, maxspeed: 0.5);
+  Decor("#s2_decor*1", model: teleport2_x, x: 21500, y: -320);
+  Decor("#s2_decor*2", model: teleport2, x: 21920, y: -690);
+  Decor("#s2_decor*3", model: ray_right, x: 22220, y: -340);
+  Decor("#s2_decor*4", model: ray_left, x: 22100, y: -340);
+  Decor("#s2_decor*6", model: teleport2, x: 28960, y: -580);
+  Decor("#s2_decor*8", model: teleport2_x, x: 29800, y: -510);
+  Decor("#s2_decor*7", model: teleport, x: 28960, y: 80);
+  Gun("#s2_gun*1", x: 20010, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*1_c1", x: 20010, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*1_c2", x: 20010, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*1_c3", x: 20010, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*2", x: 19970, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*2_c1", x: 19970, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*2_c2", x: 19970, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*2_c3", x: 19970, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*3", x: 19930, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*3_c1", x: 19930, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*3_c2", x: 19930, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*3_c3", x: 19930, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*4", x: 19890, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*4_c1", x: 19890, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*4_c2", x: 19890, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*4_c3", x: 19890, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*5", x: 19850, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*5_c1", x: 19850, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*5_c2", x: 19850, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*5_c3", x: 19850, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*8", x: 19810, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*8_c1", x: 19810, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*8_c2", x: 19810, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*8_c3", x: 19810, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*7", x: 19770, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*7_c1", x: 19770, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*7_c2", x: 19770, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*7_c3", x: 19770, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*6", x: 19730, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*6_c1", x: 19730, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*6_c2", x: 19730, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*6_c3", x: 19730, y: -140, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*10", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*10_c1", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*10_c2", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*10_c3", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*11", x: 32460, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*11_c1", x: 32460, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*11_c2", x: 32460, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*11_c3", x: 32460, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*12", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*12_c1", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*12_c2", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*12_c3", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*13", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*13_c1", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*13_c2", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*13_c3", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*14", x: 32460, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*14_c1", x: 32460, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*14_c2", x: 32460, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*14_c3", x: 32460, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*15", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*15_c1", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*15_c2", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*15_c3", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*16", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*16_c1", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*16_c2", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*16_c3", x: 32360, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*20", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*20_c1", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*20_c2", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*20_c3", x: 32560, y: -750, model: gun_sniper, command: Alpha);
+  Gun("#s2_gun*23", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*23_c1", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*23_c2", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*23_c3", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*24", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*24_c1", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*24_c2", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*24_c3", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*25", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*25_c1", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*25_c2", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*25_c3", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*27", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*27_c1", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*27_c2", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*27_c3", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*29", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*29_c1", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*29_c2", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*29_c3", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*28", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*28_c1", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*28_c2", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*28_c3", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*30", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*30_c1", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*30_c2", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*30_c3", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*32", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*32_c1", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*32_c2", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*32_c3", x: 34470, y: 370, model: gun_bfg, command: Alpha);
+  Gun("#s2_gun*17", x: 26940, y: -390, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*17_c1", x: 26940, y: -390, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*17_c2", x: 26940, y: -390, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*17_c3", x: 26940, y: -390, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*33", x: 26940, y: -50, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*33_c1", x: 26940, y: -50, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*33_c2", x: 26940, y: -50, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*33_c3", x: 26940, y: -50, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*21", x: 29720, y: -210, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*21_c1", x: 29720, y: -210, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*21_c2", x: 29720, y: -210, model: gun_defibrillator, command: Alpha);
+  Gun("#s2_gun*21_c3", x: 29720, y: -210, model: gun_defibrillator, command: Alpha);
+  Light("#s2_light*1", x: 20170, y: -400, power: 1, flare: false);
+  Light("#s2_light*2", x: 20290, y: -250, power: 1, flare: false);
+  Light("#s2_light*4", x: 20810, y: -100, power: 1, flare: false);
+  Light("#s2_light*5", x: 21410, y: -240, power: 1, flare: false);
+  Light("#s2_light*3", x: 21780, y: -430, power: 1, flare: false);
+  Light("#s2_light*7", x: 22470, y: -300, power: 1, flare: false);
+  Light("#s2_light*6", x: 23120, y: -410, power: 1, flare: false);
+  Light("#s2_light*8", x: 23810, y: -370, power: 1, flare: false);
+  Light("#s2_light*9", x: 24900, y: -370, power: 1, flare: false);
+  Light("#s2_light*10", x: 25910, y: -390, power: 1, flare: false);
+  Light("#s2_light*12", x: 26620, y: -260, power: 1, flare: false);
+  Light("#s2_light*11", x: 27080, y: -320, power: 1, flare: false);
+  Light("#s2_light*13", x: 28120, y: -300, power: 1, flare: false);
+  Light("#s2_light*14", x: 28970, y: -300, power: 1, flare: false);
+  Light("#s2_light*15", x: 29800, y: -270, power: 1, flare: false);
+  Light("#s2_light*16", x: 30490, y: 30, power: 1, flare: false);
+  Light("#s2_light*17", x: 31220, y: 20, power: 1, flare: false);
+  Light("#s2_light*18", x: 31620, y: -300, power: 1, flare: false);
+  Light("#s2_light*19", x: 31740, y: -790, power: 1, flare: false);
+  Light("#s2_light*22", x: 32430, y: -790, power: 1, flare: false);
+  Light("#s2_light*20", x: 32460, y: -190, power: 1, flare: false);
+  Light("#s2_light*24", x: 32460, y: 280, power: 1, flare: false);
+  Light("#s2_light*25", x: 33280, y: 260, power: 1, flare: false);
+  Light("#s2_light*26", x: 33850, y: 290, power: 1, flare: false);
+  Light("#s2_light*27", x: 34470, y: 240, power: 1, flare: true);
+  Light("#s2_light*28", x: 34470, y: 240, power: 1, flare: false);
+  Region("#s2_region*23", x: 19990, y: -250, w: 40, h: 90);
+  Region("#s2_region*21", x: 19820, y: -480, w: 50, h: 90);
+  Region("#s2_region*32", x: 19840, y: -460, w: 280, h: 20);
+  Region("#s2_region*34", x: 19840, y: -430, w: 280, h: 20);
+  Region("#s2_region*24", x: 20500, y: -480, w: 50, h: 90);
+  Region("#s2_region*33", x: 20520, y: -460, w: 280, h: 20);
+  Region("#s2_region*35", x: 20520, y: -430, w: 280, h: 20);
+  Region("#s2_region*42", x: 20440, y: -460, w: 80, h: 90, use_target: "#s2_trigger*11", use_on: USEKeyWithButton);
+  Region("#s2_region*36", x: 20320, y: -190, w: 90, h: 130);
+  Region("#s2_region*37", x: 20350, y: -510, w: 240, h: 150, use_target: "#s2_trigger*6", use_on: Player);
+  Region("#s2_region*25", x: 19950, y: -250, w: 40, h: 90);
+  Region("#s2_region*26", x: 19910, y: -250, w: 40, h: 90);
+  Region("#s2_region*27", x: 19870, y: -250, w: 40, h: 90);
+  Region("#s2_region*29", x: 19830, y: -250, w: 40, h: 90);
+  Region("#s2_region*40", x: 19790, y: -250, w: 40, h: 90);
+  Region("#s2_region*30", x: 19750, y: -250, w: 40, h: 90);
+  Region("#s2_region*28", x: 19710, y: -250, w: 40, h: 90);
+  Region("#s2_region*1", x: 19180, y: -460, w: 420, h: 120, use_target: "#s2_trigger*1", use_on: Player);
+  Region("#s2_region*2", x: 19200, y: 0, w: 380, h: 90, use_target: "#s2_trigger*2", use_on: Player);
+  Region("#s2_region*3", x: 20440, y: -300, w: 90, h: 130, use_target: "#s2_trigger*5", use_on: USEKeyWithButton);
+  Region("#s2_region*5", x: 20080, y: -610, w: 40, h: 210);
+  Region("#s2_region*4", x: 20030, y: -310, w: 60, h: 140, use_target: "#s2_trigger*4", use_on: USEKeyWithButton);
+  Region("#s2_region*38", x: 20930, y: -450, w: 90, h: 130);
+  Region("#s2_region*6", x: 20620, y: -20, w: 20, h: 20);
+  Region("#s2_region*7", x: 20620, y: 10, w: 20, h: 20);
+  Region("#s2_region*8", x: 21200, y: -20, w: 20, h: 20);
+  Region("#s2_region*9", x: 21200, y: 10, w: 20, h: 20);
+  Region("#s2_region*11", x: 20620, y: -80, w: 580, h: 180, use_target: "#s2_trigger*17", use_on: Player);
+  Region("#s2_region*13", x: 21190, y: -20, w: 20, h: 20);
+  Region("#s2_region*10", x: 21190, y: 10, w: 20, h: 20);
+  Region("#s2_region*14", x: 21320, y: -50, w: 80, h: 140, use_target: "#s2_trigger*19", use_on: USEKeyWithButton);
+  Region("#s2_region*12", x: 21220, y: 70, w: 80, h: 70);
+  Region("#s2_region*19", x: 21240, y: 140, w: 40, h: 30);
+  Region("#s2_region*18", x: 21200, y: 80, w: 20, h: 20);
+  Region("#s2_region*45", x: 21200, y: 110, w: 20, h: 20);
+  Region("#s2_region*39", x: 21880, y: -190, w: 80, h: 130);
+  Region("#s2_region*44", x: 22220, y: -500, w: 70, h: 150, use_target: "#s2_trigger*36", use_on: USEKeyWithButton);
+  Region("#s2_region*48", x: 21880, y: -550, w: 80, h: 50);
+  Region("#s2_region*41", x: 21930, y: -520, w: 20, h: 270);
+  Region("#s2_region*43", x: 21890, y: -520, w: 20, h: 270);
+  Region("#s2_region*31", x: 21880, y: -380, w: 80, h: 50);
+  Region("#s2_region*52", x: 21930, y: -340, w: 20, h: 270);
+  Region("#s2_region*49", x: 21890, y: -340, w: 20, h: 270);
+  Region("#s2_region*53", x: 21880, y: -550, w: 80, h: 190, use_target: "#s2_trigger*14", use_on: Player);
+  Region("#s2_region*16", x: 21860, y: -710, w: 120, h: 160);
+  Region("#s2_region*15", x: 21440, y: -320, w: 120, h: 100);
+  Region("#s2_region*17", x: 21860, y: -710, w: 120, h: 160, use_target: "#s2_trigger*27", use_on: Player);
+  Region("#s2_region*50", x: 21880, y: -190, w: 80, h: 50);
+  Region("#s2_region*55", x: 21890, y: -140, w: 20, h: 270);
+  Region("#s2_region*20", x: 21930, y: -140, w: 20, h: 270);
+  Region("#s2_region*61", x: 22420, y: -490, w: 120, h: 340, use_target: "#s2_trigger*20", use_on: Player);
+  Region("#s2_region*22", x: 22530, y: -260, w: 20, h: 20);
+  Region("#s2_region*54", x: 22940, y: -260, w: 20, h: 20);
+  Region("#s2_region*47", x: 22950, y: -260, w: 20, h: 20);
+  Region("#s2_region*57", x: 22570, y: -290, w: 380, h: 120, use_target: "#s2_trigger*29", use_on: Player);
+  Region("#s2_region*46", x: 23070, y: -280, w: 20, h: 20);
+  Region("#s2_region*58", x: 23070, y: -250, w: 20, h: 20);
+  Region("#s2_region*63", x: 23480, y: -280, w: 20, h: 20);
+  Region("#s2_region*51", x: 23480, y: -250, w: 20, h: 20);
+  Region("#s2_region*56", x: 23110, y: -290, w: 370, h: 120, use_target: "#s2_trigger*131", use_on: Player);
+  Region("#s2_region*60", x: 23470, y: -280, w: 20, h: 20);
+  Region("#s2_region*62", x: 23470, y: -250, w: 20, h: 20);
+  Region("#s2_region*76", x: 23610, y: -270, w: 20, h: 30, use_target: "#s2_trigger*34", use_on: ByMovable);
+  Region("#s2_region*68", x: 24080, y: -270, w: 20, h: 30);
+  Region("#s2_region*59", x: 23630, y: -270, w: 20, h: 30);
+  Region("#s2_region*65", x: 23650, y: -290, w: 440, h: 120, use_target: "#s2_trigger*33", use_on: Player);
+  Region("#s2_region*72", x: 24240, y: -280, w: 20, h: 20, use_target: "#s2_trigger*44", use_on: ByMovable);
+  Region("#s2_region*73", x: 24240, y: -210, w: 20, h: 20, use_target: "#s2_trigger*45", use_on: ByMovable);
+  Region("#s2_region*74", x: 24680, y: -210, w: 20, h: 20, use_target: "#s2_trigger*46", use_on: ByMovable);
+  Region("#s2_region*75", x: 24680, y: -480, w: 20, h: 20, use_target: "#s2_trigger*47", use_on: ByMovable);
+  Region("#s2_region*79", x: 24490, y: -480, w: 20, h: 20, use_target: "#s2_trigger*49", use_on: ByMovable);
+  Region("#s2_region*77", x: 24490, y: -190, w: 20, h: 20, use_target: "#s2_trigger*48", use_on: ByMovable);
+  Region("#s2_region*78", x: 24690, y: -280, w: 20, h: 20);
+  Region("#s2_region*80", x: 24490, y: -210, w: 20, h: 20);
+  Region("#s2_region*66", x: 24260, y: -290, w: 440, h: 120, use_target: "#s2_trigger*39", use_on: Player);
+  Region("#s2_region*69", x: 24830, y: -270, w: 20, h: 20);
+  Region("#s2_region*64", x: 25310, y: -270, w: 20, h: 20);
+  Region("#s2_region*70", x: 25320, y: -270, w: 20, h: 20);
+  Region("#s2_region*81", x: 24870, y: -290, w: 450, h: 120, use_target: "#s2_trigger*50", use_on: Player);
+  Region("#s2_region*92", x: 24850, y: -270, w: 20, h: 20);
+  Region("#s2_region*67", x: 24870, y: -290, w: 70, h: 70, use_target: "#s2_trigger*43", use_on: ByMovable);
+  Region("#s2_region*84", x: 24890, y: -220, w: 30, h: 30);
+  Region("#s2_region*93", x: 25320, y: -170, w: 20, h: 20);
+  Region("#s2_region*71", x: 25340, y: -190, w: 70, h: 70, use_target: "#s2_trigger*43", use_on: ByMovable);
+  Region("#s2_region*85", x: 25360, y: -120, w: 30, h: 30);
+  Region("#s2_region*86", x: 25930, y: -260, w: 20, h: 20);
+  Region("#s2_region*87", x: 25930, y: -230, w: 20, h: 20);
+  Region("#s2_region*88", x: 25930, y: -290, w: 20, h: 20);
+  Region("#s2_region*90", x: 25440, y: -290, w: 20, h: 20, use_target: "#s2_trigger*63", use_on: ByMovable);
+  Region("#s2_region*91", x: 25440, y: -260, w: 20, h: 20, use_target: "#s2_trigger*64", use_on: ByMovable);
+  Region("#s2_region*96", x: 25440, y: -230, w: 20, h: 20, use_target: "#s2_trigger*65", use_on: ByMovable);
+  Region("#s2_region*83", x: 25460, y: -260, w: 10, h: 20);
+  Region("#s2_region*82", x: 25920, y: -290, w: 20, h: 20);
+  Region("#s2_region*102", x: 25920, y: -260, w: 20, h: 20);
+  Region("#s2_region*98", x: 25920, y: -230, w: 20, h: 20);
+  Region("#s2_region*114", x: 25480, y: -290, w: 450, h: 120, use_target: "#s2_trigger*38", use_on: Player);
+  Region("#s2_region*103", x: 22530, y: -280, w: 10, h: 10);
+  Region("#s2_region*104", x: 23070, y: -280, w: 10, h: 10);
+  Region("#s2_region*105", x: 23610, y: -280, w: 10, h: 10);
+  Region("#s2_region*107", x: 24220, y: -280, w: 10, h: 10);
+  Region("#s2_region*106", x: 24830, y: -280, w: 10, h: 10);
+  Region("#s2_region*110", x: 25440, y: -280, w: 10, h: 10);
+  Region("#s2_region*97", x: 25460, y: -290, w: 10, h: 20);
+  Region("#s2_region*113", x: 25460, y: -230, w: 10, h: 20);
+  Region("#s2_region*108", x: 26300, y: -450, w: 90, h: 130);
+  Region("#s2_region*109", x: 26300, y: -450, w: 90, h: 130);
+  Region("#s2_region*111", x: 26300, y: -450, w: 90, h: 130);
+  Region("#s2_region*112", x: 26300, y: -450, w: 90, h: 130);
+  Region("#s2_region*116", x: 26300, y: -450, w: 90, h: 130);
+  Region("#s2_region*120", x: 26300, y: -450, w: 90, h: 130);
+  Region("#s2_region*125", x: 26490, y: -450, w: 90, h: 130);
+  Region("#s2_region*129", x: 26420, y: -300, w: 90, h: 140, use_target: "#s2_trigger*72", use_on: USEKeyWithButton);
+  Region("#s2_region*117", x: 29460, y: -380, w: 40, h: 40);
+  Region("#s2_region*100", x: 29460, y: -40, w: 40, h: 40);
+  Region("#s2_region*95", x: 27900, y: -500, w: 80, h: 50);
+  Region("#s2_region*119", x: 27950, y: -750, w: 20, h: 270);
+  Region("#s2_region*127", x: 27910, y: -750, w: 20, h: 270);
+  Region("#s2_region*123", x: 27900, y: -630, w: 80, h: 50);
+  Region("#s2_region*99", x: 27950, y: -890, w: 20, h: 270);
+  Region("#s2_region*101", x: 27910, y: -890, w: 20, h: 270);
+  Region("#s2_region*115", x: 27780, y: -660, w: 200, h: 280, use_target: "#s2_trigger*52", use_on: Player);
+  Region("#s2_region*130", x: 26900, y: -500, w: 80, h: 160, use_target: "#s2_trigger*78", use_on: USEKeyWithButton);
+  Region("#s2_region*131", x: 26900, y: -160, w: 80, h: 160, use_target: "#s2_trigger*78", use_on: USEKeyWithButton);
+  Region("#s2_region*139", x: 26900, y: -610, w: 90, h: 660, use_target: "#s2_trigger*66", use_on: Player);
+  Region("#s2_region*122", x: 26580, y: -380, w: 60, h: 230, use_target: "#s2_trigger*68", use_on: Player);
+  Region("#s2_region*126", x: 27900, y: -160, w: 80, h: 50);
+  Region("#s2_region*121", x: 27950, y: -200, w: 20, h: 60);
+  Region("#s2_region*128", x: 27910, y: -200, w: 20, h: 60);
+  Region("#s2_region*124", x: 27900, y: -290, w: 80, h: 50);
+  Region("#s2_region*118", x: 27950, y: -340, w: 20, h: 60);
+  Region("#s2_region*136", x: 27910, y: -340, w: 20, h: 60);
+  Region("#s2_region*133", x: 27780, y: -320, w: 200, h: 280, use_target: "#s2_trigger*61", use_on: Player);
+  Region("#s2_region*148", x: 27700, y: -470, w: 20, h: 20);
+  Region("#s2_region*156", x: 28810, y: -470, w: 20, h: 20);
+  Region("#s2_region*140", x: 28820, y: -470, w: 20, h: 20);
+  Region("#s2_region*89", x: 28110, y: -540, w: 710, h: 240, use_target: "#s2_trigger*41", use_on: Player);
+  Region("#s2_region*137", x: 28820, y: -650, w: 20, h: 20);
+  Region("#s2_region*151", x: 28840, y: -670, w: 70, h: 60);
+  Region("#s2_region*142", x: 28860, y: -770, w: 30, h: 100);
+  Region("#s2_region*149", x: 27700, y: -130, w: 20, h: 20);
+  Region("#s2_region*157", x: 28810, y: -130, w: 20, h: 20);
+  Region("#s2_region*141", x: 28820, y: -130, w: 20, h: 20);
+  Region("#s2_region*143", x: 28110, y: -210, w: 710, h: 230, use_target: "#s2_trigger*86", use_on: Player);
+  Region("#s2_region*138", x: 29100, y: -660, w: 20, h: 20);
+  Region("#s2_region*152", x: 29120, y: -680, w: 70, h: 60);
+  Region("#s2_region*144", x: 29130, y: -620, w: 50, h: 20);
+  Region("#s2_region*145", x: 29130, y: -700, w: 50, h: 20);
+  Region("#s2_region*135", x: 26490, y: -460, w: 50, h: 80);
+  Region("#s2_region*153", x: 26510, y: -410, w: 100, h: 20);
+  Region("#s2_region*158", x: 26510, y: -450, w: 100, h: 20);
+  Region("#s2_region*147", x: 26630, y: -120, w: 50, h: 80);
+  Region("#s2_region*154", x: 26650, y: -70, w: 100, h: 20);
+  Region("#s2_region*159", x: 26650, y: -110, w: 100, h: 20);
+  Region("#s2_region*150", x: 28710, y: -630, w: 110, h: 330, use_target: "#s2_trigger*77", use_on: Player);
+  Region("#s2_region*163", x: 28710, y: -230, w: 110, h: 330, use_target: "#s2_trigger*80", use_on: Player);
+  Region("#s2_region*132", x: 29920, y: -460, w: 90, h: 130);
+  Region("#s2_region*175", x: 29840, y: -310, w: 80, h: 130, use_target: "#s2_trigger*85", use_on: USEKeyWithButton);
+  Region("#s2_region*94", x: 28880, y: -600, w: 160, h: 180);
+  Region("#s2_region*160", x: 29750, y: -520, w: 100, h: 150);
+  Region("#s2_region*168", x: 28880, y: 0, w: 160, h: 80);
+  Region("#s2_region*161", x: 28890, y: -620, w: 140, h: 190, use_target: "#s2_trigger*89", use_on: Player);
+  Region("#s2_region*162", x: 28880, y: 0, w: 160, h: 80, use_target: "#s2_trigger*90", use_on: Player);
+  Region("#s2_region*165", x: 27740, y: -1130, w: 40, h: 340);
+  Region("#s2_region*134", x: 27240, y: -610, w: 80, h: 250, use_target: "#s2_trigger*100", use_on: USEKeyWithButton);
+  Region("#s2_region*166", x: 27540, y: -280, w: 80, h: 250, use_target: "#s2_trigger*99", use_on: USEKeyWithButton);
+  Region("#s2_region*164", x: 30090, y: -360, w: 90, h: 210, use_target: "#s2_trigger*81", use_on: Player);
+  Region("#s2_region*174", x: 30560, y: 170, w: 140, h: 50);
+  Region("#s2_region*173", x: 30640, y: -290, w: 30, h: 480);
+  Region("#s2_region*176", x: 30590, y: -290, w: 30, h: 480);
+  Region("#s2_region*183", x: 30560, y: -250, w: 140, h: 50);
+  Region("#s2_region*155", x: 30640, y: -720, w: 30, h: 480);
+  Region("#s2_region*186", x: 30590, y: -720, w: 30, h: 480);
+  Region("#s2_region*172", x: 30570, y: -280, w: 120, h: 520, use_target: "#s2_trigger*62", use_on: Player);
+  Region("#s2_region*169", x: 30040, y: -130, w: 50, h: 80);
+  Region("#s2_region*167", x: 30060, y: -80, w: 100, h: 20);
+  Region("#s2_region*178", x: 30060, y: -120, w: 100, h: 20);
+  Region("#s2_region*177", x: 30040, y: 50, w: 50, h: 80);
+  Region("#s2_region*181", x: 30060, y: 100, w: 100, h: 20);
+  Region("#s2_region*170", x: 30060, y: 60, w: 100, h: 20);
+  Region("#s2_region*206", x: 31190, y: -240, w: 80, h: 490, use_target: "#s2_trigger*88", use_on: Player);
+  Region("#s2_region*207", x: 31250, y: -240, w: 80, h: 490, use_target: "#s2_trigger*87", use_on: Player);
+  Region("#s2_region*199", x: 30160, y: 0, w: 20, h: 20);
+  Region("#s2_region*200", x: 30160, y: -90, w: 20, h: 20);
+  Region("#s2_region*201", x: 30160, y: 100, w: 20, h: 20);
+  Region("#s2_region*193", x: 31100, y: -300, w: 40, h: 100);
+  Region("#s2_region*146", x: 31080, y: -290, w: 80, h: 80);
+  Region("#s2_region*208", x: 31060, y: -270, w: 20, h: 40);
+  Region("#s2_region*187", x: 31050, y: 130, w: 20, h: 20);
+  Region("#s2_region*188", x: 31050, y: 30, w: 20, h: 20);
+  Region("#s2_region*195", x: 31050, y: -60, w: 20, h: 20);
+  Region("#s2_region*171", x: 30860, y: -260, w: 100, h: 490, use_target: "#s2_trigger*95", use_on: Player);
+  Region("#s2_region*203", x: 31050, y: -150, w: 20, h: 20);
+  Region("#s2_region*205", x: 30160, y: -180, w: 20, h: 20);
+  Region("#s2_region*209", x: 31650, y: 220, w: 20, h: 20);
+  Region("#s2_region*202", x: 31560, y: 220, w: 20, h: 20);
+  Region("#s2_region*210", x: 31740, y: 220, w: 20, h: 20);
+  Region("#s2_region*194", x: 31310, y: -520, w: 100, h: 40);
+  Region("#s2_region*185", x: 31320, y: -540, w: 80, h: 80);
+  Region("#s2_region*212", x: 31340, y: -460, w: 40, h: 20);
+  Region("#s2_region*189", x: 31740, y: -450, w: 20, h: 20);
+  Region("#s2_region*190", x: 31650, y: -450, w: 20, h: 20);
+  Region("#s2_region*196", x: 31560, y: -450, w: 20, h: 20);
+  Region("#s2_region*179", x: 31360, y: -360, w: 490, h: 100, use_target: "#s2_trigger*96", use_on: Player);
+  Region("#s2_region*204", x: 31470, y: -450, w: 20, h: 20);
+  Region("#s2_region*213", x: 31470, y: 220, w: 20, h: 20);
+  Region("#s2_region*182", x: 31280, y: -640, w: 50, h: 80);
+  Region("#s2_region*197", x: 31300, y: -590, w: 100, h: 20);
+  Region("#s2_region*180", x: 31300, y: -630, w: 100, h: 20);
+  Region("#s2_region*221", x: 31900, y: -1060, w: 80, h: 160);
+  Region("#s2_region*229", x: 31330, y: -640, w: 530, h: 120, use_target: "#s2_trigger*92", use_on: Player);
+  Region("#s2_region*184", x: 32620, y: -410, w: 320, h: 60);
+  Region("#s2_region*215", x: 32300, y: -410, w: 360, h: 20);
+  Region("#s2_region*192", x: 32620, y: 10, w: 320, h: 60);
+  Region("#s2_region*226", x: 32500, y: -80, w: 120, h: 110);
+  Region("#s2_region*227", x: 32300, y: -80, w: 120, h: 110);
+  Region("#s2_region*217", x: 32210, y: -920, w: 90, h: 210, use_target: "#s2_trigger*103", use_on: Player);
+  Region("#s2_region*211", x: 32620, y: -80, w: 120, h: 110);
+  Region("#s2_region*216", x: 32300, y: 400, w: 360, h: 20);
+  Region("#s2_region*223", x: 31830, y: -880, w: 80, h: 180, use_target: "#s2_trigger*91", use_on: USEKeyWithButton);
+  Region("#s2_region*222", x: 32660, y: -140, w: 20, h: 270);
+  Region("#s2_region*228", x: 32680, y: 190, w: 290, h: 20);
+  Region("#s2_region*231", x: 32680, y: 400, w: 290, h: 20);
+  Region("#s2_region*219", x: 32680, y: 110, w: 290, h: 20);
+  Region("#s2_region*191", x: 32970, y: -140, w: 80, h: 270);
+  Region("#s2_region*234", x: 33430, y: 300, w: 50, h: 100);
+  Region("#s2_region*243", x: 33380, y: 130, w: 30, h: 270);
+  Region("#s2_region*254", x: 33430, y: 130, w: 50, h: 100);
+  Region("#s2_region*235", x: 33380, y: -140, w: 50, h: 270);
+  Region("#s2_region*198", x: 33150, y: 110, w: 230, h: 20);
+  Region("#s2_region*230", x: 33480, y: 190, w: 290, h: 20);
+  Region("#s2_region*232", x: 33480, y: 400, w: 290, h: 20);
+  Region("#s2_region*220", x: 33480, y: 110, w: 290, h: 20);
+  Region("#s2_region*237", x: 33770, y: -140, w: 60, h: 270);
+  Region("#s2_region*236", x: 33430, y: 30, w: 50, h: 100);
+  Region("#s2_region*244", x: 33380, y: -140, w: 30, h: 270);
+  Region("#s2_region*255", x: 33430, y: -140, w: 50, h: 100);
+  Region("#s2_region*252", x: 33930, y: 0, w: 90, h: 200);
+  Region("#s2_region*246", x: 33840, y: 250, w: 90, h: 200, use_target: "#s2_trigger*93", use_on: USEKeyWithButton);
+  Region("#s2_region*239", x: 34750, y: 290, w: 100, h: 130, use_target: "#s2_trigger*97", use_on: USEKeyWithButton);
+  Region("#s2_region*233", x: 34020, y: 180, w: 80, h: 260, use_target: "#s2_trigger*132", use_on: Player);
+  Region("#s2_region*268", x: 24850, y: -260, w: 10, h: 20);
+  Region("#s2_region*261", x: 19700, y: -130, w: 380, h: 100);
+  Region("#s2_region*280", x: 26680, y: -40, w: 120, h: 40);
+  Trigger("#s2_trigger*6", x: 20430, y: -350, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*16", "#s2_region*21");
+    action(MovableTo, "#s2_door*25", "#s2_region*32");
+    action(MovableTo, "#s2_door*26", "#s2_region*34");
+    action(TimerEnable, "#s2_timer*3", 0);
+    action(TriggerDisable, "#s2_trigger*6", 0);
+  }
+  Trigger("#s2_trigger*7", x: 20530, y: -350, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*16", "#s2_region*24");
+    action(MovableTo, "#s2_door*25", "#s2_region*33");
+    action(MovableTo, "#s2_door*26", "#s2_region*35");
+    action(TimerEnable, "#s2_timer*4", 0);
+    action(TimerDisable, "#s2_timer*3", 0);
+  }
+  Trigger("#s2_trigger*3", x: 20630, y: -350, maxcalls: Infinite) {
+    action(TriggerEnable, "#s2_trigger*6", 0);
+    action(TimerDisable, "#s2_timer*4", 0);
+  }
+  Trigger("#s2_trigger*11", x: 20270, y: -160) {
+    action(MovableTo, "#s2_door*18", "#s2_region*36");
+    action(ShowText, "Gate 1 Opened.", "#00ff50");
+    action(TriggerDisable, "#s2_trigger*6", 0);
+    action(TriggerDisable, "#s2_trigger*7", 0);
+    action(TriggerDisable, "#s2_trigger*3", 0);
+    action(TimerDisable, "#s2_timer*3", 0);
+    action(TimerDisable, "#s2_timer*4", 0);
+    action(TimerEnable, "#s2_timer*65", 0);
+  }
+  Trigger("#s2_trigger*1", x: 19160, y: -400) {
+    action(MoveCharToReguin, "#player*1", "#s2_region*23");
+    action(MoveCharToReguin, "#player*2", "#s2_region*25");
+    action(MoveCharToReguin, "#player*3", "#s2_region*26");
+    action(MoveCharToReguin, "#player*4", "#s2_region*27");
+    action(MoveCharToReguin, "#player*5", "#s2_region*29");
+    action(MoveCharToReguin, "#player*6", "#s2_region*40");
+    action(MoveCharToReguin, "#player*7", "#s2_region*30");
+    action(MoveCharToReguin, "#player*8", "#s2_region*28");
+    action(MoveCharToReguin, "#player*9", "#s2_region*23");
+    action(MoveCharToReguin, "#player*10", "#s2_region*25");
+    action(MoveCharToReguin, "#player*11", "#s2_region*26");
+    action(MoveCharToReguin, "#player*12", "#s2_region*27");
+    action(MoveCharToReguin, "#player*13", "#s2_region*29");
+    action(MoveCharToReguin, "#player*14", "#s2_region*40");
+    action(MoveCharToReguin, "#player*15", "#s2_region*30");
+    action(MoveCharToReguin, "#player*16", "#s2_region*28");
+    action(MoveCharToReguin, "#player*17", "#s2_region*23");
+    action(MoveCharToReguin, "#player*18", "#s2_region*25");
+    action(MoveCharToReguin, "#player*19", "#s2_region*26");
+    action(MoveCharToReguin, "#player*20", "#s2_region*27");
+    action(MoveCharToReguin, "#player*21", "#s2_region*29");
+    action(MoveCharToReguin, "#player*22", "#s2_region*40");
+    action(MoveCharToReguin, "#player*23", "#s2_region*30");
+    action(MoveCharToReguin, "#player*24", "#s2_region*28");
+    action(MoveCharToReguin, "#player*25", "#s2_region*23");
+    action(MoveCharToReguin, "#player*26", "#s2_region*25");
+    action(MoveCharToReguin, "#player*27", "#s2_region*26");
+    action(MoveCharToReguin, "#player*28", "#s2_region*27");
+    action(MoveCharToReguin, "#player*29", "#s2_region*29");
+    action(MoveCharToReguin, "#player*30", "#s2_region*40");
+    action(MoveCharToReguin, "#player*31", "#s2_region*30");
+    action(MoveCharToReguin, "#player*32", "#s2_region*28");
+  }
+  Trigger("#s2_trigger*2", x: 19150, y: 10) {
+    action(SetPusherAccelY, "#s2_pushf*1", -1);
+  }
+  Trigger("#s2_trigger*5", x: 20210, y: 10) {
+    action(ShowText, "Winners List: (FULL)", "#ffff00");
+    action(TimerEnable, "#s2_timer*2", 0);
+  }
+  Trigger("#s2_trigger*9", x: 20290, y: 10) {
+    action(ShowText, "1) strike ze", "#ffff10");
+    action(ShowText, "2) Lobone", "#ffff12");
+    action(ShowText, "3) GODNUMBER", "#ffff14");
+    action(ShowText, "4) Sl3sher", "#ffff16");
+    action(ShowText, "5) ashgabat", "#ffff18");
+    action(TimerEnable, "#s2_timer*6", 0);
+  }
+  Trigger("#s2_trigger*10", x: 20370, y: 10) {
+    action(ShowText, "6) papaloo", "#ffff20");
+    action(ShowText, "7) Dezo", "#ffff22");
+    action(ShowText, "8) necor2020", "#ffff24");
+    action(ShowText, "9) Grim Reaper I", "#ffff26");
+    action(ShowText, "10) redmiz", "#ffff28");
+    action(TimerEnable, "#s2_timer*7", 0);
+  }
+  Trigger("#s2_trigger*12", x: 20450, y: 10) {
+    action(ShowText, "11) Mannimal4", "#ffff30");
+    action(ShowText, "12) Mafia-Killer", "#ffff32");
+    action(ShowText, "13) wvm", "#ffff34");
+    action(ShowText, "14) Ripper23", "#ffff36");
+    action(ShowText, "15) TheCrazyRipper", "#ffff38");
+    action(TimerEnable, "#s2_timer*8", 0);
+  }
+  Trigger("#s2_trigger*13", x: 20530, y: 10) {
+    action(ShowText, "16) xavzach", "#ffff40");
+    action(ShowText, "17) falconblast", "#ffff42");
+    action(ShowText, "18) Lakeshow", "#ffff44");
+    action(ShowText, "19) RiG ", "#ffff46");
+    action(ShowText, "20) maxim12", "#ffff48");
+  }
+  Trigger("#s2_trigger*4", x: 20110, y: -140) {
+    action(MovableTo, "#s2_door*1", "#s2_region*5");
+    action(ShowText, "Level 1: Gates (in Progress)", "#ffff00");
+    action(ShowText, "Open all the 3 gates to pass.", "#ffff50");
+  }
+  Trigger("#s2_trigger*17", x: 20810, y: 140, maxcalls: Infinite) {
+    action(SetMovableSpeed, "#s2_door*6", 23);
+    action(MovableTo, "#s2_door*6", "#s2_region*6");
+    action(ExplosionRegion, 5, "#s2_region*13");
+    action(TimerEnable, "#s2_timer*11", 0);
+    action(TriggerDisable, "#s2_trigger*17", 0);
+    action(TimerEnable, "#s2_timer*9", 0);
+  }
+  Trigger("#s2_trigger*18", x: 20890, y: 140, maxcalls: Infinite) {
+    action(SetMovableSpeed, "#s2_door*8", 23);
+    action(MovableTo, "#s2_door*8", "#s2_region*7");
+    action(ExplosionRegion, 5, "#s2_region*10");
+    action(TimerEnable, "#s2_timer*12", 0);
+    action(TimerDisable, "#s2_timer*11", 0);
+    action(TimerEnable, "#s2_timer*10", 0);
+  }
+  Trigger("#s2_trigger*16", x: 20970, y: 140, maxcalls: Infinite) {
+    action(TriggerEnable, "#s2_trigger*17", 0);
+    action(TimerDisable, "#s2_timer*12", 0);
+  }
+  Trigger("#s2_trigger*8", x: 20810, y: 220, maxcalls: Infinite) {
+    action(SetMovableSpeed, "#s2_door*6", 10000);
+    action(MovableTo, "#s2_door*6", "#s2_region*8");
+    action(TimerDisable, "#s2_timer*9", 0);
+  }
+  Trigger("#s2_trigger*15", x: 20890, y: 220, maxcalls: Infinite) {
+    action(SetMovableSpeed, "#s2_door*8", 10000);
+    action(MovableTo, "#s2_door*8", "#s2_region*9");
+    action(TimerDisable, "#s2_timer*10", 0);
+  }
+  Trigger("#s2_trigger*19", x: 20980, y: -150) {
+    action(MovableTo, "#s2_door*19", "#s2_region*38");
+    action(ShowText, "Gate 2 Opened.", "#00ff50");
+    action(TriggerDisable, "#s2_trigger*17", 0);
+    action(TriggerDisable, "#s2_trigger*18", 0);
+    action(TriggerDisable, "#s2_trigger*16", 0);
+    action(TriggerDisable, "#s2_trigger*8", 0);
+    action(TriggerDisable, "#s2_trigger*15", 0);
+    action(TimerEnable, "#s2_timer*18", 0);
+  }
+  Trigger("#s2_trigger*21", x: 21080, y: -150) {
+    action(SetMovableSpeed, "#s2_door*6", 10000);
+    action(MovableTo, "#s2_door*6", "#s2_region*18");
+    action(SetMovableSpeed, "#s2_door*8", 10000);
+    action(MovableTo, "#s2_door*8", "#s2_region*45");
+    action(MovableTo, "#s2_door*5", "#s2_region*18");
+    action(MovableTo, "#s2_door*4", "#s2_region*45");
+    action(MovableTo, "#s2_door*2", "#s2_region*12");
+    action(MovableTo, "#s2_door*3", "#s2_region*19");
+  }
+  Trigger("#s2_trigger*14", x: 22190, y: -600, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*17", "#s2_region*48");
+    action(MovableTo, "#s2_door*27", "#s2_region*41");
+    action(MovableTo, "#s2_door*28", "#s2_region*43");
+    action(TimerEnable, "#s2_timer*5", 0);
+    action(TriggerDisable, "#s2_trigger*14", 0);
+  }
+  Trigger("#s2_trigger*24", x: 22090, y: -600, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*17", "#s2_region*31");
+    action(MovableTo, "#s2_door*27", "#s2_region*52");
+    action(MovableTo, "#s2_door*28", "#s2_region*49");
+    action(TimerEnable, "#s2_timer*14", 0);
+    action(TimerDisable, "#s2_timer*5", 0);
+  }
+  Trigger("#s2_trigger*28", x: 21990, y: -600, maxcalls: Infinite) {
+    action(TriggerEnable, "#s2_trigger*14", 0);
+    action(TimerDisable, "#s2_timer*14", 0);
+  }
+  Trigger("#s2_trigger*27", x: 21850, y: -670, maxcalls: Infinite) {
+    action(TeleportFromRegionToRegion, "#s2_region*16", "#s2_region*15");
+  }
+  Trigger("#s2_trigger*36", x: 21730, y: -140) {
+    action(MovableTo, "#s2_door*20", "#s2_region*39");
+    action(ShowText, "Gate 3 Opened.", "#00ff50");
+    action(MovableTo, "#s2_door*17", "#s2_region*50");
+    action(MovableTo, "#s2_door*27", "#s2_region*20");
+    action(MovableTo, "#s2_door*28", "#s2_region*55");
+    action(MovableTo, "#s2_door*27", "#s2_region*20");
+    action(TimerEnable, "#s2_timer*13", 0);
+    action(TriggerDisable, "#s2_trigger*28", 0);
+    action(TriggerDisable, "#s2_trigger*24", 0);
+    action(TriggerDisable, "#s2_trigger*14", 0);
+  }
+  Trigger("#s2_trigger*25", x: 21730, y: -60) {
+    action(ShowText, "Level 1: Gates (Completed)", "#00ff00");
+  }
+  Trigger("#s2_trigger*20", x: 22400, y: -160) {
+    action(ShowText, "Level 2: Turrets (in Progress)", "#ffff00");
+    action(ShowText, "Deactivate all the 6 turrets and becareful, some of them can explode.", "#ffff50");
+  }
+  Trigger("#s2_trigger*23", x: 22750, y: -150, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*11", 30);
+    action(MovableTo, "#s2_door*11", "#s2_region*22");
+    action(ExplosionRegion, 5, "#s2_region*54");
+    action(TimerEnable, "#s2_timer*22", 0);
+    action(TimerDisable, "#s2_timer*20", 0);
+  }
+  Trigger("#s2_trigger*26", x: 22830, y: -150, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*11", 10000);
+    action(MovableTo, "#s2_door*11", "#s2_region*47");
+    action(TimerEnable, "#s2_timer*20", 0);
+    action(TimerDisable, "#s2_timer*22", 0);
+  }
+  Trigger("#s2_trigger*29", x: 22670, y: -150) {
+    action(TimerEnable, "#s2_timer*20", 0);
+    action(TimerEnable, "#s2_timer*29", 0);
+  }
+  Trigger("#s2_trigger*30", x: 23220, y: -120, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*23", 30);
+    action(MovableTo, "#s2_door*23", "#s2_region*46");
+    action(ExplosionRegion, 5, "#s2_region*60");
+    action(TimerEnable, "#s2_timer*17", 0);
+    action(TriggerDisable, "#s2_trigger*30", 0);
+    action(TimerEnable, "#s2_timer*21", 0);
+    action(TimerEnable, "#s2_timer*34", 0);
+    action(TimerDisable, "#s2_timer*61", 0);
+  }
+  Trigger("#s2_trigger*22", x: 23340, y: -120, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*22", 30);
+    action(MovableTo, "#s2_door*22", "#s2_region*58");
+    action(ExplosionRegion, 5, "#s2_region*62");
+    action(TimerEnable, "#s2_timer*15", 0);
+    action(TimerDisable, "#s2_timer*17", 0);
+    action(TimerEnable, "#s2_timer*16", 0);
+  }
+  Trigger("#s2_trigger*35", x: 23420, y: -120, maxcalls: 3) {
+    action(TriggerEnable, "#s2_trigger*30", 0);
+    action(TimerDisable, "#s2_timer*15", 0);
+    action(TimerEnable, "#s2_timer*61", 0);
+  }
+  Trigger("#s2_trigger*32", x: 23220, y: -40, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*23", 10000);
+    action(MovableTo, "#s2_door*23", "#s2_region*63");
+    action(TimerDisable, "#s2_timer*21", 0);
+  }
+  Trigger("#s2_trigger*42", x: 23340, y: -40, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*22", 10000);
+    action(MovableTo, "#s2_door*22", "#s2_region*51");
+    action(TimerDisable, "#s2_timer*16", 0);
+  }
+  Trigger("#s2_trigger*33", x: 23770, y: -120) {
+    action(MovableTo, "#s2_door*37", "#s2_region*76");
+    action(ExplosionRegion, 5, "#s2_region*68");
+  }
+  Trigger("#s2_trigger*34", x: 23610, y: -210) {
+    action(ExplosionRegion, 40, "#s2_region*59");
+    action(ShowText, "Turret 3 Deactivated.", "#00ff50");
+    action(MovableTo, "#s2_door*48", "#s2_region*105");
+    action(MovableTo, "#s2_door*54", "#s2_region*111");
+  }
+  Trigger("#s2_trigger*39", x: 24700, y: -100) {
+    action(MovableTo, "#s2_door*39", "#s2_region*72");
+    action(ExplosionRegion, 5, "#s2_region*78");
+  }
+  Trigger("#s2_trigger*44", x: 24220, y: -270) {
+    action(MovableTo, "#s2_door*39", "#s2_region*73");
+  }
+  Trigger("#s2_trigger*45", x: 24220, y: -200) {
+    action(MovableTo, "#s2_door*39", "#s2_region*74");
+  }
+  Trigger("#s2_trigger*46", x: 24730, y: -190) {
+    action(MovableTo, "#s2_door*39", "#s2_region*75");
+  }
+  Trigger("#s2_trigger*47", x: 24730, y: -470) {
+    action(MovableTo, "#s2_door*39", "#s2_region*79");
+  }
+  Trigger("#s2_trigger*48", x: 24460, y: -160) {
+    action(ExplosionRegion, 40, "#s2_region*80");
+    action(ShowText, "Turret 4 Deactivated.", "#00ff50");
+    action(MovableTo, "#s2_door*51", "#s2_region*107");
+    action(MovableTo, "#s2_door*55", "#s2_region*112");
+  }
+  Trigger("#s2_trigger*49", x: 24550, y: -480) {
+    action(MovableTo, "#s2_door*39", "#s2_region*77");
+  }
+  Trigger("#s2_trigger*31", x: 25050, y: -150, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*35", 30);
+    action(MovableTo, "#s2_door*35", "#s2_region*69");
+    action(ExplosionRegion, 5, "#s2_region*64");
+    action(TimerEnable, "#s2_timer*23", 0);
+    action(TimerDisable, "#s2_timer*24", 0);
+  }
+  Trigger("#s2_trigger*40", x: 25130, y: -150, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*35", 10000);
+    action(MovableTo, "#s2_door*35", "#s2_region*70");
+    action(TimerEnable, "#s2_timer*24", 0);
+    action(TimerDisable, "#s2_timer*23", 0);
+  }
+  Trigger("#s2_trigger*50", x: 24970, y: -150) {
+    action(TimerEnable, "#s2_timer*24", 0);
+    action(TimerEnable, "#s2_timer*19", 0);
+  }
+  Trigger("#s2_trigger*54", x: 24970, y: -70) {
+    action(MovableTo, "#s2_door*42", "#s2_region*93");
+    action(MovableTo, "#s2_door*31", "#s2_region*67");
+    action(MovableTo, "#s2_door*44", "#s2_region*84");
+    action(SetMovableSpeed, "#s2_door*35", 20);
+    action(MovableTo, "#s2_door*35", "#s2_region*92");
+  }
+  Trigger("#s2_trigger*43", x: 25290, y: -110) {
+    action(SetMovableSpeed, "#s2_door*31", 10000);
+    action(MovableTo, "#s2_door*31", "#s2_region*71");
+    action(SetMovableSpeed, "#s2_door*42", 10000);
+    action(SetMovableSpeed, "#s2_door*44", 10000);
+    action(MovableTo, "#s2_door*44", "#s2_region*85");
+    action(SetMovableSpeed, "#s2_door*35", 10000);
+    action(MovableTo, "#s2_door*35", "#s2_region*93");
+    action(TimerEnable, "#s2_timer*27", 0);
+  }
+  Trigger("#s2_trigger*55", x: 25290, y: -50) {
+    action(ExplosionRegion, 50, "#s2_region*268");
+    action(ShowText, "Turret 5 Deactivated.", "#00ff50");
+    action(MovableTo, "#s2_door*49", "#s2_region*106");
+    action(MovableTo, "#s2_door*57", "#s2_region*116");
+  }
+  Trigger("#s2_trigger*51", x: 22670, y: -70) {
+    action(ShowText, "Turret 1 Deactivated.", "#00ff50");
+    action(MovableTo, "#s2_door*45", "#s2_region*103");
+    action(MovableTo, "#s2_door*41", "#s2_region*108");
+  }
+  Trigger("#s2_trigger*37", x: 23260, y: -40) {
+    action(ShowText, "Turret 2 Deactivated.", "#00ff50");
+    action(MovableTo, "#s2_door*47", "#s2_region*104");
+    action(MovableTo, "#s2_door*43", "#s2_region*109");
+  }
+  Trigger("#s2_trigger*56", x: 25600, y: -130, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*34", 30);
+    action(MovableTo, "#s2_door*34", "#s2_region*90");
+    action(ExplosionRegion, 5, "#s2_region*82");
+    action(MovableTo, "#s2_door*52", "#s2_region*86");
+    action(TimerEnable, "#s2_timer*26", 0);
+    action(SetMovableSpeed, "#s2_door*52", 3);
+    action(TimerDisable, "#s2_timer*35", 0);
+    action(TriggerDisable, "#s2_trigger*56", 0);
+  }
+  Trigger("#s2_trigger*58", x: 25680, y: -130, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*34", 30);
+    action(MovableTo, "#s2_door*34", "#s2_region*91");
+    action(ExplosionRegion, 5, "#s2_region*102");
+    action(MovableTo, "#s2_door*52", "#s2_region*87");
+    action(TimerEnable, "#s2_timer*31", 0);
+    action(SetMovableSpeed, "#s2_door*52", 3);
+    action(TimerDisable, "#s2_timer*26", 0);
+  }
+  Trigger("#s2_trigger*63", x: 25420, y: -280, maxcalls: Infinite) {
+    action(SetMovableSpeed, "#s2_door*34", 10000);
+    action(MovableTo, "#s2_door*34", "#s2_region*86");
+    action(ExplosionRegion, 40, "#s2_region*97");
+  }
+  Trigger("#s2_trigger*64", x: 25420, y: -250, maxcalls: Infinite) {
+    action(SetMovableSpeed, "#s2_door*34", 10000);
+    action(MovableTo, "#s2_door*34", "#s2_region*87");
+    action(ExplosionRegion, 40, "#s2_region*83");
+  }
+  Trigger("#s2_trigger*65", x: 25420, y: -220, maxcalls: Infinite) {
+    action(SetMovableSpeed, "#s2_door*34", 10000);
+    action(MovableTo, "#s2_door*34", "#s2_region*88");
+    action(ExplosionRegion, 40, "#s2_region*113");
+  }
+  Trigger("#s2_trigger*59", x: 25760, y: -130, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*34", 30);
+    action(MovableTo, "#s2_door*34", "#s2_region*96");
+    action(ExplosionRegion, 5, "#s2_region*98");
+    action(MovableTo, "#s2_door*52", "#s2_region*88");
+    action(TimerEnable, "#s2_timer*35", 0);
+    action(SetMovableSpeed, "#s2_door*52", 10);
+    action(TimerDisable, "#s2_timer*31", 0);
+    action(TriggerEnable, "#s2_trigger*56", 0);
+  }
+  Trigger("#s2_trigger*38", x: 25520, y: -130) {
+    action(TimerEnable, "#s2_timer*35", 0);
+    action(TimerEnable, "#s2_timer*33", 0);
+  }
+  Trigger("#s2_trigger*70", x: 25520, y: -50) {
+    action(ShowText, "Turret 6 Deactivated.", "#00ff50");
+    action(MovableTo, "#s2_door*50", "#s2_region*110");
+    action(MovableTo, "#s2_door*53", "#s2_region*120");
+  }
+  Trigger("#s2_trigger*72", x: 26510, y: -150) {
+    action(MovableTo, "#s2_door*63", "#s2_region*125");
+    action(ShowText, "Level 2: Turrets (Completed)", "#00ff00");
+  }
+  Trigger("#s2_trigger*52", x: 28240, y: -610, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*64", "#s2_region*95");
+    action(MovableTo, "#s2_door*40", "#s2_region*119");
+    action(MovableTo, "#s2_door*61", "#s2_region*127");
+    action(TimerEnable, "#s2_timer*28", 0);
+    action(TriggerDisable, "#s2_trigger*52", 0);
+  }
+  Trigger("#s2_trigger*57", x: 28140, y: -610, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*64", "#s2_region*123");
+    action(MovableTo, "#s2_door*40", "#s2_region*99");
+    action(MovableTo, "#s2_door*61", "#s2_region*101");
+    action(TimerEnable, "#s2_timer*25", 0);
+    action(TimerDisable, "#s2_timer*28", 0);
+  }
+  Trigger("#s2_trigger*53", x: 28040, y: -610, maxcalls: Infinite) {
+    action(TriggerEnable, "#s2_trigger*52", 0);
+    action(TimerDisable, "#s2_timer*25", 0);
+  }
+  Trigger("#s2_trigger*78", x: 26770, y: 30) {
+    action(MovableTo, "#s2_door*56", "#s2_region*117");
+    action(MovableTo, "#s2_door*58", "#s2_region*100");
+    action(ShowText, "Blocks are moving...", "#ffff50");
+    action(ShowText, "Watch Out the Acid and the Traps.", "#ffff50");
+    action(TimerEnable, "#s2_timer*43", 0);
+  }
+  Trigger("#s2_trigger*66", x: 27040, y: -30) {
+    action(ShowText, "Before pressing the button make sure that your teammates are ready.", "#ffff50");
+  }
+  Trigger("#s2_trigger*68", x: 26670, y: -150) {
+    action(ShowText, "Level 3: The Hard Way (in Progress)", "#ffff00");
+    action(ShowText, "Up or Down? its Your Choice.", "#ffff50");
+  }
+  Trigger("#s2_trigger*61", x: 28240, y: -270, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*66", "#s2_region*126");
+    action(MovableTo, "#s2_door*62", "#s2_region*121");
+    action(MovableTo, "#s2_door*65", "#s2_region*128");
+    action(TimerEnable, "#s2_timer*30", 0);
+    action(TriggerDisable, "#s2_trigger*61", 0);
+  }
+  Trigger("#s2_trigger*71", x: 28140, y: -270, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*66", "#s2_region*124");
+    action(MovableTo, "#s2_door*62", "#s2_region*118");
+    action(MovableTo, "#s2_door*65", "#s2_region*136");
+    action(TimerEnable, "#s2_timer*40", 0);
+    action(TimerDisable, "#s2_timer*30", 0);
+  }
+  Trigger("#s2_trigger*60", x: 28040, y: -270, maxcalls: Infinite) {
+    action(TriggerEnable, "#s2_trigger*61", 0);
+    action(TimerDisable, "#s2_timer*40", 0);
+  }
+  Trigger("#s2_trigger*69", x: 28620, y: -560, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*75", 30);
+    action(MovableTo, "#s2_door*75", "#s2_region*148");
+    action(ExplosionRegion, 5, "#s2_region*156");
+    action(TimerEnable, "#s2_timer*36", 0);
+    action(TimerDisable, "#s2_timer*32", 0);
+  }
+  Trigger("#s2_trigger*75", x: 28700, y: -560, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*75", 10000);
+    action(MovableTo, "#s2_door*75", "#s2_region*140");
+    action(TimerEnable, "#s2_timer*32", 0);
+    action(TimerDisable, "#s2_timer*36", 0);
+  }
+  Trigger("#s2_trigger*41", x: 28540, y: -560) {
+    action(TimerEnable, "#s2_timer*32", 0);
+    action(TimerEnable, "#s2_timer*46", 0);
+  }
+  Trigger("#s2_trigger*67", x: 28540, y: -640) {
+    action(SetMovableSpeed, "#s2_door*75", 10);
+    action(MovableTo, "#s2_door*75", "#s2_region*137");
+    action(MovableTo, "#s2_door*59", "#s2_region*137");
+    action(MovableTo, "#s2_door*36", "#s2_region*151");
+    action(MovableTo, "#s2_door*78", "#s2_region*142");
+  }
+  Trigger("#s2_trigger*79", x: 28620, y: -20, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*76", 30);
+    action(MovableTo, "#s2_door*76", "#s2_region*149");
+    action(ExplosionRegion, 5, "#s2_region*157");
+    action(TimerEnable, "#s2_timer*37", 0);
+    action(TimerDisable, "#s2_timer*38", 0);
+  }
+  Trigger("#s2_trigger*76", x: 28700, y: -20, maxcalls: 3) {
+    action(SetMovableSpeed, "#s2_door*76", 10000);
+    action(MovableTo, "#s2_door*76", "#s2_region*141");
+    action(TimerEnable, "#s2_timer*38", 0);
+    action(TimerDisable, "#s2_timer*37", 0);
+  }
+  Trigger("#s2_trigger*86", x: 28540, y: -20) {
+    action(TimerEnable, "#s2_timer*38", 0);
+    action(TimerEnable, "#s2_timer*47", 0);
+  }
+  Trigger("#s2_trigger*74", x: 28540, y: 60) {
+    action(SetMovableSpeed, "#s2_door*76", 10);
+    action(MovableTo, "#s2_door*76", "#s2_region*138");
+    action(MovableTo, "#s2_door*60", "#s2_region*138");
+    action(MovableTo, "#s2_door*67", "#s2_region*152");
+    action(MovableTo, "#s2_door*79", "#s2_region*144");
+    action(MovableTo, "#s2_door*74", "#s2_region*145");
+  }
+  Trigger("#s2_trigger*77", x: 29670, y: -340) {
+    action(MovableTo, "#s2_door*77", "#s2_region*135");
+    action(MovableTo, "#s2_door*81", "#s2_region*158");
+    action(MovableTo, "#s2_door*82", "#s2_region*153");
+  }
+  Trigger("#s2_trigger*80", x: 29670, y: 0) {
+    action(MovableTo, "#s2_door*83", "#s2_region*147");
+    action(MovableTo, "#s2_door*85", "#s2_region*159");
+    action(MovableTo, "#s2_door*84", "#s2_region*154");
+  }
+  Trigger("#s2_trigger*85", x: 29900, y: -370) {
+    action(MovableTo, "#s2_door*91", "#s2_region*132");
+    action(ShowText, "Level 3: The Hard Way (Completed)", "#00ff00");
+  }
+  Trigger("#s2_trigger*89", x: 28980, y: -640, maxcalls: Infinite) {
+    action(TeleportFromRegionToRegion, "#s2_region*94", "#s2_region*160");
+  }
+  Trigger("#s2_trigger*90", x: 29000, y: 120, maxcalls: Infinite) {
+    action(TeleportFromRegionToRegion, "#s2_region*168", "#s2_region*160");
+  }
+  Trigger("#s2_trigger*83", x: 19670, y: -250) {
+    action(ShowText, ":-:-: Kabo-Saw2 :-:-:", "#00ff00");
+    action(ShowText, "Anti-AFK, Anti-SP, Anti-DM.", "#f88000");
+    action(SetDecorModel, "#s2_decor*7", "null");
+    action(ShowText, "This map need at least 2 cooperator players.", "#a128f0");
+  }
+  Trigger("#s2_trigger*99", x: 27470, y: -400) {
+    action(MovableTo, "#s2_door*90", "#s2_region*165");
+  }
+  Trigger("#s2_trigger*100", x: 27490, y: 0) {
+    action(MovableTo, "#s2_door*89", "#s2_region*165");
+  }
+  Trigger("#s2_trigger*81", x: 30050, y: -140) {
+    action(ShowText, "Level 4: Under Water (in Progress)", "#ffff00");
+    action(ShowText, "Open your eyes and swim Slowly.", "#ffff50");
+  }
+  Trigger("#s2_trigger*62", x: 30940, y: -230, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*70", "#s2_region*174");
+    action(MovableTo, "#s2_door*71", "#s2_region*173");
+    action(MovableTo, "#s2_door*68", "#s2_region*176");
+    action(TimerEnable, "#s2_timer*41", 0);
+    action(TriggerDisable, "#s2_trigger*62", 0);
+  }
+  Trigger("#s2_trigger*82", x: 30840, y: -230, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*70", "#s2_region*183");
+    action(MovableTo, "#s2_door*71", "#s2_region*155");
+    action(MovableTo, "#s2_door*68", "#s2_region*186");
+    action(TimerEnable, "#s2_timer*42", 0);
+    action(TimerDisable, "#s2_timer*41", 0);
+  }
+  Trigger("#s2_trigger*84", x: 30740, y: -230, maxcalls: Infinite) {
+    action(TriggerEnable, "#s2_trigger*62", 0);
+    action(TimerDisable, "#s2_timer*42", 0);
+  }
+  Trigger("#s2_trigger*88", x: 31940, y: -10) {
+    action(MovableTo, "#s2_door*86", "#s2_region*169");
+    action(MovableTo, "#s2_door*87", "#s2_region*178");
+    action(MovableTo, "#s2_door*88", "#s2_region*167");
+  }
+  Trigger("#s2_trigger*87", x: 31940, y: 170) {
+    action(MovableTo, "#s2_door*92", "#s2_region*177");
+    action(MovableTo, "#s2_door*97", "#s2_region*170");
+    action(MovableTo, "#s2_door*95", "#s2_region*181");
+  }
+  Trigger("#s2_trigger*95", x: 30900, y: 350) {
+    action(MovableTo, "#s2_door*98", "#s2_region*193");
+    action(MovableTo, "#s2_door*99", "#s2_region*146");
+    action(MovableTo, "#s2_door*72", "#s2_region*208");
+    action(MovableTo, "#s2_door*80", "#s2_region*208");
+    action(MovableTo, "#s2_door*112", "#s2_region*208");
+    action(MovableTo, "#s2_door*116", "#s2_region*208");
+    action(TimerEnable, "#s2_timer*49", 0);
+    action(MovableTo, "#s2_door*96", "#s2_region*208");
+  }
+  Trigger("#s2_trigger*104", x: 31000, y: 350) {
+    action(SetMovableSpeed, "#s2_door*80", 30);
+    action(MovableTo, "#s2_door*80", "#s2_region*201");
+    action(ExplosionRegion, 5, "#s2_region*187");
+    action(TimerEnable, "#s2_timer*50", 0);
+  }
+  Trigger("#s2_trigger*105", x: 31090, y: 350) {
+    action(SetMovableSpeed, "#s2_door*112", 30);
+    action(MovableTo, "#s2_door*112", "#s2_region*199");
+    action(ExplosionRegion, 5, "#s2_region*188");
+    action(TimerEnable, "#s2_timer*51", 0);
+  }
+  Trigger("#s2_trigger*106", x: 31190, y: 350) {
+    action(SetMovableSpeed, "#s2_door*116", 30);
+    action(MovableTo, "#s2_door*116", "#s2_region*200");
+    action(ExplosionRegion, 5, "#s2_region*195");
+    action(TimerEnable, "#s2_timer*52", 0);
+  }
+  Trigger("#s2_trigger*108", x: 31280, y: 350) {
+    action(SetMovableSpeed, "#s2_door*96", 30);
+    action(MovableTo, "#s2_door*96", "#s2_region*205");
+    action(ExplosionRegion, 5, "#s2_region*203");
+  }
+  Trigger("#s2_trigger*96", x: 30880, y: -500) {
+    action(MovableTo, "#s2_door*102", "#s2_region*194");
+    action(MovableTo, "#s2_door*100", "#s2_region*185");
+    action(MovableTo, "#s2_door*73", "#s2_region*212");
+    action(MovableTo, "#s2_door*103", "#s2_region*212");
+    action(MovableTo, "#s2_door*113", "#s2_region*212");
+    action(MovableTo, "#s2_door*117", "#s2_region*212");
+    action(TimerEnable, "#s2_timer*53", 0);
+    action(MovableTo, "#s2_door*105", "#s2_region*212");
+  }
+  Trigger("#s2_trigger*110", x: 30980, y: -500) {
+    action(SetMovableSpeed, "#s2_door*103", 30);
+    action(MovableTo, "#s2_door*103", "#s2_region*210");
+    action(ExplosionRegion, 5, "#s2_region*189");
+    action(TimerEnable, "#s2_timer*56", 0);
+  }
+  Trigger("#s2_trigger*107", x: 31070, y: -500) {
+    action(SetMovableSpeed, "#s2_door*113", 30);
+    action(MovableTo, "#s2_door*113", "#s2_region*209");
+    action(ExplosionRegion, 5, "#s2_region*190");
+    action(TimerEnable, "#s2_timer*55", 0);
+  }
+  Trigger("#s2_trigger*111", x: 31170, y: -500) {
+    action(SetMovableSpeed, "#s2_door*117", 30);
+    action(MovableTo, "#s2_door*117", "#s2_region*202");
+    action(ExplosionRegion, 5, "#s2_region*196");
+    action(TimerEnable, "#s2_timer*54", 0);
+  }
+  Trigger("#s2_trigger*109", x: 31260, y: -500) {
+    action(SetMovableSpeed, "#s2_door*105", 30);
+    action(MovableTo, "#s2_door*105", "#s2_region*213");
+    action(ExplosionRegion, 5, "#s2_region*204");
+  }
+  Trigger("#s2_trigger*92", x: 31880, y: -520) {
+    action(MovableTo, "#s2_door*93", "#s2_region*182");
+    action(MovableTo, "#s2_door*109", "#s2_region*180");
+    action(MovableTo, "#s2_door*101", "#s2_region*197");
+  }
+  Trigger("#s2_trigger*91", x: 31940, y: -700) {
+    action(MovableTo, "#s2_door*108", "#s2_region*221");
+    action(ShowText, "Level 4: Under Water (Completed)", "#00ff00");
+  }
+  Trigger("#s2_trigger*73", x: 32250, y: -390) {
+    action(MovableTo, "#s2_door*123", "#s2_region*184");
+    action(ShowText, "Enemy 1 Killed.", "#00ff50");
+    action(TimerEnable, "#s2_timer*62", 0);
+    action(MovableTo, "#s2_door*69", "#s2_region*215");
+  }
+  Trigger("#s2_trigger*113", x: 32250, y: 30) {
+    action(MovableTo, "#s2_door*124", "#s2_region*192");
+    action(ShowText, "Enemy 2 Killed.", "#00ff50");
+    action(MovableTo, "#s2_door*121", "#s2_region*211");
+    action(TriggerDisable, "#s2_trigger*116", 0);
+    action(TriggerDisable, "#s2_trigger*101", 0);
+    action(TimerDisable, "#s2_timer*62", 0);
+    action(TimerDisable, "#s2_timer*58", 0);
+    action(MovableTo, "#s2_door*69", "#s2_region*216");
+    action(TimerEnable, "#s2_timer*63", 0);
+  }
+  Trigger("#s2_trigger*103", x: 32210, y: -680) {
+    action(ShowText, "Level 5: One Shot, One Kill (in Progress)", "#ffff00");
+    action(ShowText, "Kill all the 5 Enemies with your skills using a sniper rifle.", "#ffff50");
+  }
+  Trigger("#s2_trigger*116", x: 32150, y: -290, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*121", "#s2_region*227");
+    action(TimerEnable, "#s2_timer*58", 0);
+    action(TimerDisable, "#s2_timer*62", 0);
+  }
+  Trigger("#s2_trigger*101", x: 32150, y: -210, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*121", "#s2_region*226");
+    action(TimerEnable, "#s2_timer*62", 0);
+    action(TimerDisable, "#s2_timer*58", 0);
+  }
+  Trigger("#s2_trigger*117", x: 32660, y: 470, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*125", "#s2_region*231");
+    action(TimerEnable, "#s2_timer*59", 0);
+    action(TimerDisable, "#s2_timer*63", 0);
+  }
+  Trigger("#s2_trigger*102", x: 32660, y: 550, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*125", "#s2_region*228");
+    action(TimerEnable, "#s2_timer*63", 0);
+    action(TimerDisable, "#s2_timer*59", 0);
+  }
+  Trigger("#s2_trigger*94", x: 32860, y: 160) {
+    action(MovableTo, "#s2_door*127", "#s2_region*191");
+    action(ShowText, "Enemy 3 Killed.", "#00ff50");
+    action(MovableTo, "#s2_door*122", "#s2_region*222");
+    action(TriggerDisable, "#s2_trigger*117", 0);
+    action(TriggerDisable, "#s2_trigger*102", 0);
+    action(TimerDisable, "#s2_timer*63", 0);
+    action(TimerDisable, "#s2_timer*59", 0);
+    action(SetMovableSpeed, "#s2_door*125", 10000);
+  }
+  Trigger("#s2_trigger*121", x: 33320, y: 110) {
+    action(MovableTo, "#s2_door*107", "#s2_region*235");
+    action(ShowText, "Enemy 4 Killed.", "#00ff50");
+    action(MovableTo, "#s2_door*106", "#s2_region*198");
+    action(MovableTo, "#s2_door*129", "#s2_region*254");
+    action(MovableTo, "#s2_door*120", "#s2_region*243");
+    action(MovableTo, "#s2_door*119", "#s2_region*234");
+    action(SetMovableSpeed, "#s2_door*106", 10000);
+    action(MovableTo, "#s2_door*125", "#s2_region*219");
+    action(TimerEnable, "#s2_timer*64", 0);
+  }
+  Trigger("#s2_trigger*118", x: 33460, y: 470, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*126", "#s2_region*232");
+    action(TimerEnable, "#s2_timer*60", 0);
+    action(TimerDisable, "#s2_timer*64", 0);
+  }
+  Trigger("#s2_trigger*112", x: 33460, y: 550, maxcalls: Infinite) {
+    action(MovableTo, "#s2_door*126", "#s2_region*230");
+    action(TimerEnable, "#s2_timer*64", 0);
+    action(TimerDisable, "#s2_timer*60", 0);
+  }
+  Trigger("#s2_trigger*122", x: 33640, y: 30) {
+    action(MovableTo, "#s2_door*114", "#s2_region*237");
+    action(ShowText, "Enemy 5 Killed.", "#00ff50");
+    action(MovableTo, "#s2_door*129", "#s2_region*255");
+    action(MovableTo, "#s2_door*119", "#s2_region*236");
+    action(MovableTo, "#s2_door*120", "#s2_region*244");
+    action(TriggerDisable, "#s2_trigger*118", 0);
+    action(TriggerDisable, "#s2_trigger*112", 0);
+    action(TimerDisable, "#s2_timer*64", 0);
+    action(TimerDisable, "#s2_timer*60", 0);
+    action(MovableTo, "#s2_door*126", "#s2_region*220");
+  }
+  Trigger("#s2_trigger*93", x: 33890, y: 180) {
+    action(MovableTo, "#s2_door*111", "#s2_region*252");
+    action(ShowText, "Level 5: One Shot, One Kill (Completed)", "#00ff00");
+  }
+  Trigger("#s2_trigger*97", x: 34770, y: 440, maxcalls: Infinite) {
+    action(ShowText, "Key: Jaguar", "#a128f0");
+    action(ShowText, "( Winners List is FULL )", "#ffff00");
+  }
+  Trigger("#s2_trigger*132", x: 34140, y: 460) {
+    action(ShowText, "Congratulations! You Win!", "#00ff00");
+    action(ShowText, "DO NOT send the key to me, Winners List is FULL now.", "#00ff50");
+    action(SetMovableSpeed, "#s2_door*126", 10000);
+    action(MovableTo, "#s2_door*126", "#s2_region*220");
+    action(PlaySound, "mission_done", 0);
+  }
+  Trigger("#s2_trigger*133", x: 26770, y: 130) {
+    action(SetMovableSpeed, "#s2_door*56", 3);
+    action(SetMovableSpeed, "#s2_door*58", 3);
+    action(MovableTo, "#s2_door*131", "#s2_region*280");
+  }
+  Trigger("#s2_trigger*131", x: 23140, y: -120) {
+    action(TimerEnable, "#s2_timer*61", 0);
+  }
+  Trigger("#s2_trigger*123", x: 19640, y: -360) {
+    action(MovableTo, "#s2_door*134", "#s2_region*261");
+    action(ShowText, "AFK system is working...", "#ffff00");
+  }
+  Trigger("#s2_trigger*98", x: 20270, y: -80) {
+    action(SetMovableSpeed, "#s2_door*16", 10000);
+    action(MovableTo, "#s2_door*16", "#s2_region*24");
+    action(SetMovableSpeed, "#s2_door*25", 10000);
+    action(MovableTo, "#s2_door*25", "#s2_region*33");
+    action(SetMovableSpeed, "#s2_door*26", 10000);
+    action(MovableTo, "#s2_door*26", "#s2_region*35");
+  }
+  Timer("#s2_timer*3", x: 20480, y: -350, enabled: false, maxcalls: Infinite, target: "#s2_trigger*7", delay: 15);
+  Timer("#s2_timer*4", x: 20580, y: -350, enabled: false, maxcalls: Infinite, target: "#s2_trigger*3", delay: 15);
+  Timer("#s2_timer*1", x: 19150, y: -30, enabled: false, target: "#s2_trigger*2", delay: 60);
+  Timer("#s2_timer*2", x: 20250, y: 10, enabled: false, target: "#s2_trigger*9", delay: 60);
+  Timer("#s2_timer*6", x: 20330, y: 10, enabled: false, target: "#s2_trigger*10", delay: 100);
+  Timer("#s2_timer*7", x: 20410, y: 10, enabled: false, target: "#s2_trigger*12", delay: 100);
+  Timer("#s2_timer*8", x: 20490, y: 10, enabled: false, target: "#s2_trigger*13", delay: 100);
+  Timer("#s2_timer*11", x: 20850, y: 140, enabled: false, maxcalls: Infinite, target: "#s2_trigger*18", delay: 15);
+  Timer("#s2_timer*12", x: 20930, y: 140, enabled: false, maxcalls: Infinite, target: "#s2_trigger*16", delay: 50);
+  Timer("#s2_timer*9", x: 20810, y: 180, enabled: false, maxcalls: Infinite, target: "#s2_trigger*8");
+  Timer("#s2_timer*10", x: 20890, y: 180, enabled: false, maxcalls: Infinite, target: "#s2_trigger*15");
+  Timer("#s2_timer*18", x: 21030, y: -150, enabled: false, target: "#s2_trigger*21", delay: 0);
+  Timer("#s2_timer*5", x: 22140, y: -600, enabled: false, maxcalls: Infinite, target: "#s2_trigger*24", delay: 15);
+  Timer("#s2_timer*14", x: 22040, y: -600, enabled: false, maxcalls: Infinite, target: "#s2_trigger*28", delay: 15);
+  Timer("#s2_timer*13", x: 21730, y: -100, enabled: false, target: "#s2_trigger*25", delay: 60);
+  Timer("#s2_timer*22", x: 22790, y: -150, enabled: false, maxcalls: 3, target: "#s2_trigger*26", delay: 15);
+  Timer("#s2_timer*20", x: 22710, y: -150, enabled: false, maxcalls: 4, target: "#s2_trigger*23", delay: 5);
+  Timer("#s2_timer*17", x: 23300, y: -120, enabled: false, maxcalls: 3, target: "#s2_trigger*22", delay: 15);
+  Timer("#s2_timer*15", x: 23380, y: -120, enabled: false, maxcalls: 3, target: "#s2_trigger*35", delay: 20);
+  Timer("#s2_timer*21", x: 23220, y: -80, enabled: false, maxcalls: 4, target: "#s2_trigger*32");
+  Timer("#s2_timer*16", x: 23340, y: -80, enabled: false, maxcalls: 3, target: "#s2_trigger*42");
+  Timer("#s2_timer*23", x: 25090, y: -150, enabled: false, maxcalls: 3, target: "#s2_trigger*40", delay: 15);
+  Timer("#s2_timer*24", x: 25010, y: -150, enabled: false, maxcalls: 4, target: "#s2_trigger*31", delay: 5);
+  Timer("#s2_timer*19", x: 24970, y: -110, enabled: false, target: "#s2_trigger*54", delay: 120);
+  Timer("#s2_timer*27", x: 25290, y: -80, enabled: false, target: "#s2_trigger*55", delay: 2);
+  Timer("#s2_timer*29", x: 22670, y: -110, enabled: false, target: "#s2_trigger*51", delay: 60);
+  Timer("#s2_timer*34", x: 23260, y: -80, enabled: false, target: "#s2_trigger*37", delay: 100);
+  Timer("#s2_timer*26", x: 25640, y: -130, enabled: false, maxcalls: 3, target: "#s2_trigger*58");
+  Timer("#s2_timer*31", x: 25720, y: -130, enabled: false, maxcalls: 3, target: "#s2_trigger*59");
+  Timer("#s2_timer*35", x: 25560, y: -130, enabled: false, maxcalls: 3, target: "#s2_trigger*56");
+  Timer("#s2_timer*33", x: 25520, y: -90, enabled: false, target: "#s2_trigger*70", delay: 270);
+  Timer("#s2_timer*28", x: 28190, y: -610, enabled: false, maxcalls: Infinite, target: "#s2_trigger*57", delay: 15);
+  Timer("#s2_timer*25", x: 28090, y: -610, enabled: false, maxcalls: Infinite, target: "#s2_trigger*53", delay: 15);
+  Timer("#s2_timer*30", x: 28190, y: -270, enabled: false, maxcalls: Infinite, target: "#s2_trigger*71", delay: 15);
+  Timer("#s2_timer*40", x: 28090, y: -270, enabled: false, maxcalls: Infinite, target: "#s2_trigger*60", delay: 15);
+  Timer("#s2_timer*36", x: 28660, y: -560, enabled: false, maxcalls: 3, target: "#s2_trigger*75", delay: 40);
+  Timer("#s2_timer*32", x: 28580, y: -560, enabled: false, maxcalls: 4, target: "#s2_trigger*69", delay: 5);
+  Timer("#s2_timer*46", x: 28540, y: -600, enabled: false, target: "#s2_trigger*67", delay: 185);
+  Timer("#s2_timer*37", x: 28660, y: -20, enabled: false, maxcalls: 3, target: "#s2_trigger*76", delay: 40);
+  Timer("#s2_timer*38", x: 28580, y: -20, enabled: false, maxcalls: 4, target: "#s2_trigger*79", delay: 5);
+  Timer("#s2_timer*47", x: 28540, y: 20, enabled: false, target: "#s2_trigger*74", delay: 185);
+  Timer("#s2_timer*39", x: 19670, y: -300, enabled: false, target: "#s2_trigger*83", delay: 90);
+  Timer("#s2_timer*41", x: 30890, y: -230, enabled: false, maxcalls: Infinite, target: "#s2_trigger*82", delay: 40);
+  Timer("#s2_timer*42", x: 30790, y: -230, enabled: false, maxcalls: Infinite, target: "#s2_trigger*84", delay: 15);
+  Timer("#s2_timer*49", x: 30950, y: 350, enabled: false, target: "#s2_trigger*104", delay: 20);
+  Timer("#s2_timer*50", x: 31040, y: 350, enabled: false, target: "#s2_trigger*105", delay: 20);
+  Timer("#s2_timer*51", x: 31140, y: 350, enabled: false, target: "#s2_trigger*106", delay: 20);
+  Timer("#s2_timer*52", x: 31230, y: 350, enabled: false, target: "#s2_trigger*108", delay: 20);
+  Timer("#s2_timer*53", x: 30930, y: -500, enabled: false, target: "#s2_trigger*110", delay: 20);
+  Timer("#s2_timer*56", x: 31020, y: -500, enabled: false, target: "#s2_trigger*107", delay: 20);
+  Timer("#s2_timer*55", x: 31120, y: -500, enabled: false, target: "#s2_trigger*111", delay: 20);
+  Timer("#s2_timer*54", x: 31210, y: -500, enabled: false, target: "#s2_trigger*109", delay: 20);
+  Timer("#s2_timer*58", x: 32150, y: -250, enabled: false, maxcalls: Infinite, target: "#s2_trigger*101", delay: 50);
+  Timer("#s2_timer*62", x: 32150, y: -330, enabled: false, maxcalls: Infinite, target: "#s2_trigger*116", delay: 50);
+  Timer("#s2_timer*59", x: 32660, y: 510, enabled: false, maxcalls: Infinite, target: "#s2_trigger*102", delay: 50);
+  Timer("#s2_timer*63", x: 32660, y: 430, enabled: false, maxcalls: Infinite, target: "#s2_trigger*117", delay: 50);
+  Timer("#s2_timer*60", x: 33460, y: 510, enabled: false, maxcalls: Infinite, target: "#s2_trigger*112", delay: 50);
+  Timer("#s2_timer*64", x: 33460, y: 430, enabled: false, maxcalls: Infinite, target: "#s2_trigger*118", delay: 50);
+  Timer("#s2_timer*61", x: 23180, y: -120, enabled: false, maxcalls: 4, target: "#s2_trigger*30", delay: 0);
+  Timer("#s2_timer*43", x: 26770, y: 80, enabled: false, target: "#s2_trigger*133");
+  Timer("#s2_timer*57", x: 19640, y: -400, enabled: false, target: "#s2_trigger*123", delay: 1000);
+  Timer("#s2_timer*65", x: 20270, y: -120, enabled: false, target: "#s2_trigger*98", delay: 0);
+}
