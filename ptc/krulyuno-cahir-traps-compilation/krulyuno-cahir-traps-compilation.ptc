@@ -1,6 +1,7 @@
 // Cahir-Traps 1, 2, 3, 4, 5, 6, 8 and 9 played one after another in one coop map for 32 players.
 // Picking up a map's finish gun (its BFG) moves everyone to the next map: guns are dropped,
-// the dead stand up, and that map starts. When everyone dies, the round restarts on the same map.
+// the dead stand up, and that map starts. When everyone dies, the run starts over on Cahir-Traps.
+// The last map ends as in the original.
 import "hub.ptc";
 import "t1.ptc";
 import "t2.ptc";
@@ -18,8 +19,10 @@ const SENDER_AGE = 150;
 // The hub ends left of this x.
 const HUB_EDGE = -5000;
 const LAST = 8;
+// Frames between a finish gun's pickup and the next map: 10 seconds.
+const WIN_DELAY = 300;
 
-// The stage being played, 1 to LAST. Never reset, so it outlives round restarts; synced with "max".
+// The stage being played, 1 to LAST. Set to 1 at every round start; synced with "max".
 var stage;
 // Synced to a joiner: 1 = a round is already running.
 var lateFlag;
@@ -32,6 +35,10 @@ var late;
 var finished;
 var probeX;
 var hasOwner;
+// Team re-applications left after someone joined.
+var teamLeft;
+// myAge at which the won stage ends.
+var endAt;
 
 // Equality only: the game compares an unset variable as larger than any number.
 function known(value) {
@@ -258,12 +265,33 @@ map {
     action(TimerDisable, "#t9_timer*5", 0);
     action(TimerDisable, "#t9_timer", 0);
   }
+  // The original teams: Omega (7) in Cahir-Traps 1 to 6, Alpha (0) in 8 and 9. Set on every game for all 32 slots.
+  team_omega = Trigger("#team_omega", maxcalls: Infinite) {
+    for (let i = 0; i < 32; i += 1) {
+      action(SetCharTeam, players[i], 7);
+    }
+  }
+  team_alpha = Trigger("#team_alpha", maxcalls: Infinite) {
+    for (let i = 0; i < 32; i += 1) {
+      action(SetCharTeam, players[i], 0);
+    }
+  }
+}
+
+// Puts all 32 slots on the applied stage's original team. Stages 1 to 6 are Cahir-Traps 1 to 6.
+function applyTeams() {
+  if (applied <= 6) {
+    action(ExecTrigger, team_omega, 0);
+  } else {
+    action(ExecTrigger, team_alpha, 0);
+  }
 }
 
 // Starts the applied stage for this game's own player. Teleports move only living characters.
 // A player who joined mid-round goes where that map spawned its players, with its start gate locked.
 function enterStage() {
   let me = slot();
+  applyTeams();
   if (applied == 1) {
     action(ExecTrigger, "#reset_t1", 0);
     if (late == 1) {
@@ -587,27 +615,35 @@ function won() {
   return 0;
 }
 
+// Every round starts on Cahir-Traps: coop restarts the round when everyone died.
+// A player who joins mid-round learns the stage from the others.
 on start {
-  if (!known(stage)) {
-    stage = 1;
-  }
-  applied = stage;
+  stage = 1;
+  applied = 1;
   syncLeft = 0;
   lateFlag = 0;
   myAge = 0;
   placed = 0;
   late = 0;
   finished = 0;
+  teamLeft = 0;
+  applyTeams();
 }
 
 // Slots 0, 1 and 2 tell a joiner the stage and that a round is running, once a second for 20 seconds.
+// Every game sets the teams again for 10 seconds, so the joiner's slot gets the stage's team too.
 on join {
   if (slot() <= 2) {
     syncLeft = 20;
   }
+  teamLeft = 10;
 }
 
 every 30 {
+  if (teamLeft > 0) {
+    teamLeft = teamLeft - 1;
+    applyTeams();
+  }
   if (syncLeft > 0) {
     syncLeft = syncLeft - 1;
     if (myAge >= SENDER_AGE && placed == 1 && late == 0) {
@@ -630,9 +666,15 @@ every 15 {
   if (!known(stage) || stage < applied) {
     stage = applied;
   }
+  // A stage sent in the previous round can arrive just after the restart: ignore it.
+  if (stage > applied && placed == 0 && myAge < 15) {
+    stage = applied;
+  }
   if (stage > applied) {
     stopStage();
     applied = stage;
+    finished = 0;
+    applyTeams();
     if (placed == 1) {
       late = 0;
       enterStage();
@@ -652,14 +694,22 @@ every 15 {
     if (probeX < HUB_EDGE) {
       retryPlace();
     }
-    if (won() == 1) {
+    // finished: 0 = playing, 1 = finish gun taken and counting down, 2 = moving on or done.
+    // The last map ends as in the original: the players keep their BFGs and may fight it out.
+    if (finished == 0 && won() == 1) {
       if (applied < LAST) {
-        stage = applied + 1;
-        sync(stage, "max");
-      } else if (finished == 0) {
         finished = 1;
+        endAt = myAge + WIN_DELAY;
+        say("[Cahir] The BFG is taken! Next map in 10 seconds.", "#00ff88");
+      } else {
+        finished = 2;
         say("[Cahir] All Cahir Traps done!", "#00ff88");
       }
+    }
+    if (finished == 1 && myAge >= endAt) {
+      finished = 2;
+      stage = applied + 1;
+      sync(stage, "max");
     }
   }
 }

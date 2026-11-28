@@ -2,7 +2,7 @@
 map {
   players = [];
   for (let i = 1; i <= 32; i += 1) {
-    push(players, Player("#player*{i}", x: -5800, y: -20, hea: 150, hmax: 150, char: DeathMatchModel));
+    push(players, Player("#player*{i}", x: -5800, y: -20, hea: 150, hmax: 150, team: Omega, char: DeathMatchModel));
   }
   Background(-6000, -300, 400, 300);
   Wall(-6040, -340, 480, 40, m: CleanBrightPlate);
