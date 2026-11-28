@@ -22,9 +22,15 @@ const LAST = 8;
 // Frames between a finish gun's pickup and the next map: 10 seconds.
 const WIN_DELAY = 300;
 
-// The stage being played, 1 to LAST. Set to 1 at every round start; synced with "max".
+// The stage being played, 1 to LAST. Set to 1 at every round start.
 var stage;
-// Synced to a joiner: 1 = a round is already running.
+// What games send each other: round * 100 + stage, synced with "max". Every round restart adds 1 to
+// round on every game, so a stage sent during an earlier round is smaller and never wins.
+var code;
+var round;
+var roundSet;
+// Synced to a joiner: the round number of a round that is already running (0 = none).
+// A message from an earlier round does not match the round and is ignored.
 var lateFlag;
 // This game only.
 var applied;
@@ -275,6 +281,11 @@ map {
   team_omega = Trigger("#team_omega", maxcalls: Infinite) {
     for (let i = 0; i < 32; i += 1) {
       action(SetCharTeam, players[i], 7);
+    }
+  }
+  drop_all = Trigger("#drop_all", maxcalls: Infinite) {
+    for (let i = 0; i < 32; i += 1) {
+      action(MakeCharDropGuns, players[i], 0);
     }
   }
   team_alpha = Trigger("#team_alpha", maxcalls: Infinite) {
@@ -624,8 +635,14 @@ function won() {
 // Every round starts on Cahir-Traps: coop restarts the round when everyone died.
 // A player who joins mid-round learns the stage from the others.
 on start {
+  if (roundSet != 1) {
+    round = 0;
+    roundSet = 1;
+  }
+  round = round + 1;
   stage = 1;
   applied = 1;
+  code = round * 100 + 1;
   syncLeft = 0;
   lateFlag = 0;
   myAge = 0;
@@ -636,7 +653,7 @@ on start {
   applyTeams();
 }
 
-// Slots 0, 1 and 2 tell a joiner the stage and that a round is running, once a second for 20 seconds.
+// Slots 0, 1 and 2 tell a joiner the round, the stage and that a round is running, once a second for 20 seconds.
 // Every game sets the teams again for 10 seconds, so the joiner's slot gets the stage's team too.
 on join {
   if (slot() <= 2) {
@@ -653,8 +670,8 @@ every 30 {
   if (syncLeft > 0) {
     syncLeft = syncLeft - 1;
     if (myAge >= SENDER_AGE && placed == 1 && late == 0) {
-      sync(stage, "max");
-      lateFlag = 1;
+      sync(code, "max");
+      lateFlag = round;
       sync(lateFlag);
       lateFlag = 0;
     }
@@ -663,20 +680,29 @@ every 30 {
 
 every 15 {
   myAge = myAge + 15;
-  if (lateFlag == 1) {
-    lateFlag = 0;
-    if (placed == 0 && myAge >= 15) {
+  // A joiner takes the round number of the others; a code from an earlier round is ignored.
+  let codeRound = floor(code / 100);
+  if (codeRound > round) {
+    round = codeRound;
+  }
+  if (codeRound == round) {
+    let codeStage = code - codeRound * 100;
+    if (codeStage > stage) {
+      stage = codeStage;
+    }
+  }
+  if (lateFlag != 0) {
+    if (lateFlag == round && placed == 0) {
       late = 1;
     }
+    lateFlag = 0;
   }
   if (!known(stage) || stage < applied) {
     stage = applied;
   }
-  // A stage sent in the previous round can arrive just after the restart: ignore it.
-  if (stage > applied && placed == 0 && myAge < 15) {
-    stage = applied;
-  }
   if (stage > applied) {
+    // Every game drops every player's guns: a drop is not sent over the network.
+    action(ExecTrigger, drop_all, 0);
     stopStage();
     applied = stage;
     finished = 0;
@@ -715,7 +741,8 @@ every 15 {
     if (finished == 1 && myAge >= endAt) {
       finished = 2;
       stage = applied + 1;
-      sync(stage, "max");
+      code = round * 100 + stage;
+      sync(code, "max");
     }
   }
 }
