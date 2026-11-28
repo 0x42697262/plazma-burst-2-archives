@@ -47,6 +47,12 @@ function known(value) {
 
 map {
   me_probe = Region("#me_probe", x: -5900, y: -280, w: 10, h: 10);
+  // The whole map, hub included. The game draws it into its 400x200 preview and sends it to the site,
+  // which keeps it only from the map's owner.
+  preview_area = Region("#preview_area", x: -6040, y: -2670, w: 105610, h: 3570);
+  preview = Trigger("#preview", maxcalls: Infinite) {
+    action(op243, preview_area, "");
+  }
   Region("#spawn_t1_1", x: 180, y: -99, w: 40, h: 80);
   Region("#spawn_t1_2", x: 130, y: -99, w: 40, h: 80);
   Region("#spawn_t1_3", x: 80, y: -99, w: 40, h: 80);
@@ -711,5 +717,13 @@ every 15 {
       stage = applied + 1;
       sync(stage, "max");
     }
+  }
+}
+
+// "-preview" in chat takes the map preview, on the game of the player who typed it only.
+on chat {
+  if (chatText() == "-preview" && talker() == slot()) {
+    action(ExecTrigger, preview, 0);
+    say("[Cahir] Map preview taken.", "#00ff88");
   }
 }
