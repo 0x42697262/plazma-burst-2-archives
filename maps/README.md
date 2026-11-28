@@ -5,7 +5,13 @@
 ### Saw
 
 - [bosscat1-saw5](./bosscat1-saw5.xml)
+- [cahir-traps](./cahir-traps.xml)
+- [cahir-traps2](./cahir-traps2.xml)
+- [cahir-traps3](./cahir-traps3.xml)
 - [cahir-traps4](./cahir-traps4.xml)
+- [cahir-traps5](./cahir-traps5.xml)
+- [cahir-traps6](./cahir-traps6.xml)
+- [cahir-traps8](./cahir-traps8.xml)
 - [cahir-traps9](./cahir-traps9.xml)
 - [kabo-saw](./kabo-saw.xml)
 - [kabo-saw2](./kabo-saw2.xml)

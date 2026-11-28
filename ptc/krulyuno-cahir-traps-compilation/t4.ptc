@@ -1,0 +1,436 @@
+// t4.xml, converted to source by npm run convert.
+// Map objects are in the map { } block, in the map's order. Triggers became functions where that keeps their meaning;
+// the others stay raw Trigger blocks. Quoted values are written exactly as the map had them.
+// 38 trigger(s) stay raw: disabled, switched on or off by other triggers, with unusual call counts or actions, or picked by position.
+
+map {
+  Background(30200, -80, 1800, 780);
+  Wall(30290, 600, 1920, 210);
+  Wall(30000, 800, 10900, 100, m: Sand);
+  Wall(30000, -200, 300, 1010);
+  Wall(30290, -200, 1790, 320);
+  Wall(31500, 340, 710, 270);
+  Wall(31500, 110, 580, 80);
+  Light("#t4_lamp*1", x: 30810, y: 280, power: 1, flare: false);
+  Door("#t4_door*1", x: 31350, y: -100, w: 20, h: 20, moving: true, tary: -100, maxspeed: 1);
+  Region("#t4_region*1", x: 31200, y: -100, w: 20, h: 20, use_target: "#t4_trigger*1", use_on: ByMovable);
+  Trigger("#t4_trigger*1") {
+    action(ShowText, "::--:: Cahir-traps4 ::--::", "#FFFF00");
+    action(ShowText, "This map is for at least two players.", "#22FF22");
+    action(ShowText, "You must cooperate with others or you will die!", "#7777FF");
+  }
+  Water("#t4_water*1", x: 30420, y: 370, w: 1100, h: 20, damage: 1000);
+  Wall(30290, 480, 20, 20);
+  Wall(30290, 360, 20, 20);
+  Wall(30290, 240, 30, 20);
+  Wall(30400, 340, 40, 70);
+  Water("#t4_water*2", x: 30420, y: 370, w: 1100, h: 20, damage: 1000);
+  Door("#t4_door*2", x: 30650, y: 390, w: 40, h: 30);
+  Door("#t4_door*3", x: 30910, y: 390, w: 40, h: 30);
+  Door("#t4_door*4", x: 31170, y: 390, w: 40, h: 30);
+  Region("#t4_region*2", x: 30640, y: 500, w: 60, h: 120, use_target: "#t4_trigger*2", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*2", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*2", "#t4_region*3");
+    action(MovableTo, "#t4_door*3", "#t4_region*5");
+    action(MovableTo, "#t4_door*4", "#t4_region*7");
+    action(MovableTo, "#t4_door*5", "#t4_region*11");
+    action(SetMovableSpeed, "#t4_door*2", 10);
+    action(SetMovableSpeed, "#t4_door*3", 1);
+    action(SetMovableSpeed, "#t4_door*4", 1);
+  }
+  Region("#t4_region*3", x: 30650, y: 340, w: 30, h: 30);
+  Region("#t4_region*4", x: 30650, y: 390, w: 30, h: 30);
+  Region("#t4_region*5", x: 30910, y: 390, w: 30, h: 30);
+  Region("#t4_region*6", x: 30910, y: 340, w: 30, h: 30);
+  Region("#t4_region*7", x: 31170, y: 390, w: 30, h: 30);
+  Region("#t4_region*8", x: 31170, y: 340, w: 30, h: 30);
+  Region("#t4_region*9", x: 30900, y: 500, w: 60, h: 120, use_target: "#t4_trigger*3", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*3", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*2", "#t4_region*4");
+    action(MovableTo, "#t4_door*3", "#t4_region*6");
+    action(MovableTo, "#t4_door*4", "#t4_region*7");
+    action(MovableTo, "#t4_door*5", "#t4_region*11");
+    action(SetMovableSpeed, "#t4_door*2", 1);
+    action(SetMovableSpeed, "#t4_door*3", 10);
+    action(SetMovableSpeed, "#t4_door*4", 1);
+  }
+  Region("#t4_region*10", x: 31160, y: 500, w: 60, h: 120, use_target: "#t4_trigger*4", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*4", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*2", "#t4_region*4");
+    action(MovableTo, "#t4_door*3", "#t4_region*5");
+    action(MovableTo, "#t4_door*4", "#t4_region*8");
+    action(MovableTo, "#t4_door*5", "#t4_region*11");
+    action(SetMovableSpeed, "#t4_door*2", 1);
+    action(SetMovableSpeed, "#t4_door*3", 1);
+    action(SetMovableSpeed, "#t4_door*4", 10);
+  }
+  Door("#t4_door*5", x: 31460, y: 110, w: 40, h: 260, maxspeed: 20);
+  Region("#t4_region*11", x: 31460, y: 110, w: 30, h: 30);
+  Region("#t4_region*12", x: 31460, y: -150, w: 30, h: 30);
+  Region("#t4_region*13", x: 31430, y: 500, w: 60, h: 120, use_target: "#t4_trigger*5", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*5", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*2", "#t4_region*4");
+    action(MovableTo, "#t4_door*3", "#t4_region*5");
+    action(MovableTo, "#t4_door*4", "#t4_region*7");
+    action(MovableTo, "#t4_door*5", "#t4_region*12");
+    action(SetMovableSpeed, "#t4_door*2", 1);
+    action(SetMovableSpeed, "#t4_door*3", 1);
+    action(SetMovableSpeed, "#t4_door*4", 1);
+  }
+  Door("#t4_door*6", x: 31800, y: 180, w: 100, h: 170, maxspeed: 0.5);
+  Region("#t4_region*14", x: 31800, y: 10, w: 30, h: 30);
+  Region("#t4_region*15", x: 31700, y: 240, w: 60, h: 120, use_target: "#t4_trigger*6", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*6") {
+    action(MovableTo, "#t4_door*6", "#t4_region*14");
+    action(ShowText, "The door 1 is opening. Floor is going up.", 0);
+    action(MovableTo, "#t4_door*7", "#t4_region*16");
+    action(TriggerDisable, "#t4_trigger*2", 0);
+    action(TriggerDisable, "#t4_trigger*3", 0);
+    action(TriggerDisable, "#t4_trigger*4", 0);
+  }
+  Door("#t4_door*7", x: 30290, y: 610, w: 1220, h: 240, maxspeed: 1.6);
+  Region("#t4_region*16", x: 30290, y: 340, w: 1220, h: 240, use_target: "#t4_trigger*7", use_on: ByMovable);
+  Region("#t4_region*17", x: 30290, y: 110, w: 30, h: 30);
+  Trigger("#t4_trigger*7") {
+    action(MovableTo, "#t4_door*8", "#t4_region*18");
+  }
+  Door("#t4_door*8", x: 30250, y: 100, w: 50, h: 40);
+  Region("#t4_region*18", x: 31500, y: 100, w: 50, h: 40, use_target: "#t4_trigger*8", use_on: ByMovable);
+  Trigger("#t4_trigger*8") {
+    action(MovableTo, "#t4_door*7", "#t4_region*17");
+  }
+  Background(32000, 170, 10, 190, m: ElevatorPath);
+  Wall(32070, -200, 30, 390);
+  Wall(32200, 0, 200, 810);
+  Wall(39000, -200, 1900, 100);
+  Wall(32500, -200, 200, 800);
+  Wall(32390, 730, 200, 80, m: Sand);
+  Wall(32580, 740, 140, 70, m: Sand);
+  Wall(32710, 750, 100, 60, m: Sand);
+  Wall(32800, 770, 50, 40, m: Sand);
+  Decor("#t4_decor*1", x: 32450, y: 730, model: antigravity);
+  Pusher("#t4_pushf*1", x: 32390, y: 0, w: 120, h: 620, toy: -0.3);
+  Water("#t4_water*3", x: 32810, y: 760, w: 6150, h: 60, damage: 1000);
+  Door("#t4_door*9", x: 32930, y: 730, w: 330, h: 30, maxspeed: 2.7);
+  Door("#t4_door*10", x: 32910, y: 720, w: 40, h: 30, maxspeed: 2.7);
+  Door("#t4_door*11", x: 33240, y: 720, w: 40, h: 30, maxspeed: 2.7);
+  Door("#t4_door*12", x: 33260, y: 700, w: 30, h: 40, maxspeed: 2.7);
+  Background(32800, 760, 6170, 60);
+  Region("#t4_region*19", x: 32620, y: 570, w: 60, h: 200, use_target: "#t4_trigger*9", use_on: Player);
+  Trigger("#t4_trigger*9") {
+    action(ShowText, "Look... the boat.", 0);
+  }
+  Region("#t4_region*20", x: 33130, y: 630, w: 60, h: 120, use_target: "#t4_trigger*10", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*10") {
+    action(ShowText, "We sail!", 0);
+    action(MovableTo, "#t4_door*10", "#t4_region*22");
+    action(MovableTo, "#t4_door*9", "#t4_region*21");
+    action(MovableTo, "#t4_door*11", "#t4_region*23");
+    action(MovableTo, "#t4_door*12", "#t4_region*24");
+    action(MovableTo, "#t4_door*13", "#t4_region*25");
+  }
+  Region("#t4_region*21", x: 38430, y: 730, w: 330, h: 30);
+  Region("#t4_region*22", x: 38410, y: 720, w: 40, h: 30);
+  Region("#t4_region*23", x: 38740, y: 720, w: 40, h: 30);
+  Region("#t4_region*24", x: 38760, y: 700, w: 30, h: 40);
+  Wall(38840, 790, 40, 20, m: Sand);
+  Wall(38870, 780, 40, 30, m: Sand);
+  Wall(38900, 770, 40, 40, m: Sand);
+  Wall(38930, 760, 40, 50, m: Sand);
+  Wall(38960, 750, 40, 60, m: Sand);
+  Wall(38990, 740, 40, 70, m: Sand);
+  Wall(39020, 730, 270, 80, m: Sand);
+  Wall(39280, 700, 1330, 110);
+  Wall(39280, -110, 130, 680);
+  Wall(32090, -200, 420, 70);
+  Wall(32690, -200, 6330, 220);
+  Door("#t4_door*13", x: 32210, y: 10, w: 180, h: 830, maxspeed: 2.7);
+  Region("#t4_region*25", x: 38840, y: 10, w: 30, h: 30);
+  Wall(33600, 10, 50, 680);
+  Wall(33800, 650, 100, 80);
+  Wall(33850, 370, 50, 290);
+  Wall(33640, 510, 60, 40);
+  Gun("#t4_gun*1", x: 31000, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*1_c1", x: 31000, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*1_c2", x: 31000, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*1_c3", x: 31000, y: 590, model: gun_defibrillator);
+  Door("#t4_door*14", x: 34080, y: 430, w: 30, h: 40, maxspeed: 1);
+  Background(33890, 440, 200, 20, m: ElevatorPath);
+  Background(33800, 720, 20, 100, m: ElevatorPath);
+  Background(33880, 720, 20, 100, m: ElevatorPath);
+  Light("#t4_lamp*2", x: 34000, y: 370, flare: false);
+  Wall(34450, 10, 70, 650);
+  Wall(34380, 550, 80, 40);
+  Region("#t4_region*26", x: 34380, y: 450, w: 60, h: 120, use_target: "#t4_trigger*11", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*11") {
+    action(MovableTo, "#t4_door*15", "#t4_region*27");
+    action(ShowText, "The gate 1 is opening.", 0);
+  }
+  Door("#t4_door*15", x: 34460, y: 650, w: 50, h: 110, maxspeed: 1);
+  Region("#t4_region*27", x: 34460, y: 540, w: 30, h: 30);
+  Wall(34800, 700, 70, 40, m: Sand);
+  Wall(34860, 680, 70, 60, m: Sand);
+  Wall(34920, 670, 180, 70, m: Sand);
+  Wall(35200, 430, 100, 310, m: Sand);
+  Door("#t4_door*16", x: 34920, y: 670, w: 180, h: 40, maxspeed: 4);
+  Region("#t4_region*28", x: 35220, y: 330, w: 60, h: 120, use_target: "#t4_trigger*12", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*12") {
+    action(MovableTo, "#t4_door*16", "#t4_region*29");
+  }
+  Region("#t4_region*29", x: 35020, y: 430, w: 30, h: 30);
+  Background(34400, 520, 20, 40, m: ElevatorPath);
+  Background(35240, 400, 20, 40, m: ElevatorPath);
+  Wall(34510, 580, 190, 20);
+  Region("#t4_region*30", x: 34570, y: 480, w: 60, h: 120, use_target: "#t4_trigger*13", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*13") {
+    action(MovableTo, "#t4_door*17", "#t4_region*31");
+    action(ShowText, "The gate 2 is opening.", 0);
+  }
+  Background(34590, 550, 20, 40, m: ElevatorPath);
+  Door("#t4_door*17", x: 35200, y: 150, w: 100, h: 290, maxspeed: 1);
+  Region("#t4_region*31", x: 35200, y: 0, w: 30, h: 30);
+  Wall(35290, 560, 410, 80, m: Sand);
+  Wall(35500, 10, 100, 510);
+  Wall(35800, 470, 40, 270, m: Sand);
+  Wall(35940, 380, 40, 360, m: Sand);
+  Wall(36080, 290, 40, 450, m: Sand);
+  Wall(36260, 180, 240, 560, m: Sand);
+  Wall(37360, 10, 40, 620, m: Grass);
+  Wall(37350, 190, 20, 20);
+  Wall(37350, 330, 20, 20);
+  Wall(37350, 470, 20, 20);
+  Wall(37350, 610, 20, 20);
+  Wall(36980, 180, 220, 560, m: Sand);
+  Wall(37190, 180, 70, 310, m: Sand);
+  Wall(37190, 480, 70, 40);
+  Region("#t4_region*32", x: 36300, y: 0, w: 60, h: 200, use_target: "#t4_trigger*14", use_on: Player);
+  Trigger("#t4_trigger*14") {
+    action(ShowText, "Jump and press X.", 0);
+  }
+  Wall(37600, 600, 300, 40);
+  Wall(37600, 10, 300, 470);
+  Background(37600, 470, 300, 300);
+  Light("#t4_lamp*3", x: 37750, y: 530, power: 0.2, flare: false);
+  Background(37600, 470, 10, 340, m: ElevatorPath);
+  Background(37890, 470, 10, 340, m: ElevatorPath);
+  Region("#t4_region*33", x: 37710, y: 500, w: 60, h: 120, use_target: "#t4_trigger*15", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*15") {
+    action(MovableTo, "#t4_door*18", "#t4_region*34");
+    action(ShowText, "The gate 3 is opening.", 0);
+  }
+  Door("#t4_door*18", x: 37780, y: 450, w: 50, h: 360);
+  Region("#t4_region*34", x: 37780, y: 110, w: 30, h: 30);
+  Door("#t4_door*19", x: 37840, y: 450, w: 50, h: 360);
+  Region("#t4_region*35", x: 37710, y: 630, w: 60, h: 120, use_target: "#t4_trigger*16", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*16") {
+    action(MovableTo, "#t4_door*19", "#t4_region*36");
+    action(ShowText, "The gate 4 is opening.", 0);
+  }
+  Region("#t4_region*36", x: 37840, y: 110, w: 30, h: 30);
+  Light("#t4_lamp*4", x: 37750, y: 660, power: 0.2, flare: false);
+  Wall(38080, 580, 50, 160);
+  Wall(38330, 10, 70, 620);
+  Wall(38120, 580, 90, 50);
+  Wall(38250, 580, 90, 50);
+  Background(39320, -110, 1290, 830);
+  Background(39310, 550, 10, 170, m: ElevatorPath);
+  Door("#t4_door*20", x: 39330, y: 560, w: 70, h: 150, maxspeed: 0.2);
+  Region("#t4_region*37", x: 39080, y: -80, w: 60, h: 120, use_target: "#t4_trigger*17", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*17") {
+    action(MovableTo, "#t4_door*20", "#t4_region*38");
+    action(MovableTo, "#t4_door*21", "#t4_region*40");
+  }
+  Region("#t4_region*38", x: 39330, y: 390, w: 30, h: 30);
+  Door("#t4_door*21", x: 39090, y: 260, w: 40, h: 40, maxspeed: 3);
+  Door("#t4_door*22", x: 39190, y: 260, w: 40, h: 40, maxspeed: 3);
+  Background(39100, -110, 20, 850, m: ElevatorPath);
+  Background(39200, -110, 20, 850, m: ElevatorPath);
+  Region("#t4_region*39", x: 39080, y: 630, w: 60, h: 120, use_target: "#t4_trigger*18", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*18", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*21", "#t4_region*40");
+    action(MovableTo, "#t4_door*22", "#t4_region*41");
+  }
+  Region("#t4_region*40", x: 39090, y: 730, w: 30, h: 30);
+  Region("#t4_region*41", x: 39190, y: 730, w: 30, h: 30);
+  Light("#t4_lamp*5", x: 39160, y: 280, power: 0.8, flare: false);
+  Region("#t4_region*42", x: 39090, y: 490, w: 30, h: 30);
+  Region("#t4_region*43", x: 39180, y: 630, w: 60, h: 120, use_target: "#t4_trigger*19", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*19", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*21", "#t4_region*42");
+  }
+  Region("#t4_region*44", x: 39190, y: 360, w: 30, h: 30);
+  Region("#t4_region*45", x: 39080, y: 390, w: 60, h: 120, use_target: "#t4_trigger*20", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*20", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*22", "#t4_region*44");
+  }
+  Region("#t4_region*46", x: 39180, y: 260, w: 60, h: 120, use_target: "#t4_trigger*21", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*21", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*21", "#t4_region*47");
+  }
+  Region("#t4_region*47", x: 39090, y: 230, w: 30, h: 30);
+  Region("#t4_region*48", x: 39080, y: 130, w: 60, h: 120, use_target: "#t4_trigger*22", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*22", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*22", "#t4_region*49");
+  }
+  Region("#t4_region*49", x: 39190, y: 100, w: 30, h: 30);
+  Light("#t4_lamp*6", x: 39850, y: 390, power: 1, flare: false);
+  Wall(40600, -110, 300, 920);
+  Wall(39700, 550, 380, 40);
+  Wall(40070, 300, 60, 310);
+  Light("#t4_lamp*7", x: 39850, y: 630, power: 1, flare: false);
+  Wall(40210, 60, 130, 360);
+  Door("#t4_door*23", x: 40120, y: 590, w: 150, h: 10);
+  Wall(40260, 560, 80, 150);
+  Wall(40210, -110, 130, 40);
+  Wall(39400, 90, 1120, 70);
+  Pusher("#t4_pushf*2", x: 40120, y: 260, w: 100, h: 300, toy: -0.4);
+  Water("#t4_water*4", x: 39400, y: 150, w: 200, h: 150);
+  Water("#t4_water*5", x: 39400, y: 340, w: 680, h: 20, damage: 1000);
+  Water("#t4_water*6", x: 39400, y: 340, w: 680, h: 20, damage: 1000);
+  Gun("#t4_gun*2", x: 40040, y: 690, model: gun_defibrillator);
+  Gun("#t4_gun*2_c1", x: 40040, y: 690, model: gun_defibrillator);
+  Gun("#t4_gun*2_c2", x: 40040, y: 690, model: gun_defibrillator);
+  Gun("#t4_gun*2_c3", x: 40040, y: 690, model: gun_defibrillator);
+  Region("#t4_region*50", x: 39720, y: 600, w: 60, h: 120, use_target: "#t4_trigger*23", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*23", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*24", "#t4_region*51");
+  }
+  Door("#t4_door*24", x: 39450, y: 690, w: 100, h: 40, maxspeed: 3);
+  Region("#t4_region*51", x: 39450, y: 280, w: 100, h: 40, use_target: "#t4_trigger*24", use_on: ByMovable);
+  Trigger("#t4_trigger*24", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*24", "#t4_region*52");
+  }
+  Region("#t4_region*52", x: 39450, y: 690, w: 40, h: 40);
+  Door("#t4_door*25", x: 39280, y: 280, w: 130, h: 40, maxspeed: 2);
+  Region("#t4_region*53", x: 39720, y: 450, w: 60, h: 120, use_target: "#t4_trigger*25", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*25", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*26", "#t4_region*56");
+    action(SetMovableSpeed, "#t4_door*26", 1);
+  }
+  Region("#t4_region*54", x: 39800, y: 450, w: 60, h: 120, use_target: "#t4_trigger*26", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*26", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*25", "#t4_region*55");
+    action(SetMovableSpeed, "#t4_door*25", 2);
+  }
+  Region("#t4_region*55", x: 39760, y: 280, w: 130, h: 40);
+  Water("#t4_water*7", x: 39760, y: 150, w: 160, h: 150);
+  Door("#t4_door*26", x: 39370, y: 150, w: 40, h: 70, maxspeed: 1);
+  Region("#t4_region*56", x: 39660, y: 150, w: 40, h: 70);
+  Region("#t4_region*57", x: 39720, y: 360, w: 60, h: 120, use_target: "#t4_trigger*27", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*27", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*26", "#t4_region*58");
+    action(SetMovableSpeed, "#t4_door*26", 10);
+  }
+  Region("#t4_region*58", x: 39370, y: 150, w: 40, h: 70);
+  Region("#t4_region*59", x: 39800, y: 360, w: 60, h: 120, use_target: "#t4_trigger*28", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*28", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*25", "#t4_region*60");
+    action(SetMovableSpeed, "#t4_door*25", 10);
+  }
+  Region("#t4_region*60", x: 39280, y: 280, w: 130, h: 40);
+  Region("#t4_region*61", x: 39900, y: 150, w: 40, h: 70);
+  Region("#t4_region*62", x: 39910, y: 450, w: 60, h: 120, use_target: "#t4_trigger*29", use_on: USEKeyWithButton);
+  Region("#t4_region*63", x: 39990, y: 450, w: 60, h: 120, use_target: "#t4_trigger*30", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*29", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*26", "#t4_region*61");
+    action(SetMovableSpeed, "#t4_door*26", 1);
+  }
+  Trigger("#t4_trigger*30", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*25", "#t4_region*64");
+    action(SetMovableSpeed, "#t4_door*25", 2);
+  }
+  Region("#t4_region*64", x: 40210, y: 280, w: 130, h: 40);
+  Light("#t4_lamp*8", x: 40400, y: 470, power: 1, flare: false);
+  Wall(40330, 640, 280, 70);
+  Pusher("#t4_pushf*3", x: 39400, y: 340, w: 610, h: 20, tox: 0.1);
+  Pusher("#t4_pushf*4", x: 39720, y: 330, w: 360, h: 40, toy: 1);
+  Region("#t4_region*65", x: 40070, y: 200, w: 60, h: 120, use_target: "#t4_trigger*31", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*31") {
+    action(MovableTo, "#t4_door*23", "#t4_region*66");
+    action(MovableTo, "#t4_door*27", "#t4_region*67");
+  }
+  Region("#t4_region*66", x: 40610, y: 590, w: 30, h: 30);
+  Decor("#t4_decor*2", x: 40170, y: 700, model: antigravity);
+  Light("#t4_lamp*9", x: 39700, y: 0, power: 1, flare: false);
+  Door("#t4_door*27", x: 40260, y: 410, w: 80, h: 160, maxspeed: 1);
+  Region("#t4_region*67", x: 40260, y: 250, w: 30, h: 30);
+  Door("#t4_door*28", x: 40450, y: 650, w: 50, h: 190, maxspeed: 3.2);
+  Region("#t4_region*68", x: 40520, y: 540, w: 60, h: 120, use_target: "#t4_trigger*32", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*32", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*28", "#t4_region*69");
+  }
+  Region("#t4_region*69", x: 40450, y: 90, w: 50, h: 190, use_target: "#t4_trigger*33", use_on: ByMovable);
+  Trigger("#t4_trigger*33", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*28", "#t4_region*70");
+  }
+  Region("#t4_region*70", x: 40450, y: 650, w: 40, h: 40);
+  Pusher("#t4_pushf*5", x: 40330, y: 150, w: 160, h: 150, tox: -1);
+  Background(39400, 290, 1210, 10, m: ElevatorPath);
+  Background(40470, 150, 10, 500, m: ElevatorPath);
+  Region("#t4_region*71", x: 40280, y: 380, w: 60, h: 200, use_target: "#t4_trigger*34", use_on: Player);
+  Trigger("#t4_trigger*34") {
+    action(ShowText, "Try wall-door jump.", 0);
+  }
+  Region("#t4_region*72", x: 40360, y: -10, w: 60, h: 120, use_target: "#t4_trigger*35", use_on: USEKeyWithButton);
+  Trigger("#t4_trigger*35", maxcalls: 1000000) {
+    action(MovableTo, "#t4_door*29", "#t4_region*73");
+    action(MovableTo, "#t4_door*30", "#t4_region*74");
+  }
+  Door("#t4_door*29", x: 40220, y: -80, w: 110, h: 150, maxspeed: 0.3);
+  Region("#t4_region*73", x: 40220, y: 70, w: 30, h: 30);
+  Door("#t4_door*30", x: 39010, y: 750, w: 1600, h: 70, maxspeed: 4);
+  Region("#t4_region*74", x: 39010, y: 90, w: 30, h: 30);
+  Door("#t4_door*31", x: 39600, y: 80, w: 120, h: 30, maxspeed: 1);
+  Gun("#t4_gun*3", x: 39650, y: 70, model: gun_bfg, upg: UpgradeLevel3);
+  Gun("#t4_gun*4", x: 39650, y: 60, model: gun_bfg, upg: UpgradeLevel3);
+  Gun("#t4_gun*5", x: 39650, y: 50, model: gun_bfg, upg: UpgradeLevel3);
+  Gun("#t4_gun*6", x: 39650, y: 40, model: gun_bfg, upg: UpgradeLevel3);
+  Gun("#t4_gun*7", x: 39650, y: 30, model: gun_bfg, upg: UpgradeLevel3);
+  Region("#t4_region*75", x: 39820, y: -120, w: 60, h: 230, use_target: "#t4_trigger*36", use_on: Player);
+  Trigger("#t4_trigger*36") {
+    action(ShowText, "This is the end. Please, rate it.", "#FFDD00");
+    action(MovableTo, "#t4_door*32", "#t4_region*76");
+  }
+  Region("#t4_region*76", x: 40610, y: -190, w: 30, h: 30);
+  Door("#t4_door*32", x: 30010, y: -190, w: 280, h: 1030, maxspeed: 15);
+  Background(39620, -110, 80, 200, m: White);
+  Background(39600, -110, 20, 200, m: ElevatorPath);
+  Background(39700, -110, 20, 200, m: ElevatorPath);
+  Gun("#t4_gun*8", x: 30940, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*8_c1", x: 30940, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*8_c2", x: 30940, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*8_c3", x: 30940, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*9", x: 30880, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*9_c1", x: 30880, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*9_c2", x: 30880, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*9_c3", x: 30880, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*10", x: 30820, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*10_c1", x: 30820, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*10_c2", x: 30820, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*10_c3", x: 30820, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*11", x: 30760, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*11_c1", x: 30760, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*11_c2", x: 30760, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*11_c3", x: 30760, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*12", x: 30700, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*12_c1", x: 30700, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*12_c2", x: 30700, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*12_c3", x: 30700, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*13", x: 30640, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*13_c1", x: 30640, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*13_c2", x: 30640, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*13_c3", x: 30640, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*14", x: 30580, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*14_c1", x: 30580, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*14_c2", x: 30580, y: 590, model: gun_defibrillator);
+  Gun("#t4_gun*14_c3", x: 30580, y: 590, model: gun_defibrillator);
+  Region("#t4_region*77", x: 39350, y: 520, w: 60, h: 200, use_target: "#t4_trigger*37", use_on: Player);
+  Trigger("#t4_trigger*37") {
+    action(ShowText, "This will be hard.", 0);
+  }
+  Pusher("#t4_pushf*6", x: 38330, y: 750, w: 120, h: 30, toy: 1.5);
+  Region("#t4_region*78", x: 39980, y: 570, w: 60, h: 150, use_target: "#t4_trigger*38", use_on: Player);
+  Trigger("#t4_trigger*38") {
+    action(ShowText, "You can heal dead body through the thin door.", 0);
+  }
+}

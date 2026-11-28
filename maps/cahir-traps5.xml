@@ -1,0 +1,302 @@
+<player x="-1250" y="-419" tox="0" toy="0" hea="200" hmax="200" team="7" side="1" char="8" incar="-1" botaction="0" ondeath="-1" />
+<player x="-1290" y="-419" tox="0" toy="0" hea="200" hmax="200" team="7" side="1" char="11" incar="-1" botaction="0" ondeath="-1" />
+<player x="-1330" y="-419" tox="0" toy="0" hea="200" hmax="200" team="7" side="1" char="77" incar="-1" botaction="0" ondeath="-1" />
+<player x="-1370" y="-419" tox="0" toy="0" hea="200" hmax="200" team="7" side="1" char="78" incar="-1" botaction="0" ondeath="-1" />
+<player x="-1410" y="-419" tox="0" toy="0" hea="200" hmax="200" team="7" side="1" char="72" incar="-1" botaction="0" ondeath="-1" />
+<player x="-1450" y="-419" tox="0" toy="0" hea="200" hmax="200" team="7" side="1" char="3" incar="-1" botaction="0" ondeath="-1" />
+<player x="-340" y="-189" tox="0" toy="0" hea="200" hmax="200" team="7" side="1" char="6" incar="-1" botaction="0" ondeath="-1" />
+<player x="-400" y="-189" tox="0" toy="0" hea="200" hmax="200" team="7" side="1" char="2" incar="-1" botaction="0" ondeath="-1" />
+<box x="-1170" y="40" w="8670" h="60" m="2" />
+<door x="140" y="0" w="20" h="20" moving="true" tarx="0" tary="0" maxspeed="1" vis="true" />
+<region x="0" y="0" w="20" h="20" use_target="0" use_on="5" />
+<bg x="-1520" y="-1040" w="8520" h="1130" m="0" />
+<trigger enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="::--::  Cahir-Traps5  ::--::" actions_1_targetB="#FFDD00" actions_2_type="42" actions_2_targetA="This map is for at least two players." actions_2_targetB="#11DD11" actions_3_type="42" actions_3_targetA="You must cooperate with others or you will die!" actions_3_targetB="#5555DD" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<box x="-1170" y="-50" w="8670" h="110" m="0" />
+<box x="-1200" y="-910" w="600" h="910" m="0" />
+<inf x="-40" y="-30" mark="nopsi" forteam="0" />
+<inf x="0" y="-30" mark="gamescale" forteam="98" />
+<box x="-1510" y="-1100" w="2450" h="200" m="0" />
+<box x="-610" y="-180" w="950" h="140" m="0" />
+<gun x="20" y="-190" model="gun_defibrillator" command="-1" upg="0" />
+<gun x="-40" y="-190" model="gun_defibrillator" command="-1" upg="0" />
+<gun x="-100" y="-190" model="gun_defibrillator" command="-1" upg="0" />
+<gun x="-160" y="-190" model="gun_defibrillator" command="-1" upg="0" />
+<gun x="-220" y="-190" model="gun_defibrillator" command="-1" upg="0" />
+<gun x="-280" y="-190" model="gun_defibrillator" command="-1" upg="0" />
+<gun x="-340" y="-190" model="gun_defibrillator" command="-1" upg="0" />
+<gun x="-400" y="-190" model="gun_defibrillator" command="-1" upg="0" />
+<box x="680" y="-640" w="40" h="520" m="0" />
+<box x="680" y="-910" w="40" h="170" m="0" />
+<box x="860" y="-910" w="80" h="560" m="0" />
+<box x="710" y="-160" w="590" h="40" m="0" />
+<box x="1030" y="-700" w="560" h="350" m="0" />
+<box x="1380" y="-360" w="210" h="320" m="0" />
+<water x="320" y="-140" w="1080" h="100" damage="1000" />
+<box x="320" y="-60" w="1090" h="120" m="2" />
+<water x="1200" y="-300" w="200" h="160" damage="1000" />
+<box x="1170" y="-360" w="220" h="80" m="0" />
+<box x="1170" y="-200" w="130" h="50" m="0" />
+<decor x="790" y="-160" model="antigravity" at="-1" addx="0" addy="0" />
+<pushf x="710" y="-700" w="160" h="450" tox="0" toy="-0.3" stab="0" damage="0" />
+<pushf x="320" y="-150" w="1000" h="60" tox="0" toy="1" stab="0" damage="0" />
+<pushf x="320" y="-80" w="1080" h="40" tox="0" toy="-1" stab="0" damage="0" />
+<pushf x="320" y="-100" w="1010" h="60" tox="0.5" toy="0" stab="0" damage="0" />
+<pushf x="1300" y="-230" w="100" h="180" tox="0" toy="-0.6" stab="0" damage="0" />
+<pushf x="1180" y="-290" w="220" h="100" tox="-1" toy="0" stab="0" damage="0" />
+<pushf x="1190" y="-290" w="210" h="40" tox="0" toy="1" stab="0" damage="0" />
+<lamp x="0" y="-600" power="1.5" flare="false" />
+<lamp x="890" y="-230" power="1" flare="false" />
+<lamp x="990" y="-820" power="1" flare="false" />
+<bg x="200" y="-190" w="100" h="20" m="4" />
+<door x="200" y="-180" w="100" h="140" moving="false" tarx="0" tary="0" maxspeed="20" vis="true" />
+<region x="200" y="-310" w="100" h="140" use_target="1" use_on="5" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="0" actions_1_targetA="1" actions_1_targetB="2" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="200" y="-180" w="100" h="140" use_target="2" use_on="5" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="20" actions_1_targetA="3" actions_1_targetB="0" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="0" actions_1_targetA="1" actions_1_targetB="1" actions_2_type="19" actions_2_targetA="3" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="-390" y="-400" w="60" h="120" use_target="3" use_on="1" />
+<box x="70" y="-910" w="20" h="100" m="0" />
+<decor x="120" y="-820" model="ray_left" at="-1" addx="0" addy="0" />
+<box x="80" y="-830" w="40" h="20" m="0" />
+<pushf x="110" y="-840" w="210" h="20" tox="1" toy="0" stab="0" damage="1000" />
+<box x="-400" y="-300" w="80" h="20" m="0" />
+<bg x="1400" y="-920" w="10" h="240" m="4" />
+<door x="-620" y="-50" w="2020" h="80" moving="false" tarx="0" tary="0" maxspeed="3" vis="true" />
+<region x="-620" y="-1030" w="30" h="30" use_target="-1" use_on="0" />
+<door x="930" y="-160" w="110" h="40" moving="false" tarx="0" tary="0" maxspeed="5" vis="true" />
+<region x="940" y="-940" w="30" h="30" use_target="-1" use_on="0" />
+<door x="1410" y="-900" w="110" h="350" moving="false" tarx="0" tary="0" maxspeed="2" vis="true" />
+<region x="930" y="-700" w="110" h="350" use_target="5" use_on="5" />
+<region x="1300" y="-800" w="60" h="120" use_target="4" use_on="1" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="2" actions_1_targetB="4" actions_2_type="0" actions_2_targetA="3" actions_2_targetB="5" actions_3_type="0" actions_3_targetA="4" actions_3_targetB="6" actions_4_type="42" actions_4_targetA="Look. The doors changing their position." actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<pushf x="630" y="-910" w="50" h="130" tox="0" toy="0" stab="3" damage="0" />
+<box x="930" y="-1100" w="110" h="70" m="0" />
+<box x="1030" y="-1100" w="6470" h="200" m="0" />
+<bg x="930" y="-360" w="10" h="210" m="4" />
+<bg x="1030" y="-360" w="10" h="210" m="4" />
+<door x="930" y="-950" w="110" h="10" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<water x="920" y="-1040" w="130" h="90" damage="1000" />
+<box x="1750" y="-910" w="170" h="510" m="0" />
+<box x="1800" y="-300" w="80" h="260" m="0" />
+<decor x="1650" y="-50" model="antigravity" at="-1" addx="0" addy="0" />
+<decor x="1750" y="-50" model="antigravity" at="-1" addx="0" addy="0" />
+<decor x="1600" y="-160" model="ray_left" at="-1" addx="0" addy="0" />
+<decor x="1800" y="-160" model="ray_right" at="-1" addx="0" addy="0" />
+<box x="1550" y="-760" w="60" h="70" m="0" />
+<box x="1580" y="-600" w="20" h="560" m="0" />
+<pushf x="1590" y="-160" w="220" h="20" tox="0" toy="0" stab="0" damage="1000" />
+<pushf x="1580" y="-280" w="240" h="250" tox="0" toy="-1.55" stab="0" damage="0" />
+<door x="870" y="-910" w="60" h="220" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<region x="1610" y="-910" w="30" h="30" use_target="-1" use_on="0" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="6" actions_1_targetB="8" actions_2_type="42" actions_2_targetA="Quick! You dont have much time." actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<lamp x="2300" y="-580" power="1" flare="false" />
+<box x="2700" y="-700" w="200" h="670" m="0" />
+<box x="1910" y="-550" w="340" h="50" m="0" />
+<box x="2350" y="-550" w="270" h="50" m="0" />
+<door x="2260" y="-60" w="30" h="20" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door x="2310" y="-60" w="30" h="20" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door x="2280" y="-70" w="10" h="10" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door x="2310" y="-70" w="10" h="10" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<bg x="2290" y="-140" w="20" h="100" m="4" />
+<bg x="2290" y="-150" w="20" h="10" m="3" />
+<region x="2290" y="-160" w="20" h="30" use_target="-1" use_on="0" />
+<lamp x="2300" y="-460" power="0.4" flare="false" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="24" actions_1_targetA="30" actions_1_targetB="9" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="1910" y="-150" w="60" h="120" use_target="6" use_on="1" />
+<box x="2580" y="-510" w="40" h="370" m="0" />
+<door x="2580" y="-190" w="130" h="10" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<water x="1910" y="-650" w="800" h="120" damage="0" />
+<water x="2610" y="-530" w="100" h="220" damage="0" />
+<water x="2240" y="-540" w="120" h="10" damage="0" />
+<pushf x="1910" y="-670" w="740" h="40" tox="0.2" toy="0" stab="0" damage="0" />
+<pushf x="2630" y="-670" w="80" h="370" tox="0" toy="0.6" stab="0" damage="0" />
+<lamp x="3060" y="-850" power="0.4" flare="false" />
+<region x="2630" y="-310" w="60" h="120" use_target="7" use_on="1" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="12" actions_1_targetB="12" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<door x="1580" y="-40" w="1130" h="80" moving="false" tarx="0" tary="0" maxspeed="5" vis="true" />
+<region x="1580" y="-700" w="30" h="30" use_target="-1" use_on="0" />
+<box x="2890" y="-700" w="110" h="40" m="0" />
+<box x="2890" y="-540" w="90" h="40" m="0" />
+<box x="2890" y="-380" w="70" h="40" m="0" />
+<box x="2890" y="-220" w="50" h="40" m="0" />
+<box x="3100" y="-910" w="150" h="610" m="0" />
+<box x="3140" y="-200" w="110" h="160" m="0" />
+<water x="2880" y="-100" w="640" h="70" damage="1000" />
+<door x="2880" y="-40" w="290" h="10" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<region x="2880" y="-110" w="30" h="30" use_target="-1" use_on="0" />
+<region x="3170" y="-300" w="60" h="120" use_target="8" use_on="1" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="13" actions_1_targetB="13" actions_2_type="42" actions_2_targetA="You can heal your teammates in the acid." actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<lamp x="3470" y="-320" power="0.4" flare="false" />
+<box x="3500" y="-740" w="300" h="700" m="0" />
+<box x="3240" y="-440" w="160" h="20" m="0" />
+<box x="3240" y="-660" w="180" h="20" m="0" />
+<lamp x="3560" y="-870" power="0.4" flare="false" />
+<region x="3520" y="-840" w="60" h="120" use_target="9" use_on="1" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="14" actions_1_targetB="8" actions_2_type="0" actions_2_targetA="15" actions_2_targetB="16" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<door x="1610" y="-40" w="1900" h="80" moving="false" tarx="0" tary="0" maxspeed="2.5" vis="true" />
+<door x="3600" y="-910" w="50" h="420" moving="false" tarx="0" tary="0" maxspeed="4" vis="true" />
+<region x="3460" y="-840" w="30" h="30" use_target="-1" use_on="0" />
+<bg x="3500" y="-910" w="10" h="180" m="4" />
+<water x="3230" y="-950" w="300" h="10" damage="10" />
+<box x="3240" y="-720" w="60" h="70" m="0" />
+<box x="3790" y="-660" w="820" h="60" m="0" />
+<box x="3790" y="-740" w="510" h="90" m="0" />
+<box x="4260" y="-830" w="40" h="100" m="0" />
+<box x="4250" y="-910" w="50" h="30" m="0" />
+<water x="4290" y="-700" w="320" h="60" damage="0" />
+<bg x="3810" y="-910" w="460" h="180" m="3" />
+<bg x="3800" y="-910" w="10" h="180" m="4" />
+<bg x="4270" y="-890" w="10" h="80" m="4" />
+<box x="4600" y="-740" w="200" h="290" m="0" />
+<region x="3730" y="-940" w="50" h="230" use_target="10" use_on="6" />
+<trigger enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Radiation area! Extremely dangerous!" actions_1_targetB="0" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<pushf x="3810" y="-910" w="460" h="180" tox="0" toy="0" stab="0" damage="-1.4" />
+<box x="4900" y="-910" w="200" h="710" m="0" />
+<lamp x="4880" y="-870" power="0.4" flare="false" />
+<box x="4600" y="-460" w="50" h="220" m="0" />
+<box x="4600" y="-250" w="100" h="50" m="0" />
+<box x="4740" y="-250" w="170" h="50" m="0" />
+<decor x="4850" y="-250" model="antigravity" at="-1" addx="0" addy="0" />
+<pushf x="4820" y="-800" w="60" h="450" tox="0" toy="-0.4" stab="0" damage="0" />
+<pushf x="4640" y="-450" w="270" h="220" tox="0" toy="0" stab="0" damage="-1.4" />
+<bg x="4640" y="-450" w="270" h="220" m="3" />
+<bg x="4790" y="-460" w="120" h="10" m="4" />
+<bg x="4660" y="-230" w="120" h="10" m="4" />
+<box x="4400" y="-200" w="100" h="160" m="0" />
+<box x="4190" y="-200" w="20" h="160" m="0" />
+<box x="3990" y="-200" w="20" h="160" m="0" />
+<water x="3780" y="-120" w="640" h="90" damage="1000" />
+<box x="4060" y="-610" w="80" h="230" m="0" />
+<box x="4220" y="-610" w="390" h="230" m="0" />
+<box x="3790" y="-610" w="190" h="230" m="0" />
+<region x="4130" y="-610" w="100" h="120" use_target="11" use_on="1" />
+<region x="3970" y="-610" w="100" h="120" use_target="12" use_on="1" />
+<lamp x="4100" y="-230" power="0.4" flare="false" />
+<door x="4910" y="-210" w="80" h="170" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<door x="5010" y="-210" w="80" h="170" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="16" actions_1_targetB="20" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="17" actions_1_targetB="21" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="4910" y="-380" w="30" h="30" use_target="-1" use_on="0" />
+<region x="5010" y="-380" w="30" h="30" use_target="-1" use_on="0" />
+<lamp x="5400" y="-230" power="0.5" flare="false" />
+<region x="5150" y="-150" w="60" h="120" use_target="13" use_on="1" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="18" actions_1_targetB="23" actions_2_type="42" actions_2_targetA="You can heal your teammates in the acid behind you." actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<door x="3780" y="-40" w="640" h="10" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<region x="3780" y="-200" w="30" h="30" use_target="-1" use_on="0" />
+<door x="5360" y="-260" w="80" h="20" moving="false" tarx="0" tary="0" maxspeed="3.5" vis="true" />
+<door x="5360" y="-360" w="40" h="110" moving="false" tarx="0" tary="0" maxspeed="3.5" vis="true" />
+<box x="6100" y="-760" w="200" h="720" m="0" />
+<water x="5090" y="-420" w="710" h="40" damage="1000" />
+<water x="5520" y="-230" w="590" h="20" damage="1000" />
+<region x="5820" y="-360" w="40" h="110" use_target="14" use_on="5" />
+<water x="5880" y="-420" w="240" h="40" damage="1000" />
+<region x="5820" y="-260" w="30" h="30" use_target="-1" use_on="0" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="0" actions_1_targetA="20" actions_1_targetB="26" actions_2_type="0" actions_2_targetA="19" actions_2_targetB="27" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="5820" y="-550" w="40" h="110" use_target="16" use_on="5" />
+<region x="5820" y="-450" w="30" h="30" use_target="-1" use_on="0" />
+<region x="5950" y="-150" w="60" h="120" use_target="15" use_on="1" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="0" actions_1_targetA="20" actions_1_targetB="24" actions_2_type="0" actions_2_targetA="19" actions_2_targetB="25" actions_3_type="19" actions_3_targetA="15" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<water x="5600" y="-640" w="240" h="40" damage="1000" />
+<water x="5800" y="-720" w="310" h="40" damage="1000" />
+<water x="5800" y="-680" w="40" h="40" damage="1000" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="0" actions_1_targetA="20" actions_1_targetB="29" actions_2_type="0" actions_2_targetA="19" actions_2_targetB="30" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="5360" y="-550" w="40" h="110" use_target="17" use_on="5" />
+<region x="5360" y="-450" w="30" h="30" use_target="-1" use_on="0" />
+<water x="5090" y="-520" w="390" h="100" damage="1000" />
+<region x="5360" y="-360" w="40" h="110" use_target="18" use_on="5" />
+<region x="5360" y="-260" w="30" h="30" use_target="-1" use_on="0" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="0" actions_1_targetA="20" actions_1_targetB="31" actions_2_type="0" actions_2_targetA="19" actions_2_targetB="32" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<trigger enabled="true" maxcalls="1000000" actions_1_type="20" actions_1_targetA="15" actions_1_targetB="0" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<box x="5310" y="-580" w="130" h="20" m="0" />
+<door x="5310" y="-910" w="10" h="340" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<region x="5580" y="-220" w="50" h="180" use_target="19" use_on="6" />
+<trigger enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Nothing is impossible." actions_1_targetB="0" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="5350" y="-680" w="60" h="120" use_target="20" use_on="1" />
+<bg x="5310" y="-570" w="10" h="530" m="4" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="22" actions_1_targetB="35" actions_2_type="42" actions_2_targetA="I hope you know what you are doing." actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<door x="3510" y="-40" w="2600" h="80" moving="false" tarx="0" tary="0" maxspeed="3" vis="true" />
+<region x="3510" y="-580" w="30" h="30" use_target="-1" use_on="0" />
+<lamp x="5600" y="-890" power="0.5" flare="false" />
+<region x="5150" y="-760" w="60" h="120" use_target="21" use_on="1" />
+<region x="5310" y="-580" w="30" h="30" use_target="-1" use_on="0" />
+<trigger enabled="true" maxcalls="1" actions_1_type="0" actions_1_targetA="21" actions_1_targetB="37" actions_2_type="0" actions_2_targetA="22" actions_2_targetB="38" actions_3_type="0" actions_3_targetA="23" actions_3_targetB="39" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="3510" y="-680" w="30" h="30" use_target="-1" use_on="0" />
+<door x="6060" y="-900" w="40" h="180" moving="false" tarx="0" tary="0" maxspeed="0.3" vis="true" />
+<region x="6060" y="-1090" w="30" h="30" use_target="-1" use_on="0" />
+<box x="6900" y="-910" w="600" h="870" m="0" />
+<box x="6490" y="-600" w="20" h="20" m="0" />
+<decor x="6300" y="-480" model="ray_left" at="-1" addx="0" addy="0" />
+<lamp x="6600" y="-890" power="0.5" flare="false" />
+<box x="6590" y="-490" w="20" h="20" m="0" />
+<decor x="6590" y="-480" model="ray_right" at="-1" addx="0" addy="0" />
+<decor x="6600" y="-490" model="ray_floor" at="-1" addx="0" addy="0" />
+<decor x="6900" y="-480" model="ray_right" at="-1" addx="0" addy="0" />
+<pushf x="6290" y="-480" w="160" h="20" tox="5" toy="0" stab="0" damage="1000" />
+<pushf x="6440" y="-480" w="160" h="20" tox="-5" toy="0" stab="0" damage="1000" />
+<pushf x="6720" y="-480" w="180" h="20" tox="-5" toy="0" stab="0" damage="1000" />
+<pushf x="6590" y="-640" w="20" h="160" tox="0" toy="-5.5" stab="0" damage="1000" />
+<lamp x="6670" y="-260" power="0.5" flare="false" />
+<box x="6730" y="-230" w="180" h="190" m="0" />
+<box x="6290" y="-230" w="310" h="190" m="0" />
+<water x="6580" y="-160" w="170" h="120" damage="0" />
+<region x="6530" y="-470" w="50" h="260" use_target="22" use_on="6" />
+<trigger enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Wow. How you did it?" actions_1_targetB="0" actions_2_type="42" actions_2_targetA="This is the end. Please, rate it." actions_2_targetB="#DDFF00" actions_3_type="0" actions_3_targetA="25" actions_3_targetB="42" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<gun x="6450" y="-250" model="gun_bfg" command="-1" upg="3" />
+<door x="6420" y="-240" w="80" h="20" moving="false" tarx="0" tary="0" maxspeed="1" vis="true" />
+<gun x="6450" y="-260" model="gun_bfg" command="-1" upg="3" />
+<gun x="6450" y="-270" model="gun_bfg" command="-1" upg="3" />
+<gun x="6450" y="-280" model="gun_bfg" command="-1" upg="3" />
+<region x="6330" y="-330" w="60" h="120" use_target="23" use_on="1" />
+<trigger enabled="false" maxcalls="3" actions_1_type="42" actions_1_targetA="Key: UNDERGROUND" actions_1_targetB="#88FF88" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<bg x="6310" y="-380" w="10" h="50" m="4" />
+<bg x="6330" y="-380" w="10" h="10" m="4" />
+<bg x="6320" y="-370" w="10" h="10" m="4" />
+<bg x="6330" y="-340" w="10" h="10" m="4" />
+<bg x="6320" y="-350" w="10" h="10" m="4" />
+<bg x="6350" y="-380" w="10" h="50" m="4" />
+<bg x="6360" y="-340" w="20" h="10" m="4" />
+<bg x="6360" y="-360" w="20" h="10" m="4" />
+<bg x="6360" y="-380" w="20" h="10" m="4" />
+<bg x="6400" y="-360" w="10" h="30" m="4" />
+<bg x="6390" y="-380" w="10" h="20" m="4" />
+<bg x="6410" y="-380" w="10" h="20" m="4" />
+<door x="-1190" y="-1090" w="580" h="1130" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" />
+<region x="6910" y="-1090" w="30" h="30" use_target="-1" use_on="0" />
+<door x="-300" y="-100" w="20" h="20" moving="true" tarx="0" tary="-100" maxspeed="1" vis="true" />
+<region x="0" y="-100" w="20" h="20" use_target="24" use_on="5" />
+<trigger enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="COMPETITION FINISHED !!!" actions_1_targetB="#FFFFAA" actions_2_type="42" actions_2_targetA="There is still secret key in the end of this map." actions_2_targetB="#FFFFAA" actions_3_type="42" actions_3_targetA="But the list of winners is full now." actions_3_targetB="#FFFFAA" actions_4_type="20" actions_4_targetA="25" actions_4_targetB="0" actions_5_type="42" actions_5_targetA="Anti-DM upgrade!" actions_5_targetB="#8888FF" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="-610" y="-250" w="60" h="120" use_target="25" use_on="1" />
+<trigger enabled="false" maxcalls="1" actions_1_type="42" actions_1_targetA="The list of winners:" actions_1_targetB="#FFFF00" actions_2_type="42" actions_2_targetA="1. TinyNick" actions_2_targetB="#FFFF00" actions_3_type="42" actions_3_targetA="2. Maartin" actions_3_targetB="#FFFF22" actions_4_type="42" actions_4_targetA="3. Retyples" actions_4_targetB="#FFFF44" actions_5_type="42" actions_5_targetA="3. fabiangonzalez98" actions_5_targetB="#FFFF66" actions_6_type="42" actions_6_targetA="3. Explosive" actions_6_targetB="#FFFF88" actions_7_type="42" actions_7_targetA="3. XxX$Zesus$XxX(cooljrockstar)" actions_7_targetB="#EEEE88" actions_8_type="42" actions_8_targetA="3. BA Sniper" actions_8_targetB="#DDDD88" actions_9_type="25" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="320" y="-170" w="380" h="20" use_target="26" use_on="6" />
+<trigger enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="Acid is like chocolate. Everybody likes it." actions_1_targetB="0" actions_2_type="-1" actions_2_targetA="0" actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<box x="-1600" y="-1100" w="100" h="1190" m="0" />
+<pushf x="-1520" y="-640" w="340" h="250" tox="0" toy="0" stab="0" damage="0" />
+<region x="-60" y="-270" w="40" h="80" use_target="-1" use_on="0" />
+<region x="-1520" y="-280" w="340" h="280" use_target="28" use_on="6" />
+<trigger enabled="true" maxcalls="1" actions_1_type="14" actions_1_targetA="0" actions_1_targetB="52" actions_2_type="20" actions_2_targetA="23" actions_2_targetB="0" actions_3_type="14" actions_3_targetA="1" actions_3_targetB="46" actions_4_type="14" actions_4_targetA="2" actions_4_targetB="51" actions_5_type="14" actions_5_targetA="3" actions_5_targetB="48" actions_6_type="14" actions_6_targetA="4" actions_6_targetB="50" actions_7_type="14" actions_7_targetA="5" actions_7_targetB="49" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="-180" y="-270" w="40" h="80" use_target="-1" use_on="0" />
+<region x="-300" y="-270" w="40" h="80" use_target="-1" use_on="0" />
+<region x="-240" y="-270" w="40" h="80" use_target="-1" use_on="0" />
+<region x="-120" y="-270" w="40" h="80" use_target="-1" use_on="0" />
+<region x="0" y="-270" w="40" h="80" use_target="-1" use_on="0" />
+<trigger enabled="true" maxcalls="1" actions_1_type="36" actions_1_targetA="20" actions_1_targetB="-1" actions_2_type="42" actions_2_targetA="New players detected." actions_2_targetB="0" actions_3_type="-1" actions_3_targetA="0" actions_3_targetB="0" actions_4_type="-1" actions_4_targetA="0" actions_4_targetB="0" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<region x="-1510" y="-640" w="320" h="90" use_target="27" use_on="6" />
+<box x="-1510" y="-910" w="320" h="300" m="0" />
+<box x="-1600" y="-1240" w="9100" h="40" m="0" />
+<box x="-1600" y="-1380" w="9100" h="40" m="0" />
+<box x="-1600" y="-1520" w="9100" h="40" m="0" />
+<box x="-1600" y="-1900" w="40" h="810" m="0" />
+<box x="-1600" y="-1660" w="9100" h="40" m="0" />
+<box x="-1600" y="-1800" w="9100" h="40" m="0" />
+<box x="7460" y="-1900" w="40" h="810" m="0" />
+<pushf x="5520" y="-230" w="590" h="20" tox="-0.1" toy="0" stab="0" damage="0" />
+<pushf x="5880" y="-420" w="240" h="40" tox="-0.1" toy="0" stab="0" damage="0" />
+<pushf x="5800" y="-720" w="310" h="40" tox="-0.1" toy="0" stab="0" damage="0" />
+<pushf x="5600" y="-640" w="240" h="40" tox="-0.1" toy="0" stab="0" damage="0" />
+<pushf x="5800" y="-680" w="40" h="40" tox="-0.1" toy="0" stab="0" damage="0" />
+<pushf x="5090" y="-520" w="390" h="30" tox="0.1" toy="0" stab="0" damage="0" />
+<pushf x="5360" y="-420" w="440" h="40" tox="0.1" toy="0" stab="0" damage="0" />
+<pushf x="-260" y="-640" w="390" h="250" tox="-0.1" toy="0.1" stab="0" damage="0" />
+<pushf x="5360" y="-500" w="120" h="90" tox="0.1" toy="0" stab="0" damage="0" />
+<trigger enabled="true" maxcalls="1" actions_1_type="42" actions_1_targetA="4. _V0RT3x_ {Soulenchanter}" actions_1_targetB="#CCCC88" actions_2_type="42" actions_2_targetA="5. ripuli" actions_2_targetB="#BBBB88" actions_3_type="42" actions_3_targetA="5. fozan123" actions_3_targetB="#AAAA99" actions_4_type="42" actions_4_targetA="5. Tauruz " actions_4_targetB="#9999AA" actions_5_type="-1" actions_5_targetA="0" actions_5_targetB="0" actions_6_type="-1" actions_6_targetA="0" actions_6_targetB="0" actions_7_type="-1" actions_7_targetA="0" actions_7_targetB="0" actions_8_type="-1" actions_8_targetA="0" actions_8_targetB="0" actions_9_type="-1" actions_9_targetA="0" actions_9_targetB="0" actions_10_type="-1" actions_10_targetA="0" actions_10_targetB="0" />
+<timer enabled="false" maxcalls="1" target="29" delay="120" />

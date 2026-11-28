@@ -1,0 +1,665 @@
+// Cahir-Traps 1, 2, 3, 4, 5, 6, 8 and 9 played one after another in one coop map for 32 players.
+// Picking up a map's finish gun (its BFG) moves everyone to the next map: guns are dropped,
+// the dead stand up, and that map starts. When everyone dies, the round restarts on the same map.
+import "hub.ptc";
+import "t1.ptc";
+import "t2.ptc";
+import "t3.ptc";
+import "t4.ptc";
+import "t5.ptc";
+import "t6.ptc";
+import "t8.ptc";
+import "t9.ptc";
+
+// Frames everyone waits in the hub at a round start, so a player who joins mid-round can learn it first.
+const HOLD = 90;
+// A round must have run this long before its players tell a joiner that it is in progress.
+const SENDER_AGE = 150;
+// The hub ends left of this x.
+const HUB_EDGE = -5000;
+const LAST = 8;
+
+// The stage being played, 1 to LAST. Never reset, so it outlives round restarts; synced with "max".
+var stage;
+// Synced to a joiner: 1 = a round is already running.
+var lateFlag;
+// This game only.
+var applied;
+var syncLeft;
+var myAge;
+var placed;
+var late;
+var finished;
+var probeX;
+var hasOwner;
+
+// Equality only: the game compares an unset variable as larger than any number.
+function known(value) {
+  return value == 1 || value == 2 || value == 3 || value == 4 || value == 5 || value == 6 || value == 7 || value == 8;
+}
+
+map {
+  me_probe = Region("#me_probe", x: -5900, y: -280, w: 10, h: 10);
+  Region("#spawn_t1_1", x: 180, y: -99, w: 40, h: 80);
+  Region("#spawn_t1_2", x: 130, y: -99, w: 40, h: 80);
+  Region("#spawn_t1_3", x: 80, y: -99, w: 40, h: 80);
+  Region("#spawn_t1_4", x: 30, y: -99, w: 40, h: 80);
+  Region("#spawn_t1_5", x: -20, y: -99, w: 40, h: 80);
+  Region("#spawn_t1_6", x: -70, y: -99, w: 40, h: 80);
+  Region("#spawn_t1_7", x: -120, y: -99, w: 40, h: 80);
+  Region("#spawn_t1_8", x: -170, y: -99, w: 40, h: 80);
+  Region("#spawn_t2_1", x: 11870, y: -199, w: 40, h: 80);
+  Region("#spawn_t2_2", x: 11820, y: -199, w: 40, h: 80);
+  Region("#spawn_t2_3", x: 11770, y: -199, w: 40, h: 80);
+  Region("#spawn_t2_4", x: 11720, y: -199, w: 40, h: 80);
+  Region("#spawn_t2_5", x: 11670, y: -199, w: 40, h: 80);
+  Region("#spawn_t2_6", x: 11620, y: -199, w: 40, h: 80);
+  Region("#spawn_t2_7", x: 11570, y: -199, w: 40, h: 80);
+  Region("#spawn_t2_8", x: 11520, y: -199, w: 40, h: 80);
+  Region("#spawn_t3_1", x: 21080, y: -149, w: 40, h: 80);
+  Region("#spawn_t3_2", x: 21030, y: -149, w: 40, h: 80);
+  Region("#spawn_t3_3", x: 20980, y: -149, w: 40, h: 80);
+  Region("#spawn_t3_4", x: 20930, y: -149, w: 40, h: 80);
+  Region("#spawn_t3_5", x: 20880, y: -149, w: 40, h: 80);
+  Region("#spawn_t3_6", x: 20830, y: -149, w: 40, h: 80);
+  Region("#spawn_t3_7", x: 20780, y: -149, w: 40, h: 80);
+  Region("#spawn_t3_8", x: 20730, y: -149, w: 40, h: 80);
+  Region("#spawn_t4_1", x: 30980, y: 501, w: 40, h: 80);
+  Region("#spawn_t4_2", x: 30920, y: 501, w: 40, h: 80);
+  Region("#spawn_t4_3", x: 30860, y: 501, w: 40, h: 80);
+  Region("#spawn_t4_4", x: 30800, y: 501, w: 40, h: 80);
+  Region("#spawn_t4_5", x: 30740, y: 501, w: 40, h: 80);
+  Region("#spawn_t4_6", x: 30680, y: 501, w: 40, h: 80);
+  Region("#spawn_t4_7", x: 30620, y: 501, w: 40, h: 80);
+  Region("#spawn_t4_8", x: 30560, y: 501, w: 40, h: 80);
+  Region("#spawn_t5_1", x: 43230, y: -509, w: 40, h: 80);
+  Region("#spawn_t5_2", x: 43190, y: -509, w: 40, h: 80);
+  Region("#spawn_t5_3", x: 43150, y: -509, w: 40, h: 80);
+  Region("#spawn_t5_4", x: 43110, y: -509, w: 40, h: 80);
+  Region("#spawn_t5_5", x: 43070, y: -509, w: 40, h: 80);
+  Region("#spawn_t5_6", x: 43030, y: -509, w: 40, h: 80);
+  Region("#spawn_t5_7", x: 44140, y: -279, w: 40, h: 80);
+  Region("#spawn_t5_8", x: 44080, y: -279, w: 40, h: 80);
+  Region("#spawn_t6_1", x: 55300, y: -199, w: 40, h: 80);
+  Region("#spawn_t6_2", x: 55240, y: -199, w: 40, h: 80);
+  Region("#spawn_t6_3", x: 55180, y: -199, w: 40, h: 80);
+  Region("#spawn_t6_4", x: 55120, y: -199, w: 40, h: 80);
+  Region("#spawn_t6_5", x: 55060, y: -199, w: 40, h: 80);
+  Region("#spawn_t6_6", x: 55000, y: -199, w: 40, h: 80);
+  Region("#spawn_t6_7", x: 54940, y: -199, w: 40, h: 80);
+  Region("#spawn_t6_8", x: 54880, y: -199, w: 40, h: 80);
+  Region("#spawn_t8_1", x: 64290, y: -759, w: 40, h: 80);
+  Region("#spawn_t8_2", x: 64250, y: -759, w: 40, h: 80);
+  Region("#spawn_t8_3", x: 64210, y: -759, w: 40, h: 80);
+  Region("#spawn_t8_4", x: 64170, y: -759, w: 40, h: 80);
+  Region("#spawn_t8_5", x: 64130, y: -759, w: 40, h: 80);
+  Region("#spawn_t8_6", x: 64090, y: -759, w: 40, h: 80);
+  Region("#spawn_t8_7", x: 64050, y: -759, w: 40, h: 80);
+  Region("#spawn_t8_8", x: 64010, y: -759, w: 40, h: 80);
+  Region("#spawn_t9_1", x: 84620, y: -800, w: 40, h: 80);
+  Region("#spawn_t9_2", x: 84590, y: -800, w: 40, h: 80);
+  Region("#spawn_t9_3", x: 84550, y: -800, w: 40, h: 80);
+  Region("#spawn_t9_4", x: 84520, y: -800, w: 40, h: 80);
+  Region("#spawn_t9_5", x: 84480, y: -800, w: 40, h: 80);
+  Region("#spawn_t9_6", x: 84450, y: -800, w: 40, h: 80);
+  Region("#spawn_t9_7", x: 84410, y: -800, w: 40, h: 80);
+  Region("#spawn_t9_8", x: 84380, y: -800, w: 40, h: 80);
+
+  Trigger("#start_t1", maxcalls: Infinite) {
+    for (let i = 0; i < 32; i += 1) {
+      action(MoveCharToReguin, players[i], "#spawn_t1_{i % 8 + 1}");
+    }
+  }
+  Trigger("#go_t1", maxcalls: Infinite) {
+    action(ExecTrigger, "#start_t1", 0);
+  }
+  Trigger("#reset_t1", maxcalls: Infinite) {
+    action(SetPusherAccelX, "#t1_pushf*18", 0);
+    action(SetPusherAccelY, "#t1_pushf*18", 1);
+    action(SetPusherStabilityDmg, "#t1_pushf*18", 0);
+    action(SetPusherHPDmg, "#t1_pushf*18", 0);
+    action(SetDecorModel, "#t1_decor*1", "antigravity");
+    action(SetDecorModel, "#t1_decor*9", "teleport");
+    action(SetDecorModel, "#t1_decor*11", "teleport2_x");
+    action(SetDecorModel, "#t1_decor*2", "final_place");
+    action(SetDecorModel, "#t1_decor*5", "teleport_x");
+    action(SetDecorModel, "#t1_decor*7", "teleport2_x");
+    action(SetDecorModel, "#t1_decor*12", "antigravity");
+    action(SetDecorModel, "#t1_decor*13", "teleport");
+    action(SetDecorModel, "#t1_decor*14", "teleport");
+    action(SetDecorModel, "#t1_decor*15", "teleport");
+    action(SetDecorModel, "#t1_decor*16", "teleport");
+    action(ShowText, "[Cahir] Stage 1 of 8: Cahir-Traps", "#00ff88");
+  }
+  Trigger("#stop_t1", maxcalls: Infinite) {
+    action(TimerDisable, "#t1_timer*1", 0);
+    action(TimerDisable, "#t1_timer*2", 0);
+    action(TimerDisable, "#t1_timer*3", 0);
+  }
+  Trigger("#start_t2", maxcalls: Infinite) {
+    for (let i = 0; i < 32; i += 1) {
+      action(MoveCharToReguin, players[i], "#spawn_t2_{i % 8 + 1}");
+    }
+  }
+  Trigger("#go_t2", maxcalls: Infinite) {
+    action(ExecTrigger, "#start_t2", 0);
+  }
+  Trigger("#reset_t2", maxcalls: Infinite) {
+    action(ShowText, "[Cahir] Stage 2 of 8: Cahir-Traps2", "#00ff88");
+  }
+  Trigger("#stop_t2", maxcalls: Infinite) {
+    action(TimerDisable, "#t2_timer*1", 0);
+    action(TimerDisable, "#t2_timer*2", 0);
+    action(TimerDisable, "#t2_timer*3", 0);
+  }
+  Trigger("#start_t3", maxcalls: Infinite) {
+    for (let i = 0; i < 32; i += 1) {
+      action(MoveCharToReguin, players[i], "#spawn_t3_{i % 8 + 1}");
+    }
+  }
+  Trigger("#go_t3", maxcalls: Infinite) {
+    action(ExecTrigger, "#start_t3", 0);
+  }
+  Trigger("#reset_t3", maxcalls: Infinite) {
+    action(ShowText, "[Cahir] Stage 3 of 8: Cahir-Traps3", "#00ff88");
+  }
+  Trigger("#stop_t3", maxcalls: Infinite) {
+  }
+  Trigger("#start_t4", maxcalls: Infinite) {
+    for (let i = 0; i < 32; i += 1) {
+      action(MoveCharToReguin, players[i], "#spawn_t4_{i % 8 + 1}");
+    }
+  }
+  Trigger("#go_t4", maxcalls: Infinite) {
+    action(ExecTrigger, "#start_t4", 0);
+  }
+  Trigger("#reset_t4", maxcalls: Infinite) {
+    action(ShowText, "[Cahir] Stage 4 of 8: Cahir-Traps4", "#00ff88");
+  }
+  Trigger("#stop_t4", maxcalls: Infinite) {
+  }
+  Trigger("#go_t5", maxcalls: Infinite) {
+    action(ExecTrigger, "#t5_trigger*28", 0);
+    action(TriggerDisable, "#t5_trigger*28", 0);
+  }
+  Trigger("#reset_t5", maxcalls: Infinite) {
+    action(SetPusherAccelX, "#t5_pushf*21", 0);
+    action(SetPusherAccelY, "#t5_pushf*21", 0);
+    action(SetPusherStabilityDmg, "#t5_pushf*21", 0);
+    action(SetPusherHPDmg, "#t5_pushf*21", 0);
+    action(TriggerDisable, "#t5_trigger*28", 0);
+    action(ShowText, "[Cahir] Stage 5 of 8: Cahir-Traps5", "#00ff88");
+  }
+  Trigger("#stop_t5", maxcalls: Infinite) {
+    action(TimerDisable, "#t5_timer*1", 0);
+  }
+  Trigger("#start_t6", maxcalls: Infinite) {
+    for (let i = 0; i < 32; i += 1) {
+      action(MoveCharToReguin, players[i], "#spawn_t6_{i % 8 + 1}");
+    }
+  }
+  Trigger("#go_t6", maxcalls: Infinite) {
+    action(ExecTrigger, "#start_t6", 0);
+  }
+  Trigger("#reset_t6", maxcalls: Infinite) {
+    action(SetPusherAccelX, "#t6_pushf*3", 0);
+    action(SetPusherAccelY, "#t6_pushf*3", 0);
+    action(SetPusherStabilityDmg, "#t6_pushf*3", 100);
+    action(SetPusherHPDmg, "#t6_pushf*3", 0);
+    action(SetPusherAccelX, "#t6_pushf*1", 0);
+    action(SetPusherAccelY, "#t6_pushf*1", -5);
+    action(SetPusherStabilityDmg, "#t6_pushf*1", 0);
+    action(SetPusherHPDmg, "#t6_pushf*1", 0);
+    action(ShowText, "[Cahir] Stage 6 of 8: Cahir-Traps6", "#00ff88");
+  }
+  Trigger("#stop_t6", maxcalls: Infinite) {
+  }
+  Trigger("#go_t8", maxcalls: Infinite) {
+    action(ExecTrigger, "#t8_trigger*2", 0);
+    action(TriggerDisable, "#t8_trigger*2", 0);
+  }
+  Trigger("#reset_t8", maxcalls: Infinite) {
+    action(SetPusherAccelX, "#t8_pushf*1", 0);
+    action(SetPusherAccelY, "#t8_pushf*1", 0);
+    action(SetPusherStabilityDmg, "#t8_pushf*1", 0);
+    action(SetPusherHPDmg, "#t8_pushf*1", 0);
+    action(TriggerDisable, "#t8_trigger*2", 0);
+    action(ShowText, "[Cahir] Stage 7 of 8: Cahir-Traps8", "#00ff88");
+  }
+  Trigger("#stop_t8", maxcalls: Infinite) {
+    action(TimerDisable, "#t8_timer*1", 0);
+    action(TimerDisable, "#t8_timer*2", 0);
+    action(TimerDisable, "#t8_timer*3", 0);
+    action(TimerDisable, "#t8_timer*4", 0);
+    action(TimerDisable, "#t8_timer*5", 0);
+    action(TimerDisable, "#t8_timer*6", 0);
+    action(TimerDisable, "#t8_timer*7", 0);
+    action(TimerDisable, "#t8_timer*8", 0);
+    action(TimerDisable, "#t8_timer*9", 0);
+    action(TimerDisable, "#t8_timer*10", 0);
+  }
+  Trigger("#go_t9", maxcalls: Infinite) {
+    action(ExecTrigger, "#t9_trigger*1", 0);
+    action(TriggerDisable, "#t9_trigger*1", 0);
+  }
+  Trigger("#reset_t9", maxcalls: Infinite) {
+    action(SetPusherAccelX, "#t9_pushf*1", 0);
+    action(SetPusherAccelY, "#t9_pushf*1", -1);
+    action(SetPusherStabilityDmg, "#t9_pushf*1", 0);
+    action(SetPusherHPDmg, "#t9_pushf*1", 0);
+    action(SetDecorModel, "#t9_decor*4", "teleport");
+    action(TriggerDisable, "#t9_trigger*1", 0);
+    action(ShowText, "[Cahir] Stage 8 of 8: Cahir-Traps9", "#00ff88");
+  }
+  Trigger("#stop_t9", maxcalls: Infinite) {
+    action(TimerDisable, "#t9_timer*1", 0);
+    action(TimerDisable, "#t9_timer*2", 0);
+    action(TimerDisable, "#t9_timer*4", 0);
+    action(TimerDisable, "#t9_timer*5", 0);
+    action(TimerDisable, "#t9_timer", 0);
+  }
+}
+
+// Starts the applied stage for this game's own player. Teleports move only living characters.
+// A player who joined mid-round goes where that map spawned its players, with its start gate locked.
+function enterStage() {
+  let me = slot();
+  if (applied == 1) {
+    action(ExecTrigger, "#reset_t1", 0);
+    if (late == 1) {
+      action(op351, me, "#spawn_t1_1");
+    } else {
+      action(op519, me, 0);
+      action(op498, me, 150);
+      action(ExecTrigger, "#go_t1", 0);
+      action(op351, me, "#spawn_t1_1");
+    }
+  } else if (applied == 2) {
+    action(ExecTrigger, "#reset_t2", 0);
+    if (late == 1) {
+      action(op351, me, "#spawn_t2_1");
+    } else {
+      action(op519, me, 0);
+      action(op498, me, 150);
+      action(ExecTrigger, "#go_t2", 0);
+      action(op351, me, "#spawn_t2_1");
+    }
+  } else if (applied == 3) {
+    action(ExecTrigger, "#reset_t3", 0);
+    if (late == 1) {
+      action(op351, me, "#spawn_t3_1");
+    } else {
+      action(op519, me, 0);
+      action(op498, me, 150);
+      action(ExecTrigger, "#go_t3", 0);
+      action(op351, me, "#spawn_t3_1");
+    }
+  } else if (applied == 4) {
+    action(ExecTrigger, "#reset_t4", 0);
+    if (late == 1) {
+      action(op351, me, "#spawn_t4_1");
+    } else {
+      action(op519, me, 0);
+      action(op498, me, 150);
+      action(ExecTrigger, "#go_t4", 0);
+      action(op351, me, "#spawn_t4_1");
+    }
+  } else if (applied == 5) {
+    action(ExecTrigger, "#reset_t5", 0);
+    if (late == 1) {
+      action(op351, me, "#spawn_t5_1");
+    } else {
+      action(op519, me, 0);
+      action(op498, me, 200);
+      action(ExecTrigger, "#go_t5", 0);
+      action(op351, me, "#t5_region*53");
+    }
+  } else if (applied == 6) {
+    action(ExecTrigger, "#reset_t6", 0);
+    if (late == 1) {
+      action(op351, me, "#spawn_t6_1");
+    } else {
+      action(op519, me, 0);
+      action(op498, me, 150);
+      action(ExecTrigger, "#go_t6", 0);
+      action(op351, me, "#spawn_t6_1");
+    }
+  } else if (applied == 7) {
+    action(ExecTrigger, "#reset_t8", 0);
+    if (late == 1) {
+      action(op351, me, "#spawn_t8_1");
+    } else {
+      action(op519, me, 0);
+      action(op498, me, 300);
+      action(ExecTrigger, "#go_t8", 0);
+      action(op351, me, "#t8_region*7");
+    }
+  } else if (applied == 8) {
+    action(ExecTrigger, "#reset_t9", 0);
+    if (late == 1) {
+      action(op351, me, "#spawn_t9_1");
+    } else {
+      action(op519, me, 0);
+      action(op498, me, 300);
+      action(ExecTrigger, "#go_t9", 0);
+      action(op351, me, "#t9_region*3");
+    }
+  }
+}
+
+// The player is still in the hub after being placed: move them if they are alive.
+function retryPlace() {
+  let me = slot();
+  if (applied == 1) {
+    if (late == 1) {
+      action(op351, me, "#spawn_t1_1");
+    } else {
+      action(op351, me, "#spawn_t1_1");
+    }
+  } else if (applied == 2) {
+    if (late == 1) {
+      action(op351, me, "#spawn_t2_1");
+    } else {
+      action(op351, me, "#spawn_t2_1");
+    }
+  } else if (applied == 3) {
+    if (late == 1) {
+      action(op351, me, "#spawn_t3_1");
+    } else {
+      action(op351, me, "#spawn_t3_1");
+    }
+  } else if (applied == 4) {
+    if (late == 1) {
+      action(op351, me, "#spawn_t4_1");
+    } else {
+      action(op351, me, "#spawn_t4_1");
+    }
+  } else if (applied == 5) {
+    if (late == 1) {
+      action(op351, me, "#spawn_t5_1");
+    } else {
+      action(op351, me, "#t5_region*53");
+    }
+  } else if (applied == 6) {
+    if (late == 1) {
+      action(op351, me, "#spawn_t6_1");
+    } else {
+      action(op351, me, "#spawn_t6_1");
+    }
+  } else if (applied == 7) {
+    if (late == 1) {
+      action(op351, me, "#spawn_t8_1");
+    } else {
+      action(op351, me, "#t8_region*7");
+    }
+  } else if (applied == 8) {
+    if (late == 1) {
+      action(op351, me, "#spawn_t9_1");
+    } else {
+      action(op351, me, "#t9_region*3");
+    }
+  }
+}
+
+function stopStage() {
+  if (applied == 1) {
+    action(ExecTrigger, "#stop_t1", 0);
+  } else if (applied == 2) {
+    action(ExecTrigger, "#stop_t2", 0);
+  } else if (applied == 3) {
+    action(ExecTrigger, "#stop_t3", 0);
+  } else if (applied == 4) {
+    action(ExecTrigger, "#stop_t4", 0);
+  } else if (applied == 5) {
+    action(ExecTrigger, "#stop_t5", 0);
+  } else if (applied == 6) {
+    action(ExecTrigger, "#stop_t6", 0);
+  } else if (applied == 7) {
+    action(ExecTrigger, "#stop_t8", 0);
+  } else if (applied == 8) {
+    action(ExecTrigger, "#stop_t9", 0);
+  }
+}
+
+// 1 when someone holds a finish gun of the applied stage.
+function won() {
+  if (applied == 1) {
+    action(op333, hasOwner, "#t1_gun*9");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t1_gun*10");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t1_gun*11");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t1_gun*12");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t1_gun*13");
+    if (hasOwner == 1) {
+      return 1;
+    }
+  } else if (applied == 2) {
+    action(op333, hasOwner, "#t2_gun*1");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t2_gun*2");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t2_gun*3");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t2_gun*4");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t2_gun*5");
+    if (hasOwner == 1) {
+      return 1;
+    }
+  } else if (applied == 3) {
+    action(op333, hasOwner, "#t3_gun*9");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t3_gun*10");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t3_gun*11");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t3_gun*12");
+    if (hasOwner == 1) {
+      return 1;
+    }
+  } else if (applied == 4) {
+    action(op333, hasOwner, "#t4_gun*3");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t4_gun*4");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t4_gun*5");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t4_gun*6");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t4_gun*7");
+    if (hasOwner == 1) {
+      return 1;
+    }
+  } else if (applied == 5) {
+    action(op333, hasOwner, "#t5_gun*9");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t5_gun*10");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t5_gun*11");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t5_gun*12");
+    if (hasOwner == 1) {
+      return 1;
+    }
+  } else if (applied == 6) {
+    action(op333, hasOwner, "#t6_gun*10");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t6_gun*11");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t6_gun*12");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t6_gun*13");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t6_gun*14");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t6_gun*15");
+    if (hasOwner == 1) {
+      return 1;
+    }
+  } else if (applied == 7) {
+    action(op333, hasOwner, "#t8_gun*9");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t8_gun*10");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t8_gun*11");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t8_gun*12");
+    if (hasOwner == 1) {
+      return 1;
+    }
+  } else if (applied == 8) {
+    action(op333, hasOwner, "#t9_gun*13");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t9_gun*17");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t9_gun*12");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t9_gun*9");
+    if (hasOwner == 1) {
+      return 1;
+    }
+    action(op333, hasOwner, "#t9_gun");
+    if (hasOwner == 1) {
+      return 1;
+    }
+  }
+  return 0;
+}
+
+on start {
+  if (!known(stage)) {
+    stage = 1;
+  }
+  applied = stage;
+  syncLeft = 0;
+  lateFlag = 0;
+  myAge = 0;
+  placed = 0;
+  late = 0;
+  finished = 0;
+}
+
+// Slots 0, 1 and 2 tell a joiner the stage and that a round is running, once a second for 20 seconds.
+on join {
+  if (slot() <= 2) {
+    syncLeft = 20;
+  }
+}
+
+every 30 {
+  if (syncLeft > 0) {
+    syncLeft = syncLeft - 1;
+    if (myAge >= SENDER_AGE && placed == 1 && late == 0) {
+      sync(stage, "max");
+      lateFlag = 1;
+      sync(lateFlag);
+      lateFlag = 0;
+    }
+  }
+}
+
+every 15 {
+  myAge = myAge + 15;
+  if (lateFlag == 1) {
+    lateFlag = 0;
+    if (placed == 0 && myAge >= 15) {
+      late = 1;
+    }
+  }
+  if (!known(stage) || stage < applied) {
+    stage = applied;
+  }
+  if (stage > applied) {
+    stopStage();
+    applied = stage;
+    if (placed == 1) {
+      late = 0;
+      enterStage();
+    }
+  }
+  if (placed == 0) {
+    if (myAge >= HOLD) {
+      placed = 1;
+      enterStage();
+      if (late == 1) {
+        say("[Cahir] A stage is in progress: you play from the next stage.", "#ffff00");
+      }
+    }
+  } else {
+    action(op424, me_probe, slot());
+    action(VarSetRegionX, probeX, me_probe);
+    if (probeX < HUB_EDGE) {
+      retryPlace();
+    }
+    if (won() == 1) {
+      if (applied < LAST) {
+        stage = applied + 1;
+        sync(stage, "max");
+      } else if (finished == 0) {
+        finished = 1;
+        say("[Cahir] All Cahir Traps done!", "#00ff88");
+      }
+    }
+  }
+}
